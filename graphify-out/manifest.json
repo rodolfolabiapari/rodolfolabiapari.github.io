@@ -1,15 +1,9 @@
 {
   "index.md": {
-    "mtime": 1797254936.2578998,
-    "seen": 1797255873.301524,
-    "ast_hash": "7f27aeb9e3813e0e063702fb6b1937fc",
-    "semantic_hash": "7f27aeb9e3813e0e063702fb6b1937fc"
-  },
-  "Templates/blog-post-template.md": {
-    "mtime": 1788997450.8675766,
-    "seen": 1790361119.5879657,
-    "ast_hash": "0eba9d49def61cbf097a3c02eca1c631",
-    "semantic_hash": "0eba9d49def61cbf097a3c02eca1c631"
+    "mtime": 1797256883.6365447,
+    "seen": 1797257257.6432755,
+    "ast_hash": "98981f7db1efd55c65aa8d17b99a4b70",
+    "semantic_hash": "98981f7db1efd55c65aa8d17b99a4b70"
   },
   "projetos/projetos-open-source.md": {
     "mtime": 1790362132.102805,
@@ -222,10 +216,10 @@
     "semantic_hash": "6d4cfbdb4294e16b79236c1a613bd618"
   },
   "sobre/Mascota Gaia.md": {
-    "mtime": 1790362132.125935,
-    "seen": 1790364562.6549048,
-    "ast_hash": "b3683a314bc623eebed27e7ea1fce371",
-    "semantic_hash": "b3683a314bc623eebed27e7ea1fce371"
+    "mtime": 1797256247.3491547,
+    "seen": 1797257257.643281,
+    "ast_hash": "56754e5edbcd9e3da790e93901a3afac",
+    "semantic_hash": "56754e5edbcd9e3da790e93901a3afac"
   },
   "sobre/M\u00fasica.md": {
     "mtime": 1790362228.872551,
@@ -240,10 +234,10 @@
     "semantic_hash": "6918a44065ad85563f8452406cdb5140"
   },
   "sobre/Tricotilomania.md": {
-    "mtime": 1790362143.3918407,
-    "seen": 1790364562.654924,
-    "ast_hash": "504114d86ab01691c95dc5e238c4d178",
-    "semantic_hash": "504114d86ab01691c95dc5e238c4d178"
+    "mtime": 1797256247.3491547,
+    "seen": 1797257257.6432831,
+    "ast_hash": "4bf6bf908d9d8324784a82cf27b99996",
+    "semantic_hash": "4bf6bf908d9d8324784a82cf27b99996"
   },
   "sobre/hipoglic\u00eamico.md": {
     "mtime": 1790362143.3914063,
@@ -294,10 +288,10 @@
     "semantic_hash": "60858bfac6025e9782b81e671843e1d7"
   },
   "ensaios/index.md": {
-    "mtime": 1790369935.768297,
-    "seen": 1797255873.3015091,
-    "ast_hash": "887ffb6eafead7fabcde21173b762ab5",
-    "semantic_hash": "887ffb6eafead7fabcde21173b762ab5"
+    "mtime": 1797256883.6375446,
+    "seen": 1797257257.6432612,
+    "ast_hash": "ba70e17dbd41670dc790b5daa92e5cc3",
+    "semantic_hash": "ba70e17dbd41670dc790b5daa92e5cc3"
   },
   "ensaios/interface-homem-maquina.md": {
     "mtime": 1790368015.4561632,
@@ -346,5 +340,35 @@
     "seen": 1797255873.3015292,
     "ast_hash": "c71e60dab0ea337094a913c752eb8ee6",
     "semantic_hash": "c71e60dab0ea337094a913c752eb8ee6"
+  },
+  "carreira/index.md": {
+    "mtime": 1797256247.3471549,
+    "seen": 1797257257.6432498,
+    "ast_hash": "96da975cdb3d9224d6dd636a33f0ef72",
+    "semantic_hash": "96da975cdb3d9224d6dd636a33f0ef72"
+  },
+  "ferramentas/index.md": {
+    "mtime": 1797256247.3471549,
+    "seen": 1797257257.643266,
+    "ast_hash": "5fb2d1162c0b915571dd8ad8fa07223d",
+    "semantic_hash": "5fb2d1162c0b915571dd8ad8fa07223d"
+  },
+  "ferramentas/relembrar/index.md": {
+    "mtime": 1797256247.3471549,
+    "seen": 1797257257.6432693,
+    "ast_hash": "18fae61302dff6e92d910dd91a47845c",
+    "semantic_hash": "18fae61302dff6e92d910dd91a47845c"
+  },
+  "ferramentas/vim/index.md": {
+    "mtime": 1797256247.3471549,
+    "seen": 1797257257.643272,
+    "ast_hash": "a9eea6c3a97b9276ad14480911495055",
+    "semantic_hash": "a9eea6c3a97b9276ad14480911495055"
+  },
+  "projetos/index.md": {
+    "mtime": 1797256247.3491547,
+    "seen": 1797257257.6432781,
+    "ast_hash": "0a98e484e6839da4b25d4c0e74afab7b",
+    "semantic_hash": "0a98e484e6839da4b25d4c0e74afab7b"
   }
 }
