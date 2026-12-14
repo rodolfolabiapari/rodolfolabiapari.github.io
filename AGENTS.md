@@ -46,10 +46,10 @@ GitHub Pages, deployed from the `v5` branch via `.github/workflows/deploy.yml`. 
 To publish:
 
 1. `git add` and `git commit` the changes
-2. `git push github v5` (the `github` remote triggers the pipeline; `origin` is a local backup and never publishes)
+2. `git push github v5` (the `github` remote triggers the pipeline)
 3. Watch the run at https://github.com/rodolfolabiapari/rodolfolabiapari.github.io/actions
 
-Remotes: `github` (publish target), `origin` (home server backup), `quartz` (your fork), `upstream` (jackyzha0/quartz, read-only).
+Remotes: `github` (publish target), `quartz` (your fork), `upstream` (jackyzha0/quartz, read-only). The Forgejo `origin` was removed on 2026-12-14 because the repository returned 404; a pull mirror is the planned backup if it comes back.
 
 ## Gotchas
 
