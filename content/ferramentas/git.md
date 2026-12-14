@@ -1,22 +1,23 @@
 ---
-title: Git — mv, stash, rebase, difftool e conflitos
+title: "Git - mv, stash, rebase, difftool e conflitos"
 created: 2026-09-04
+updated: 2026-09-09
 draft: false
 tags:
+  - ferramenta
   - git
   - rebase
   - stash
   - conflitos
   - difftool
   - dicas
-description: Operações de git que uso com frequência mover arquivos, stashing, rebase, difftool e resolução de conflitos
+description: "Operações de git que uso com frequência: mover arquivos, stashing, rebase, difftool e resolução de conflitos."
 lang: pt-br
 enableToc: true
 aliases: []
-updated: 2026-09-09
 ---
 
-## Motivo desta Página
+## Motivo desta página
 
 Aqui guardarei algumas informações importantes que uso no meu dia a dia sobre #git.
 
@@ -110,9 +111,9 @@ No editor que abre:
 | `reword` | altera apenas a mensagem                |
 | `edit`   | pausa para alterar o conteúdo do commit |
 | `drop`   | remove o commit                         |
-| `fixup`  | como squash mas descarta a mensagem     |
+| `fixup`  | como o squash, mas descarta a mensagem  |
 
-### Rebase vs merge — quando usar
+### Rebase vs merge - quando usar
 
 | Rebase                                     | Merge                                 |
 | ------------------------------------------ | ------------------------------------- |
@@ -174,7 +175,7 @@ Para conflitos mais complexos, um merge tool ajuda:
 git mergetool             # abre ferramenta configurada (vimdiff, meld, etc.)
 ```
 
-No [[vi, vim e nvim|neovim]], plugins como `diffview.nvim`, ou o `GitSigns.nvim` tornam a resolução bem mais visual.
+No [[Vi Vim e Neovim|Neovim]], plugins como `diffview.nvim` ou o `GitSigns.nvim` tornam a resolução bem mais visual.
 
 ### Dica: stash antes de merge/rebase
 
@@ -213,5 +214,5 @@ git config --global diff.tool nvimdiff
 git config --global difftool.prompt false
 ```
 
-No [[vi, vim e nvim|neovim]], o `diffview.nvim` é a alternativa mais completa,
+No [[Vi Vim e Neovim|Neovim]], o `diffview.nvim` é a alternativa mais completa,
 com histórico e resolução de conflitos no mesmo lugar.

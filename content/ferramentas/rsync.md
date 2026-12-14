@@ -4,6 +4,7 @@ created: 2026-09-25
 updated: 2026-09-25
 draft: true
 tags:
+  - ferramenta
   - rsync
   - backup
   - shell
@@ -19,5 +20,5 @@ Nota sobre o `rsync` e os usos que faço dele.
 
 - Quais são os seus casos de uso reais: backup local, sync com servidor, espelhar diretórios, deploy?
 - Quer focar nos flags que você mais usa (`-avh`, `--delete`, `--exclude`, `-P`, `-z`)?
-- Vai comparar com alternativas (scp, rclone, syncthing)? Conectar com [[Homelab Project]]?
+- Vai comparar com alternativas (scp, rclone, syncthing)? Conectar com [[Projeto Homelab]]?
 - Quer incluir um exemplo de comando comentado para backup?

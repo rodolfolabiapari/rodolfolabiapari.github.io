@@ -1,9 +1,10 @@
 ---
-title: vim-fugitive - Comandos Úteis
+title: vim-fugitive - comandos úteis
 created: 2026-09-15
 updated: 2026-09-15
 draft: false
 tags:
+  - ferramenta
   - vim
   - fugitive
   - git
@@ -16,9 +17,9 @@ aliases: []
 
 O [vim-fugitive](https://github.com/tpope/vim-fugitive) é o plugin definitivo para Git dentro do Vim/Neovim. Ele expõe comandos Git como comandos Vim e usa o buffer atual como contexto.
 
-> Veja também o [[git|Guia de Git]] e a [[vi, vim e nvim|referência do Neovim]].
+> Veja também o [[git|Guia de Git]] e a [[Vi Vim e Neovim|referência do Neovim]].
 
-## Comandos Básicos
+## Comandos básicos
 
 | Comando             | Ação                                                   |
 | ------------------- | ------------------------------------------------------ |
@@ -29,7 +30,7 @@ O [vim-fugitive](https://github.com/tpope/vim-fugitive) é o plugin definitivo p
 | `:Gcommit`          | Abre editor para mensagem de commit                    |
 | `:Gpush` / `:Gpull` | Push e pull                                            |
 
-## O Símbolo `%` no Fugitive
+## O símbolo `%` no Fugitive
 
 No vim-fugitive, o `%` significa **o arquivo do buffer atual**. É usado em comandos `:Git` para referenciar o arquivo sem digitar o nome inteiro.
 
@@ -46,7 +47,7 @@ No vim-fugitive, o `%` significa **o arquivo do buffer atual**. É usado em coma
 
 Isso é equivalente a `:Gwrite` (para stage) e `:Gdiff` (para diff), mas dá mais flexibilidade com outros argumentos.
 
-## Navegação no Status
+## Navegação no status
 
 Ao abrir `:G`, o Fugitive mostra uma janela com arquivos modificados. Nela:
 
@@ -74,8 +75,8 @@ Ao abrir `:G`, o Fugitive mostra uma janela com arquivos modificados. Nela:
 ## Relacionados
 
 - [[git]] - comandos Git que uso no terminal
-- [[vi, vim e nvim]] - referência geral do Neovim
+- [[Vi Vim e Neovim]] - referência geral do Neovim
 
 ## Veja também
 
-- [[Guia de Estudos sobe Neovim]]
+- [[Guia de Estudos sobre Neovim]]

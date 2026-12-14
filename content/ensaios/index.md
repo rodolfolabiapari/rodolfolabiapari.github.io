@@ -6,7 +6,7 @@ draft: false
 tags:
   - ensaio
   - indice
-description: Ensaios e ideias em produção, do rascunho ao publicado.
+description: "Ensaios e ideias em produção, do rascunho ao publicado."
 lang: pt-br
 enableToc: true
 aliases:
@@ -17,17 +17,17 @@ Este é o mapa dos ensaios. Alguns links estão esmaecidos porque a nota ainda e
 
 ## Sociedade e história
 
-- [[escravidao|Sobre a escravidão]]
-- [[ia-guerra-responsabilidade|IA na guerra e a responsabilidade]]
+- [[Escravidão|Sobre a escravidão]]
+- [[IA na Guerra e a Responsabilidade|IA na guerra e a responsabilidade]]
 
 ## Computação
 
-- [[p-np|P = NP]]
+- [[P vs NP|P = NP]]
 - [[VHDL|VHDL, concorrência e a implementação do for]]
-- [[interface-homem-maquina|Por que os apps são ruins de usar]]
-- [[obsidian-ontologia|Obsidian e a ontologia cedo e em excesso]]
+- [[Interface Homem-Máquina|Por que os apps são ruins de usar]]
+- [[Obsidian e Ontologia|Obsidian e a ontologia cedo e em excesso]]
 
 ## Filosofia
 
-- [[extraordinario-ordinario|O extraordinário é o ordinário]]
-- [[excesso-falta|Todo excesso esconde uma falta]]
+- [[O Extraordinário É o Ordinário|O extraordinário é o ordinário]]
+- [[Excesso e Falta|Todo excesso esconde uma falta]]

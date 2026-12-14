@@ -45,7 +45,9 @@ function fileFor(urlPath) {
     candidates.push(join(target, "index.html"))
   }
 
-  return candidates.find((candidate) => existsSync(candidate) && statSync(candidate).isFile()) ?? null
+  return (
+    candidates.find((candidate) => existsSync(candidate) && statSync(candidate).isFile()) ?? null
+  )
 }
 
 const server = createServer((req, res) => {

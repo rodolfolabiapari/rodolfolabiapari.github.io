@@ -3,9 +3,13 @@ title: Ferramentas
 created: 2026-12-14
 updated: 2026-12-14
 draft: false
-description: Índice das ferramentas de terminal, desktop e publicação que uso.
+tags:
+  - ferramenta
+  - indice
+description: "Índice das ferramentas de terminal, desktop e publicação que uso."
 lang: pt-br
 enableToc: true
+aliases: []
 ---
 
 Ferramentas que uso no dia a dia, com os comandos e decisões que sempre esqueço.
@@ -34,12 +38,12 @@ Ferramentas que uso no dia a dia, com os comandos e decisões que sempre esqueç
 - [[Obsidian]] - Kanban, plugins e o workflow do vault.
 - [[Quartz]] - Como este blog é publicado.
 - [[Hugo]] - Alternativa de gerador de site estático.
-- [[iso-8601]] - Datas no formato ISO 8601 dentro do Obsidian.
+- [[ISO 8601]] - Datas no formato ISO 8601 dentro do Obsidian.
 - [[Inteligência Artificial]] - IA no dia a dia, sem hype.
 
 ## Segurança
 
-- [[gpg (GnuPG)|GPG]] - Security keys e assinatura de commits.
+- [[gpg|GPG]] - Security keys e assinatura de commits.
 - [[Gerando Senhas Fortes]] - Senhas, diceware e pass.
 
 ## Para relembrar

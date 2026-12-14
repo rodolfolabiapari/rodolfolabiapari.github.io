@@ -1,12 +1,13 @@
 ---
 title: Sobre mim
-draft: false
 created: 2026-09-08
 updated: 2026-12-14
+draft: false
 tags:
   - sobre
   - carreira
-description: Quem é Rodolfo Labiapari, formação e trajetória.
+  - indice
+description: "Quem é Rodolfo Labiapari, formação e trajetória."
 lang: pt-br
 enableToc: true
 aliases:

@@ -1,22 +1,23 @@
 ---
-title:
+title: macOS
 created: 2026-09-08
+updated: 2026-09-09
 draft: false
 tags:
+  - ferramenta
   - macos
   - brew
-description:
+description: Primeiros passos para configurar um Mac.
 lang: pt-br
 enableToc: true
 aliases: []
-updated: 2026-09-09
 ---
 
-As primeira coisa que fazemos ao ter um mac são:
+As primeiras coisas que fazemos ao ter um Mac são:
 
-1. install [[brew]]
-2. install [[kitty]]
-3. install caffeinate.
+1. instalar [[brew]]
+2. instalar [[kitty]]
+3. instalar o `caffeinate`.
 
 ## Veja também
 

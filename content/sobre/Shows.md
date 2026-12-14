@@ -1,53 +1,53 @@
 ---
-title: Shows That I have Been To
-date: 2024-02-04
+title: Shows que já fui
+created: 2026-09-08
+updated: 2026-09-09
 draft: false
 tags:
   - musica
   - shows
-  - wip
   - spotify
   - lastfm
   - setlistfm
-description: I hope this list will not have an end
+description: Lista de shows que já fui e os que ainda vou.
+lang: pt-br
 enableToc: true
-created: 2026-09-08
-updated: 2026-09-09
+aliases: []
 ---
 
-## What I am Listining To Righ Now
+## O que estou ouvindo agora
 
-I have some nice playlists at [my Spotify profile](https://open.spotify.com/user/rodolfolabiapari?si=2e947b9b1eac410f).
-My music history and shows went is also available in
-[LastFm](https://www.last.fm/user/rodolfo_lab) and [setlist.fm](https://www.setlist.fm/user/rodolfo_lab).
+Tenho boas playlists no [meu perfil do Spotify](https://open.spotify.com/user/rodolfolabiapari?si=2e947b9b1eac410f).
+Meu histórico musical e shows também estão disponíveis no
+[LastFm](https://www.last.fm/user/rodolfo_lab) e no [setlist.fm](https://www.setlist.fm/user/rodolfo_lab).
 
 ---
 
-## Concerts
+## Shows
 
-### Upcoming
+### Próximos
 
 - Rush
 - Eddie Vedder
-- foo fighter
+- Foo Fighters
 
-## Past Concerts
+## Shows passados
 
-To be organized:
+A organizar:
 
 - Biquini Cavadão
 - Capital Inicial
 - DakhaBrakha Ouro Preto (2016)
-- Detonautas (many times, I also have many photos with Tico)
-- Dias de Trutas (many times)
+- Detonautas (várias vezes; também tenho muitas fotos com o Tico)
+- Dias de Trutas (várias vezes)
 - Far From Alaska
 - Humberto Gessinger
 - Nando Reis (2x)
 - Roupa Nova
 - RPM (Ainda ganhei palheta)
 - Samuel Rosa
-- Sepultura (many many times) (I have photos with all them)
-- Skank (2 times)
+- Sepultura (muitas vezes) (tenho fotos com todos eles)
+- Skank (2 vezes)
 
 ## 2012
 
@@ -67,13 +67,13 @@ To be organized:
 
 | Data       | Evento / Local | Artista                              | Setlist | Informações Adicionais |
 | ---------- | -------------- | ------------------------------------ | ------- | ---------------------- |
-| 24/08/2016 | Ouro Preto     | Orquestra de Ouro Preto toca Beatles | —       |                        |
+| 24/08/2016 | Ouro Preto     | Orquestra de Ouro Preto toca Beatles | -       |                        |
 
 ## 2017
 
 | Data       | Evento / Local | Artista                              | Setlist | Informações Adicionais                           |
 | ---------- | -------------- | ------------------------------------ | ------- | ------------------------------------------------ |
-| 23/08/2017 | Ouro Preto     | Ummagumma – The Brazilian Pink Floyd | —       | Quando tocaram _Comfortably Numb_ é de arrepiar. |
+| 23/08/2017 | Ouro Preto     | Ummagumma - The Brazilian Pink Floyd | -       | Quando tocaram _Comfortably Numb_ é de arrepiar. |
 
 ## 2018
 
@@ -86,7 +86,7 @@ To be organized:
 | Data       | Evento / Local      | Artista     | Setlist                                                                                                        | Informações Adicionais                                                                       |
 | ---------- | ------------------- | ----------- | -------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | 06/03/2020 | Mister Rock Bar, BH | Powerwolf   | [setlist](https://www.setlist.fm/setlist/powerwolf/2020/mister-rock-bar-belo-horizonte-brazil-439983b7.html)   |                                                                                              |
-| 06/03/2020 | Mister Rock Bar, BH | Amon Amarth | [setlist](https://www.setlist.fm/setlist/amon-amarth/2020/mister-rock-bar-belo-horizonte-brazil-4b9983b6.html) | Bando de loiros suécos suados fazendo headbanging tocando metal melódico de altíssimo nível! |
+| 06/03/2020 | Mister Rock Bar, BH | Amon Amarth | [setlist](https://www.setlist.fm/setlist/amon-amarth/2020/mister-rock-bar-belo-horizonte-brazil-4b9983b6.html) | Bando de loiros suecos suados fazendo headbanging tocando metal melódico de altíssimo nível! |
 
 ## 2022
 
@@ -98,7 +98,7 @@ To be organized:
 
 | Data       | Evento / Local                     | Artista               | Setlist                                                                                                                                 | Informações Adicionais                                                                                              |
 | ---------- | ---------------------------------- | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| 18/03/2023 |                                    | Ventania              | —                                                                                                                                       | Não consegui nem chegar perto, de tão lotado que tava.                                                              |
+| 18/03/2023 |                                    | Ventania              | -                                                                                                                                       | Não consegui nem chegar perto, de tão lotado que tava.                                                              |
 | 30/04/2023 | Festival Divino Rock 20 anos       | Angra                 | [setlist](https://www.setlist.fm/setlist/angra/2023/estancia-marisa-bezerrao-divinopolis-brazil-3bb87ca0.html)                          |                                                                                                                     |
 | 30/04/2023 | Festival Divino Rock 20 anos       | Sepultura             | [setlist](https://www.setlist.fm/setlist/sepultura/2023/estancia-marisa-bezerrao-divinopolis-brazil-3bb87ca8.html)                      | Tenho [[Conquistas e Lembranças#Foto com todos os integrantes do Sepultura (formação de 2015)\|até foto com eles]]. |
 | 30/04/2023 | Festival Divino Rock 20 anos       | Mad Chicken           | [setlist](https://www.setlist.fm/setlist/mad-chicken/2023/estancia-marisa-bezerrao-divinopolis-brazil-3349e4f5.html)                    |                                                                                                                     |
@@ -109,7 +109,7 @@ To be organized:
 | 01/07/2023 | Festival Rock Uai                  | Paulo Ricardo         | [setlist](https://www.setlist.fm/setlist/paulo-ricardo/2023/parque-de-exposicoes-divinopolis-divinopolis-brazil-3ba7fc7c.html)          |                                                                                                                     |
 | 01/07/2023 | Festival Rock Uai                  | Pitty                 | [setlist](https://www.setlist.fm/setlist/pitty/2023/parque-de-exposicoes-divinopolis-divinopolis-brazil-23a7fc7b.html)                  |                                                                                                                     |
 | 09/09/2023 | Arena Meu Rival Venceu, BH         | Maroon 5              | [setlist](https://www.setlist.fm/setlist/maroon-5/2023/arena-mrv-belo-horizonte-brazil-33a2d8f9.html)                                   |                                                                                                                     |
-| 09/09/2023 | Arena Meu Rival Venceu, BH         | Jota Quest            | —                                                                                                                                       |                                                                                                                     |
+| 09/09/2023 | Arena Meu Rival Venceu, BH         | Jota Quest            | -                                                                                                                                       |                                                                                                                     |
 | 25/10/2023 | Arena Hall, BH                     | Evanescence           | [setlist](https://www.setlist.fm/setlist/evanescence/2023/arena-hall-belo-horizonte-brazil-4ba0c332.html)                               | Maravilhosa. Se vier 10 vezes, vou as 20.                                                                           |
 | 25/10/2023 | Arena Hall, BH                     | Ego Kill Talent       | [setlist](https://www.setlist.fm/setlist/ego-kill-talent/2023/arena-hall-belo-horizonte-brazil-5ba0c330.html)                           |                                                                                                                     |
 | 04/11/2023 | Estádio Olímpico Nilton Santos, RJ | Red Hot Chili Peppers | [setlist](https://www.setlist.fm/setlist/red-hot-chili-peppers/2023/estadio-olimpico-nilton-santos-rio-de-janeiro-brazil-4ba0473a.html) | Amei o show! Odiei o estádio.                                                                                       |
@@ -121,7 +121,7 @@ To be organized:
 
 | Data       | Evento / Local               | Artista                                                    | Setlist                                                                                                                                                  | Informações Adicionais                                                                                                                                  |
 | ---------- | ---------------------------- | ---------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 29/01/2024 | Arena Hall, BH               | Slash, Myles Kennedy & The Conspirators                    | [setlist](https://www.setlist.fm/setlist/slash-featuring-myles-kennedy-and-the-conspirators/2024/arena-hall-belo-horizonte-brazil-53accf4d.html)         | Ver Myles cantar e Slash tocar até uma guitarra havaina foi absurdo!                                                                                    |
+| 29/01/2024 | Arena Hall, BH               | Slash, Myles Kennedy & The Conspirators                    | [setlist](https://www.setlist.fm/setlist/slash-featuring-myles-kennedy-and-the-conspirators/2024/arena-hall-belo-horizonte-brazil-53accf4d.html)         | Ver Myles cantar e Slash tocar até uma guitarra havaiana foi absurdo!                                                                                   |
 | 10/03/2024 | Festival I Wanna Be, BH      | A Day to Remember                                          | [setlist](https://www.setlist.fm/setlist/a-day-to-remember/2024/estadio-independencia-belo-horizonte-brazil-3baa94a4.html)                               |                                                                                                                                                         |
 | 10/03/2024 | Festival I Wanna Be, BH      | All Time Low                                               | [setlist](https://www.setlist.fm/setlist/all-time-low/2024/estadio-independencia-belo-horizonte-brazil-2baa948e.html)                                    |                                                                                                                                                         |
 | 10/03/2024 | Festival I Wanna Be, BH      | Asking Alexandria                                          | [setlist](https://www.setlist.fm/setlist/asking-alexandria/2024/estadio-independencia-belo-horizonte-brazil-2baa9482.html)                               |                                                                                                                                                         |
@@ -142,7 +142,7 @@ To be organized:
 | 28/09/2024 | 2a Edição 2000 Rock Fest, BH | Detonautas Acústico 20 Anos                                | [setlist](https://www.setlist.fm/setlist/detonautas-roque-clube/2024/mineirao-esplanada-belo-horizonte-brazil-3b532448.html)                             | Eu queria muito ver eles tocarem o show acústico e consegui.                                                                                            |
 | 28/09/2024 | 2a Edição 2000 Rock Fest, BH | Marcão Britto e Thiago Castanho (Charlie Brown JR 30 anos) | [setlist](https://www.setlist.fm/setlist/marcao-britto-and-thiago-castanho-charlie-brown-jr/2024/mineirao-esplanada-belo-horizonte-brazil-3b532440.html) |                                                                                                                                                         |
 | 28/09/2024 | 2a Edição 2000 Rock Fest, BH | Gabriel O Pensador                                         | [setlist](https://www.setlist.fm/setlist/gabriel-o-pensador/2024/mineirao-esplanada-belo-horizonte-brazil-2b532432.html)                                 | Incrível! Baixista Russa é do caraleo.                                                                                                                  |
-| 16/11/2024 | Allianz Parque, SP           | Linkin Park                                                | [setlist](https://www.setlist.fm/setlist/linkin-park/2024/allianz-parque-sao-paulo-brazil-73536229.html)                                                 | Vimos ao vivo eles tocarem uma das músicas do álbum novo From Zeero que estava prestes a sair e que ainda era inédita. Acho que foi a canção Two Faced. |
+| 16/11/2024 | Allianz Parque, SP           | Linkin Park                                                | [setlist](https://www.setlist.fm/setlist/linkin-park/2024/allianz-parque-sao-paulo-brazil-73536229.html)                                                 | Vimos ao vivo eles tocarem uma das músicas do álbum novo From Zero, que estava prestes a sair e que ainda era inédita. Acho que foi a canção Two Faced. |
 | 16/11/2024 | Allianz Parque, SP           | Ego Kill Talent                                            | [setlist](https://www.setlist.fm/setlist/ego-kill-talent/2024/allianz-parque-sao-paulo-brazil-73513a09.html)                                             |                                                                                                                                                         |
 | 10/12/2024 | Befly Hall, BH               | Dream Theater, Tour 40 Anos                                | [setlist](https://www.setlist.fm/setlist/dream-theater/2024/befly-hall-belo-horizonte-brazil-3553133.html)                                               | Primeira vez arrastando minha esposa pra um show PROG de 3 horas!                                                                                       |
 
@@ -160,19 +160,19 @@ To be organized:
 
 ## 2026
 
-| Data       | Evento / Local     | Artista                                                                       | Setlist                                                                                                        | Informações Adicionais                                                                                                                                                                                                                                                                                                                                              |
-| ---------- | ------------------ | ----------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 31/01/2026 | Allianz Parque, SP | Mr. Bungle                                                                    | [setlist](https://www.setlist.fm/setlist/mr-bungle/2026/allianz-parque-sao-paulo-brazil-1b4179e8.html)         | Minha descoberta do ano, e ele ainda tocou Retrovertigo. Andreas do #sepultura tocou junto com eles todo o show! O Mike Patton, tinha acabado de fazer uma tatuagem na mão de [abstenção de álcool e drogas](https://metal-stop.com/faith-no-more-mr-bungle-frontman-mike-patton-gets-new-hand-tattoos/) pelo que eu me lembro.![[Pasted image 20260908171829.jpg]] |
-| 31/01/2026 | Allianz Parque, SP | A Day to Remember                                                             | [setlist](https://www.setlist.fm/setlist/a-day-to-remember/2026/allianz-parque-sao-paulo-brazil-134179d9.html) |                                                                                                                                                                                                                                                                                                                                                                     |
-| 31/01/2026 | Allianz Parque, SP | Avenged Sevenfold                                                             | [setlist](https://www.setlist.fm/setlist/avenged-sevenfold/2026/allianz-parque-sao-paulo-brazil-b4179ee.html)  |                                                                                                                                                                                                                                                                                                                                                                     |
-| 12/05/2026 | Befly Hall, BH     | #dream-theater toca álbum _Parasomnia_ na íntegra + feat. A Change of Seasons | [setlist](https://www.setlist.fm/setlist/dream-theater/2026/befly-hall-belo-horizonte-brazil-5b4c77d4.html)    | Eu ainda não acredito que vi o álbum tocado inteiro E _A Change of Seasons_ na íntegra na minha frente! Chegaram até a tocaar _Wish you were here_ do Pink Floyd.                                                                                                                                                                                                   |
-|            | Arcos, MG          | Raimundos                                                                     |                                                                                                                |                                                                                                                                                                                                                                                                                                                                                                     |
+| Data       | Evento / Local     | Artista                                                                       | Setlist                                                                                                        | Informações Adicionais                                                                                                                                                                                                                                                                                                                                      |
+| ---------- | ------------------ | ----------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 31/01/2026 | Allianz Parque, SP | Mr. Bungle                                                                    | [setlist](https://www.setlist.fm/setlist/mr-bungle/2026/allianz-parque-sao-paulo-brazil-1b4179e8.html)         | Minha descoberta do ano, e ele ainda tocou Retrovertigo. Andreas do #sepultura tocou junto com eles todo o show! O Mike Patton, tinha acabado de fazer uma tatuagem na mão de [abstenção de álcool e drogas](https://metal-stop.com/faith-no-more-mr-bungle-frontman-mike-patton-gets-new-hand-tattoos/) pelo que eu me lembro.![[show-mr-bungle-2026.jpg]] |
+| 31/01/2026 | Allianz Parque, SP | A Day to Remember                                                             | [setlist](https://www.setlist.fm/setlist/a-day-to-remember/2026/allianz-parque-sao-paulo-brazil-134179d9.html) |                                                                                                                                                                                                                                                                                                                                                             |
+| 31/01/2026 | Allianz Parque, SP | Avenged Sevenfold                                                             | [setlist](https://www.setlist.fm/setlist/avenged-sevenfold/2026/allianz-parque-sao-paulo-brazil-b4179ee.html)  |                                                                                                                                                                                                                                                                                                                                                             |
+| 12/05/2026 | Befly Hall, BH     | #dream-theater toca álbum _Parasomnia_ na íntegra + feat. A Change of Seasons | [setlist](https://www.setlist.fm/setlist/dream-theater/2026/befly-hall-belo-horizonte-brazil-5b4c77d4.html)    | Eu ainda não acredito que vi o álbum tocado inteiro E _A Change of Seasons_ na íntegra na minha frente! Chegaram até a tocar _Wish You Were Here_ do Pink Floyd.                                                                                                                                                                                            |
+|            | Arcos, MG          | Raimundos                                                                     |                                                                                                                |                                                                                                                                                                                                                                                                                                                                                             |
 
 ## 2027
 
-Waiting for...
+Aguardando...
 
-![[Pasted image 20260909095527.jpg]]
+![[shows-2027-espera.jpg]]
 
 ## Veja também
 

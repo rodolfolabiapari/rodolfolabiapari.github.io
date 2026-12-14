@@ -6,10 +6,10 @@ views:
         - file.ext == "md"
     order:
       - file.name
-      - draft
       - title
       - created
       - updated
+      - draft
       - tags
       - description
       - lang

@@ -1,21 +1,22 @@
 ---
-title: GNU Stow — gerenciamento de dotfiles
+title: GNU Stow - gerenciamento de dotfiles
 created: 2026-09-04
+updated: 2026-09-09
 draft: false
 tags:
+  - ferramenta
   - linux
   - dotfiles
   - stow
   - bash
   - zsh
   - tmux
-  - nvim
+  - neovim
   - git
-description: Gerenciando dotfiles com GNU Stow — sem templating, sem mágica
+description: "Gerenciando dotfiles com GNU Stow - sem templating, sem mágica."
 lang: pt-br
 enableToc: true
 aliases: []
-updated: 2026-09-09
 ---
 
 ## O que é
@@ -36,34 +37,34 @@ cd ~/.dotfiles
 ./bootstrap.sh
 ```
 
-O `bootstrap.sh` detecta seu SO (Arch, Debian-based ou macOS) e:
+O `bootstrap.sh` detecta seu SO (Arch, baseado em Debian ou macOS) e:
 
 1. Instala o `stow` automaticamente
 2. Pergunta se quer instalar os pacotes base (git, zsh, tmux, nvim, starship, ripgrep, fd, eza, bat, fzf, zoxide)
-3. Stow all packages, criando os symlinks de `~` para `~/.dotfiles/`
+3. Faz stow de todos os packages, criando os symlinks de `~` para `~/.dotfiles/`
 
 ## O que é gerenciado
 
-| Package     | Path                                                         | Cross-platform |
-| ----------- | ------------------------------------------------------------ | :------------: |
-| `bash`      | `~/.bashrc`, `~/.bash_profile`, `~/.profile`, `~/.bashrc.d/` |       ✓        |
-| `zsh`       | `~/.zshrc`                                                   |       ✓        |
-| `scripts`   | `~/.local/bin/` (scripts pessoais)                           |       ✓        |
-| `starship`  | `~/.config/starship.toml`                                    |       ✓        |
-| `tmux`      | `~/.config/tmux/`                                            |       ✓        |
-| `git`       | `~/.config/git/config`                                       |       ✓        |
-| `nvim`      | `~/.config/nvim/` (lazy.nvim)                                |       ✓        |
-| `alacritty` | `~/.config/alacritty/`                                       |       ✓        |
-| `kitty`     | `~/.config/kitty/`                                           |       ✓        |
-| `foot`      | `~/.config/foot/`                                            |   Linux only   |
-| `ghostty`   | `~/.config/ghostty/`                                         |       ✓        |
-| `omarchy`   | `~/.config/omarchy/`                                         |   Arch only    |
-| `btop`      | `~/.config/btop/`                                            |   Linux only   |
+| Package     | Caminho                                                      | Multiplataforma |
+| ----------- | ------------------------------------------------------------ | :-------------: |
+| `bash`      | `~/.bashrc`, `~/.bash_profile`, `~/.profile`, `~/.bashrc.d/` |       sim       |
+| `zsh`       | `~/.zshrc`                                                   |       sim       |
+| `scripts`   | `~/.local/bin/` (scripts pessoais)                           |       sim       |
+| `starship`  | `~/.config/starship.toml`                                    |       sim       |
+| `tmux`      | `~/.config/tmux/`                                            |       sim       |
+| `git`       | `~/.config/git/config`                                       |       sim       |
+| `nvim`      | `~/.config/nvim/` (lazy.nvim)                                |       sim       |
+| `alacritty` | `~/.config/alacritty/`                                       |       sim       |
+| `kitty`     | `~/.config/kitty/`                                           |       sim       |
+| `foot`      | `~/.config/foot/`                                            |  Apenas Linux   |
+| `ghostty`   | `~/.config/ghostty/`                                         |       sim       |
+| `omarchy`   | `~/.config/omarchy/`                                         |   Apenas Arch   |
+| `btop`      | `~/.config/btop/`                                            |  Apenas Linux   |
 
 ## Fluxo do dia a dia
 
 ```bash
-# Edita normal — o symlink já reflete no repositório
+# Edita normal - o symlink já reflete no repositório
 nvim ~/.config/tmux/tmux.conf
 
 # Commit e push
@@ -73,16 +74,16 @@ git commit -m "tmux: change prefix to C-a"
 git push
 ```
 
-## Makefile shortcuts
+## Atalhos do Makefile
 
 ```bash
-make stow      # Re-stow all packages (refresh symlinks)
+make stow      # Reaplica o stow em todos os packages (atualiza symlinks)
 make unstow    # Remove todos os symlinks
-make rehome    # Unstow → stow (refresh completo)
+make rehome    # Unstow -> stow (refresh completo)
 make list      # Lista todos os packages gerenciados
 ```
 
-## Adicionar um novo package
+## Adicionar um novo pacote
 
 ```bash
 # 1. Cria a estrutura espelhada dentro de dotfiles
@@ -91,7 +92,7 @@ mkdir -p ~/.dotfiles/newpkg/.config/newpkg
 # 2. Move o config real para lá
 mv ~/.config/newpkg/config.yml ~/.dotfiles/newpkg/.config/newpkg/
 
-# 3. Stow ele
+# 3. Aplica o stow nele
 stow -d ~/.dotfiles newpkg
 
 # 4. Commit
@@ -108,4 +109,4 @@ make stow   # recria ou atualiza os symlinks
 
 ## Veja também
 
-- [[Homelab Project]]
+- [[Projeto Homelab]]

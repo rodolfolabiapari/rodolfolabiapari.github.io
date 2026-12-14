@@ -1,20 +1,21 @@
 ---
 title: Conventional Commits
 created: 2026-09-08
+updated: 2026-09-09
 draft: false
 tags:
+  - ferramenta
   - git
   - conventional-commits
-description:
+description: Referência sobre Conventional Commits e quando uso.
 lang: pt-br
 enableToc: true
 aliases: []
-updated: 2026-09-09
 ---
 
 Disponível em <https://www.conventionalcommits.org/en/v1.0.0/>.
 
-Comece a ler pelo [Summary](https://www.conventionalcommits.org/en/v1.0.0/#summary).
+Comece a ler pelo [resumo](https://www.conventionalcommits.org/en/v1.0.0/#summary).
 
 > _Não faço cc para tudo._
 

@@ -1,22 +1,23 @@
 ---
 title: Catppuccin
 created: 2026-09-08
+updated: 2026-09-09
 draft: false
 tags:
+  - ferramenta
   - catppuccin
   - tema
-description:
+description: Meu uso do tema Catppuccin e a experiência recente com Tokyo Night.
 lang: pt-br
 enableToc: true
 aliases: []
-updated: 2026-09-09
 ---
 
-Eu sempre utilizei o [Catppuccin] como tema principal em todos os meu dispositívos o máximo possível. Estou falando de [[Omarchy]], [[Obsidian]], [[vi, vim e nvim]], [[tmux]] e afins...
+Eu sempre utilizei o [Catppuccin](https://catppuccin.com/) como tema principal em todos os meus dispositivos, o máximo possível. Estou falando de [[Omarchy]], [[Obsidian]], [[Vi Vim e Neovim]], [[tmux]] e afins...
 
-Mas recentemente eu, por um descuido meu, configurei o meu plugin `render-markdown.nvim` (disponivel em [render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim)) do [[vi, vim e nvim]] para o tema [tokionight](https://tokyonight.org/) especificamente o `tokionight-night` e eu to maravilhado.
+Mas recentemente eu, por um descuido meu, configurei o meu plugin `render-markdown.nvim` (disponível em [render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim)) do [[Vi Vim e Neovim]] para o tema [Tokyo Night](https://tokyonight.org/), especificamente o `tokyonight-night`, e eu estou maravilhado.
 
-Futuramente posso vir aqui e fazer atualizações sobre.
+Futuramente posso voltar aqui e atualizar isso.
 
 ## Veja também
 

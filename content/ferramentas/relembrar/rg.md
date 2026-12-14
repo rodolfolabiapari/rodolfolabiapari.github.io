@@ -1,22 +1,22 @@
 ---
-title: ripgrep (rg) - --vimgrep e :cfile
+title: "ripgrep (rg) - --vimgrep e :cfile"
 created: 2026-09-15
 updated: 2026-09-15
 draft: false
 tags:
+  - ferramenta
   - rg
-  - ripgrep
   - grep
   - neovim
   - quickfix
   - busca
-description: Como usar rg com --vimgrep e carregar resultados no quickfix do Neovim com :cfile
+description: "Como usar rg com --vimgrep e carregar resultados no quickfix do Neovim com :cfile"
 lang: pt-br
 enableToc: true
 aliases: []
 ---
 
-O [ripgrep](https://github.com/BurntSushi/ripgrep) (`rg`) é uma ferramenta de busca recursiva ultra-rápida. Além da [[glob|filtragem por glob]] e da engine [[regex|regex PCRE (Rust)]], o `rg` tem um modo específico para integração com editores: `--vimgrep`.
+O [ripgrep](https://github.com/BurntSushi/ripgrep) (`rg`) é uma ferramenta de busca recursiva ultra-rápida. Além da [[Glob|filtragem por glob]] e da engine [[Regex|regex PCRE (Rust)]], o `rg` tem um modo específico para integração com editores: `--vimgrep`.
 
 ## `--vimgrep`
 
@@ -42,7 +42,7 @@ rg "TODO|FIXME" --vimgrep > .quickfix
 
 Agora você pode navegar pelos resultados com `:cnext` (`:cn`), `:cprev` (`:cp`) e `:copen` para abrir a janela quickfix.
 
-## Workflow Completo (sem arquivo temporário)
+## Workflow completo (sem arquivo temporário)
 
 No Neovim, dá para usar o `rg` diretamente sem criar arquivo intermediário:
 
@@ -54,7 +54,7 @@ No Neovim, dá para usar o `rg` diretamente sem criar arquivo intermediário:
 
 O Neovim entende a saída do `rg` e popula o quickfix automaticamente.
 
-## Atalhos Úteis
+## Atalhos úteis
 
 | Comando            | Ação                              |
 | ------------------ | --------------------------------- |
@@ -68,6 +68,6 @@ O Neovim entende a saída do `rg` e popula o quickfix automaticamente.
 ## Relacionados
 
 - [[Uso de cat com rg e xargs]] - pipe do rg com xargs para copiar arquivos
-- [[glob|Glob]] - filtragem de arquivos com `-g`
-- [[regex|Regex (Rust PCRE)]] - sintaxe regex para os padrões
-- [[vi, vim e nvim]] - referência do Neovim
+- [[Glob|Glob]] - filtragem de arquivos com `-g`
+- [[Regex|Regex (Rust PCRE)]] - sintaxe regex para os padrões
+- [[Vi Vim e Neovim]] - referência do Neovim

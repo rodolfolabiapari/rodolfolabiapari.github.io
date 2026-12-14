@@ -1,24 +1,25 @@
 ---
 title: tmux
 created: 2026-09-04
+updated: 2026-09-09
 draft: false
 tags:
+  - ferramenta
   - tmux
   - terminal
   - multiplexer
-description: Terminal multiplexer, sessões, janelas e painéis
+description: "Terminal multiplexer, sessões, janelas e painéis"
 lang: pt-br
 enableToc: true
 aliases: []
-updated: 2026-09-09
 ---
 
 ## O que é
 
-#tmux é um terminal multiplexer. Permite gerenciar múltiplas sessões, janelas e
+O #tmux é um terminal multiplexer. Permite gerenciar múltiplas sessões, janelas e
 painéis dentro de um único terminal, persistindo processos mesmo após desconexão.
 
-> A palavra multiplexador é muito legal. Lembra das minhas aulas da graduação de Redes Móveis, falando sobre #FDMA, #TDMA, #CDMA #OFDMA, espectivamente sendo Redes 1G, 2G (GSM), 3G, 4 e 5G.
+> A palavra multiplexador é muito legal. Lembra das minhas aulas da graduação de Redes Móveis, falando sobre #fdma, #tdma, #cdma #ofdma, espectivamente sendo Redes 1G, 2G (GSM), 3G, 4 e 5G.
 
 ## Conceitos
 
@@ -57,11 +58,11 @@ tmux kill-session -t nome # encerrar sessão
 - Uso `set -g mouse on` para navegação com mouse
 - Mapeio `prefix |` para split horizontal (espelha o `prefix -` do padrão)
 
-## Minhas Configurações
+## Minhas configurações
 
 Você pode ver minhas configurações de [[tmux]] dentro do meu [repositório](https://github.com/rodolfolabiapari/dotfiles/blob/master/tmux/.config/tmux/tmux.conf) de [[Stow Dotfiles]].
 
 ## Veja também
 
-- [[vi, vim e nvim]]
+- [[Vi Vim e Neovim]]
 - [[Omarchy]]

@@ -1,20 +1,23 @@
 ---
-title: Find Me
+title: Encontre-me
 created: 2024-02-04
+updated: 2026-09-09
 draft: false
 tags:
   - social-media
   - publicacoes
-  - pgp
+  - gpg
   - credenciais
   - ufop
   - ifmg
   - contato
 description: Principais links das minhas redes
-updated: 2026-09-09
+lang: pt-br
+enableToc: true
+aliases: []
 ---
 
-## Technology Subject
+## Tecnologia
 
 - [Lattes CNPq](http://lattes.cnpq.br/7459046239105308);
 - [ORCID](https://orcid.org/0009-0002-6719-800X);
@@ -22,27 +25,27 @@ updated: 2026-09-09
 - [iMobilis Laboratory' Science Blog - Mobile Computer](https://www2.decom.ufop.br/imobilis/author/rodolfo/);
 - [Instituto Brasileiro de Informação em Ciência e Tecnologia (ibict)](https://oasisbr.ibict.br/vufind/Author/Home?author=Guimar%C3%A3es%2C+Rodolfo+Labiapari+Mansur);
 - [Credential.net](https://www.credential.net/profile/rodolfolabiapari/wallet);
-- [CloudSkillsBost](https://partner.cloudskillsboost.google/public_profiles/60716fde-b71f-44cb-9176-d7da09834180);
+- [CloudSkillsBoost](https://partner.cloudskillsboost.google/public_profiles/60716fde-b71f-44cb-9176-d7da09834180);
 - [Credly.com](https://credly.com/users/rodolfolabiapari);
 - [Bitcoin](https://bitref.com/3QMWVgnDu6pwZuVrvmpQw6arQqVKi2sxcJ);
-- [PGP/GPG](https://keys.openpgp.org/search?q=E240754FEDFB405556D82A173A0990FAE12D319E"). Go check my GPG key in [[Contato via Criptografia GPG]].
-- Want to support? Check [[Doações]].
+- [PGP/GPG](https://keys.openpgp.org/search?q=E240754FEDFB405556D82A173A0990FAE12D319E). Veja minha chave GPG em [[Contato via Criptografia GPG]].
+- Quer apoiar? Veja [[Doações]].
 
-## Languages
+## Idiomas
 
-Check [[idiomas]] — português (nativo), inglês (professional working), espanhol (elementar).
+Check [[Idiomas]] - português (nativo), inglês (professional working), espanhol (elementar).
 
-## Social Media
+## Redes sociais
 
-### Music
+### Música
 
-Go check my [Last.fm](https://www.last.fm/user/rodolfo_lab) and [Spotify](https://open.spotify.com/user/rodolfolabiapari?si=2e947b9b1eac410f) profiles.
+Veja meus perfis no [Last.fm](https://www.last.fm/user/rodolfo_lab) e no [Spotify](https://open.spotify.com/user/rodolfolabiapari?si=2e947b9b1eac410f).
 
-## Books
+## Livros
 
-I used to use [Skoob](https://www.skoob.com.br/usuario/6695112-rodolfo_lab) but not anymore. I record all the reading data in my own personal [[Homelab Project]] applications and [[Leitura]]s page.
+Eu usava o [Skoob](https://www.skoob.com.br/usuario/6695112-rodolfo_lab), mas não uso mais. Registro todos os dados de leitura nas aplicações pessoais do [[Projeto Homelab]] e na página de [[Leitura]].
 
-## Games
+## Jogos
 
 - [Steam](https://steamcommunity.com/id/rodolfolabiapari/).
 

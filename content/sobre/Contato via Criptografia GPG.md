@@ -1,28 +1,31 @@
 ---
-title: Security Contact
+title: Contato de segurança
 created: 2024-03-04
+updated: 2026-09-09
 draft: false
 tags:
   - gpg
   - contato
   - seguranca
-description: ""
-updated: 2026-09-09
+description: Contato via criptografia GPG e validações de segurança.
+lang: pt-br
+enableToc: true
+aliases: []
 ---
 
-> [!info] You can also contact me in [[Encontre-me]].
+> [!info] Você também pode me encontrar em [[Encontre-me]].
 
-## Security Contact and Validations
+## Contato de segurança e validações
 
-#PGP available [here (E240754FEDFB405556D82A173A0990FAE12D319E)](https://keys.openpgp.org/search?q=E240754FEDFB405556D82A173A0990FAE12D319E).
+Chave #gpg disponível [aqui (E240754FEDFB405556D82A173A0990FAE12D319E)](https://keys.openpgp.org/search?q=E240754FEDFB405556D82A173A0990FAE12D319E).
 
-Or here
+Ou aqui
 
 ```bash
 gpg --search rodolfolabiapari@gmail.com
 ```
 
-Also here
+Também aqui
 
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
@@ -70,4 +73,4 @@ P3YfN2VUiGSo5NDeeQzbJ4bl7x7z+dLIX/JwkUw09kEm/uOiKclaNciq3ky1
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
-Try it. It is fun and worth it. It is describe in [[gpg (GnuPG)]] page.
+Experimente. É divertido e vale a pena. Está descrito na página [[gpg]].

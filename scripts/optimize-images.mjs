@@ -7,7 +7,15 @@
 //
 // --check exits 1 when a large/oversized raster image still exists, so CI or a
 // pre-commit hook can block it. Small images below --min-size are left alone.
-import { existsSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs"
+import {
+  existsSync,
+  readdirSync,
+  readFileSync,
+  renameSync,
+  rmSync,
+  statSync,
+  writeFileSync,
+} from "node:fs"
 import { basename, extname, join, relative } from "node:path"
 import sharp from "sharp"
 
@@ -142,14 +150,14 @@ async function main() {
     return
   }
 
-  const map = new Map(
-    planned.map((item) => [item.name, basename(item.target)]),
-  )
+  const map = new Map(planned.map((item) => [item.name, basename(item.target)]))
 
   console.log(`\n${dryRun ? "Would convert" : "Converting"} ${planned.length} image(s):`)
   let saved = 0
   for (const item of planned) {
-    console.log(`  ${item.name} -> ${basename(item.target)} (${formatMb(item.stat.size)} -> ${formatMb(item.outputSize)})`)
+    console.log(
+      `  ${item.name} -> ${basename(item.target)} (${formatMb(item.stat.size)} -> ${formatMb(item.outputSize)})`,
+    )
     saved += item.stat.size - item.outputSize
   }
   console.log(`Estimated savings: ${formatMb(saved)}`)

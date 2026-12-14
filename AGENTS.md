@@ -27,9 +27,51 @@ All content lives in `content/` as Markdown files with Obsidian-style frontmatte
 
 Links to notes that do not exist yet (including drafts) are intentional digital-garden markers. Quartz adds the `broken` class and dims them; the build warns, but that is expected. Do not remove the link to "fix" the warning.
 
-Templates live in `content/Templates/`: `blog-post-template.md`, `nota-curta.md`, `ensaio.md` and `ferramenta.md`. The folder is ignored by the site and by graphify.
+Templates live in `content/templates/`: `blog-post-template.md`, `nota-curta.md`, `ensaio.md` and `ferramenta.md`. The folder is ignored by the site and by graphify.
 
 Obsidian config (`content/.obsidian/`) is versioned (except `workspace.json` which is gitignored since it contains personal window state).
+
+### Frontmatter
+
+Every note, including folder indexes, uses the same nine fields in this order:
+
+```yaml
+---
+title: Titulo em sentence case
+created: 2026-09-08
+updated: 2026-09-08
+draft: false
+tags:
+  - ferramenta
+description: Uma frase curta descrevendo a nota
+lang: pt-br
+enableToc: true
+aliases: []
+---
+```
+
+- `title` and `description` are required and must not be empty.
+- `created` and `updated` use `YYYY-MM-DD`; do not use the legacy `date` field.
+- `draft`, `enableToc`, `tags` and `aliases` are always present. `tags` and `aliases` are lists, even when empty.
+- `lang` is always `pt-br`.
+- `enableToc` is `true` when the note has enough structure to justify a table of contents, `false` for short notes and short indexes.
+
+### Filenames and folders
+
+- Note filenames use Title Case with spaces and no commas or parentheses: `Guia de Estudos sobre Neovim.md`.
+- Connectors stay lowercase (`de`, `da`, `do`, `das`, `dos`, `e`, `em`, `para`, `sobre`, `com`, `sem`).
+- Acronyms and brands keep their official casing: `VHDL.md`, `macOS.md`, `ISO 8601.md`, `Neovim`.
+- Single-word commands and tools keep their official lowercase form: `brew.md`, `git.md`, `gpg.md`, `rg.md`, `tmux.md`, `rsync.md`.
+- Single-word concepts and personal notes use Title Case: `Glob.md`, `Regex.md`, `Idiomas.md`, `Hipoglicêmico.md`.
+- Index files stay lowercase: `index.md`.
+- Renaming a note requires updating wikilinks/embeds and adding the old filename to `aliases` for redirects.
+- Content folders are lowercase: `anexos/`, `carreira/`, `ensaios/`, `ferramentas/`, `projetos/`, `sobre/`, `templates/`.
+
+### Attachments
+
+- Images live in `content/anexos/` (configured as Obsidian's attachment folder).
+- Attachment filenames use descriptive lowercase kebab-case ASCII, grouped by context: `guatemala-acatenango-fuego-acampamento.webp`.
+- Rename pasted images as soon as they are added; do not keep `Pasted image ...` names.
 
 ## Tech stack
 
@@ -53,26 +95,52 @@ Remotes: `github` (publish target), `quartz` (your fork), `upstream` (jackyzha0/
 
 ## Gotchas
 
-- `.gitignore` excludes `.quartz/` (plugin installs) and `public/` (build output) — both are ephemeral
+- `.gitignore` excludes `.quartz/` (plugin installs) and `public/` (build output) — both are ephemeral.
+- `graphify-out/` is tracked and generated; `.prettierignore` excludes it so `npm run format` and `npm run check` do not touch the graph outputs.
+- `npm run check` runs Prettier; run `npm run format` before it after content edits.
+- Standalone Obsidian image embeds (`![[...]]`) inside Markdown lists must be separated by blank lines and indented by two spaces; otherwise Prettier keeps re-indenting them on every run and `npm run check` fails.
+- The knowledge graph is semantic: refresh it with `/graphify content/ --update` from the repo root. Do not run bare `graphify update` on the repo root, since it would scan the Quartz code tree and drop semantic nodes.
+- `/graphify content/ --update` writes the semantic cache under `content/graphify-out/`; that path is gitignored and ignored by graphify and Prettier. Do not commit it. The tracked graph outputs live in root `graphify-out/`.
+
+## Validation
+
+After content or tooling changes, run:
+
+```bash
+npm run format
+npm run check
+npm test
+npx quartz build
+```
+
+Then refresh the graph with `/graphify content/ --update`.
 
 ## Writing style
 
-- Never use em-dashes (`--` / `—`). Use a regular hyphen (`-`) instead.
-- Never use emojis unless explicitly requested by the user.
-- Avoid other typographic characters that are not easily typed on a standard keyboard (e.g. fancy quotes, ellipsis characters, en-dashes).
-- Write as the author would: direct, no flourishes, no artificial-sounding phrasing.
+- Write in Portuguese (`pt-BR`). Keep code, commands, proper names, tool names, official link titles and established technical terms in English when translation is unnatural.
+- Translate prose, headings, frontmatter titles and descriptions. Do not leave notes or headings in English. Exception: `content/sobre/index.md` is intentionally bilingual (`Em português` / `Em inglês`); keep both sections.
+- Titles and headings use sentence case (capitalize only the first word and proper nouns/acronyms): `O que é`, `Sobre a escravidão`.
+- Never use em-dashes (`--` / `—`) or en-dashes (`–`). Use a regular hyphen (`-`) or simple punctuation instead.
+- Never use emojis or checkmark symbols (`✓`, `✅`, `⚠`) unless explicitly requested. Use plain text or Markdown checkboxes (`- [x]`).
+- Avoid typographic characters that are not easily typed on a standard keyboard: use `...` instead of `…`, `->` or words instead of `→`, and `-` or `/` instead of `·`.
+- Fix typos, accents and agreement conservatively, preserving the author's voice. Do not rewrite clear sentences or restructure notes during standardization passes.
+- Treat templates as guides for new notes; do not restructure existing notes or draft scaffolds without a content decision.
 
 ## Tags
 
-- Tags usam o formato flat (sem prefixo hierárquico `/`): uma tag é uma palavra ou frase-chave simples, minúscula, sem espaços (hífen no lugar).
-- Exceções mantidas como hierárquicas: `#autor/`, `#editora/` (catálogo de livros) e datas (`#YYYY-MM-DD`).
-- Hashtags soltos (ex: `#FPGA`, `#IoT`) seguem a regra de minúsculo quando possível.
+- Tags use flat lowercase kebab-case (one word or simple key phrase, no spaces): `home-assistant`, `conversao`.
+- The only hierarchical exceptions are the book catalog tags `#autor/` and `#editora/` (Title Case names with hyphens, e.g. `#autor/Agatha-Christie`, `#editora/Companhia-das-Letras`).
+- Inline hashtags in the body are tags too: Quartz parses them and merges them into `frontmatter.tags`. Keep them lowercase kebab-case, never at the start of a line (Markdown would treat them as a heading), and remove any hierarchy outside `autor/` and `editora/`.
+- Dates and series numbers are plain text, not tags: write dates as `2024-05-10` (ISO 8601) and series as `vol. 1` or similar. Do not use `#` for them.
+- `frontmatter.tags` is the note's canonical tag set. Type tags are consistent: `ferramenta` on every note under `ferramentas/`, `ensaio` on every note under `ensaios/`, and `indice` on every `index.md`.
+- Canonical topic tags: `ia` (not `ai`), `certificacao` (not `certifications`), `conquistas` (not `achievements`), `viagens` (not `trips`), `livros` (not `books`), `gpg` (not `pgp`), `neovim` (not `nvim`), `rg` (not `ripgrep`).
+- Do not use status tags such as `wip`; draft status lives in the `draft` field.
 
 The content in `content/` has a knowledge graph built by [graphify](https://github.com/safishamsi/graphify). Use it to understand relationships between blog posts, tools, projects, and interests before answering questions or suggesting edits.
 
 **Outputs:**
 
-- `graphify-out/graph.json` — raw graph (372 nodes, 574 edges, 14 communities)
+- `graphify-out/graph.json` — raw graph (227 nodes, 282 edges, 15 communities)
 - `graphify-out/graph.html` — interactive visualization
 - `graphify-out/GRAPH_REPORT.md` — full audit report with god nodes, surprising connections, community labels
 

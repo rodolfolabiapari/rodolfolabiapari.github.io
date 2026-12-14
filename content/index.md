@@ -1,14 +1,17 @@
 ---
-title: Home
-draft: false
+title: Início
 created: 2026-09-08
 updated: 2026-12-14
-description: Caderno público de Rodolfo Labiapari sobre infraestrutura, ferramentas, leitura e vida.
+draft: false
+tags:
+  - indice
+description: "Caderno público de Rodolfo Labiapari sobre infraestrutura, ferramentas, leitura e vida."
 lang: pt-br
 enableToc: false
+aliases: []
 ---
 
-Sou Rodolfo Labiapari, arquiteto de nuvem. Este é meu caderno público: anoto o que aprendo com homelab, ferramentas de terminal, leitura e carreira. As notas são curtas de propósito, e o resto vive em [[Leitura|livros]] e [[Homelab Project|projetos]].
+Sou Rodolfo Labiapari, arquiteto de nuvem. Este é meu caderno público: anoto o que aprendo com homelab, ferramentas de terminal, leitura e carreira. As notas são curtas de propósito, e o resto vive em [[Leitura|livros]] e [[Projeto Homelab|projetos]].
 
 > [!quote] Oathbringer, capítulo 9
 > "The sum of my experiences has pointed at this moment. This decision."
@@ -17,9 +20,9 @@ Sou Rodolfo Labiapari, arquiteto de nuvem. Este é meu caderno público: anoto o
 
 ## Comece por aqui
 
-- [[Homelab Project|Homelab]] - Ansible, Raspberry Pi e os serviços que mantenho em casa.
+- [[Projeto Homelab|Homelab]] - Ansible, Raspberry Pi e os serviços que mantenho em casa.
 - [[Leitura]] - O que estou lendo e as 77 mil páginas até aqui.
-- [[vi, vim e nvim|Neovim]] - Configuração, plugins e hábitos de edição.
+- [[Vi Vim e Neovim|Neovim]] - Configuração, plugins e hábitos de edição.
 - [[Omarchy]] - Minha distro e o desktop que uso todos os dias.
 - [[VHDL]] - Um ensaio sobre hardware, concorrência e linguagens.
 

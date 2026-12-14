@@ -1,8 +1,10 @@
 ---
 title: Quartz
-draft: false
 created: 2026-07-01
+updated: 2026-09-09
+draft: false
 tags:
+  - ferramenta
   - git
   - quartz
   - npm
@@ -13,36 +15,35 @@ tags:
   - github-pages
   - github-actions
   - blog
-description: Como eu substitui o Hugo pelo Quartz
+description: Como eu substituí o Hugo pelo Quartz.
 lang: pt-br
 enableToc: true
 aliases: []
-updated: 2026-09-09
 ---
 
-## #ADR
+## #adr
 
-> [!info] **Decision:** Why Quartz?
-> I really wanted to use #wikilinks and [[Hugo]] does not have (and will not be) supported for now.
-
----
-
-## Requirements
-
-- #Node
-- #github account
+> [!info] **Decisão:** Por que Quartz?
+> Eu queria muito usar #wikilinks e o [[Hugo]] não tem (e não terá) suporte por enquanto.
 
 ---
 
-## Starting
+## Requisitos
 
-### Configuring
+- #node
+- conta no #github
 
-For the #quartz works, I did:
+---
 
-1. Fork the [jackyzha0/quartz](https://github.com/jackyzha0/quartz) project;
-2. Clone;
-3. Optional: Add the remote of my [[Homelab Project|Forgejo (local Git server)]] and will be like that:
+## Começando
+
+### Configurando
+
+Para o #quartz funcionar, eu fiz:
+
+1. Fiz fork do projeto [jackyzha0/quartz](https://github.com/jackyzha0/quartz);
+2. Clonei;
+3. Opcional: adicionei o remote do meu [[Projeto Homelab|Forgejo (servidor Git local)]] e ficou assim:
 
 ```bash
 git remote -v
@@ -54,7 +55,7 @@ upstream	https://github.com/jackyzha0/quartz.git (fetch)
 upstream	https://github.com/jackyzha0/quartz.git (push)
 ```
 
-After. Inside the project:
+Depois, dentro do projeto:
 
 ```bash
 npm i
@@ -65,24 +66,24 @@ npx quartz create
 npx quartz plugin install --from-config
 ```
 
-Sets up the `quartz.config.yaml` file and
+Isso configura o arquivo `quartz.config.yaml` e
 
 ```bash
 npx quartz build --serve
 ```
 
-### Publishing
+### Publicando
 
-In Github:
+No GitHub:
 
-1. Configure `origin` remote to be you github repo;
+1. Configure o remote `origin` para ser o seu repositório no GitHub;
 2. In github settings page:
-   1. Configure Github actions
-   2. Go to `Environment`page and remove the policy;
+   1. Configure o GitHub Actions;
+   2. Vá até a página `Environment` e remova a policy;
 
-Add add the `deploy.yaml` inside `.github/workflows/deploy.yaml` as [official site demands](https://quartz.jzhao.xyz/hosting#github-pages).
+Adicione o `deploy.yaml` em `.github/workflows/deploy.yaml` como a [documentação oficial pede](https://quartz.jzhao.xyz/hosting#github-pages).
 
-The `yaml` below already has #catppuccin theme from [saberzero1 repo](https://github.com/saberzero1/quartz-themes).
+O YAML abaixo já tem o tema #catppuccin do [repositório saberzero1](https://github.com/saberzero1/quartz-themes).
 
 ```yaml
 name: Deploy Quartz site to GitHub Pages
@@ -156,8 +157,8 @@ jobs:
 npx quartz sync
 ```
 
-But I prefer my own `git push` to `v5` branch. Works as well.
+Mas prefiro meu próprio `git push` para a branch `v5`. Também funciona.
 
 ## Veja também
 
-- [[projetos-open-source]]
+- [[Projetos Open Source]]

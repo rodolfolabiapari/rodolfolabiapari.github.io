@@ -1,20 +1,21 @@
 ---
 title: Chezmoi
 created: 2026-09-04
+updated: 2026-09-09
 draft: false
 tags:
+  - ferramenta
   - linux
   - chezmoi
   - dotfiles
   - bash
   - tmux
   - zsh
-  - nvim
+  - neovim
 description: Organizador de dotfiles
 lang: pt-br
 enableToc: true
 aliases: []
-updated: 2026-09-09
 ---
 
 ## O que é
@@ -22,21 +23,21 @@ updated: 2026-09-09
 > Disponível em [chezmoi.io](https://www.chezmoi.io/).
 
 Meu primeiro organizador de #dotfiles, utilizando [[git]].
-Utilizo pois preciso de ter minhas configurações constantes em todos os sistemas que constumo mexer, como [[macOS]] e #GNU-Linux, utilizando o máximo de [[git]] e versionamento possível para poder testar ferraments novas.
+Utilizo pois preciso ter minhas configurações constantes em todos os sistemas que costumo mexer, como [[macOS]] e #gnu-linux, utilizando o máximo de [[git]] e versionamento possível para poder testar ferramentas novas.
 
-## Porque parei de usar Atualmente #ADR
+## Por que parei de usar atualmente #adr
 
 Está armazenado [no repositório de dotfiles-legacy](https://github.com/rodolfolabiapari/dotfiles-legacy), mas hoje está em desuso.
 
-A ferrata em si é bem poderosa e faz muitas coisas, mas eu meio que me enbolei nela.
-Tentei, por meio dela, fazer todas as configurações de todos os meus dispositivos, e além disso começei a deixar que ela tomasse conta
-também da instalações básicas dos serviços nos meus sistemas.
+A ferramenta em si é bem poderosa e faz muitas coisas, mas eu meio que me embolei nela.
+Tentei, por meio dela, fazer todas as configurações de todos os meus dispositivos, e além disso comecei a deixar que ela tomasse conta
+também das instalações básicas dos serviços nos meus sistemas.
 
 Até aí tudo bem. O problema foi os meus sistemas.
-Tentei, por meio do [[Chezmoi]], fazer a configuração de TUDO, desde uma configuração de #ssh, [[git]], #apt, #dotfiles, até configuração específicas de hostname para cada sistema.
+Tentei, por meio do [[Chezmoi]], fazer a configuração de tudo, desde uma configuração de #ssh, [[git]], #apt, #dotfiles, até configurações específicas de hostname para cada sistema.
 E como vocês podem ver, eu tenho uma [[Equipamentos e Dispositivos|lista]], nem tão grande, mas bastante heterogênea na qual eu queria cuidar também.
 
-Também tentei utilizar #ansible no meu [[Homelab Project]] ([disponíel aqui](https://github.com/rodolfolabiapari/homelab)) para tentar minimizar o uso do [[Chezmoi]], mas eu já tinha deixado ele inviável.
+Também tentei utilizar #ansible no meu [[Projeto Homelab]] (disponível [aqui](https://github.com/rodolfolabiapari/homelab)) para tentar minimizar o uso do [[Chezmoi]], mas eu já tinha deixado ele inviável.
 
 ## O que utilizo agora
 

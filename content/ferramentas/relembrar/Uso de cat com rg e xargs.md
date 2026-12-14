@@ -1,8 +1,10 @@
 ---
 title: Uso de cat com rg e xargs
 created: 2026-07-01
+updated: 2026-09-09
 draft: false
 tags:
+  - ferramenta
   - dicas
   - rg
   - xargs
@@ -10,17 +12,16 @@ tags:
   - cp
   - busca
   - shell
-description: Pipe xargs with spaces
+description: Pipe com xargs para copiar arquivos com espaços no nome.
 lang: pt-br
 enableToc: true
 aliases: []
-updated: 2026-09-09
 ---
 
-I have no brain to memorize it, so, that it is:
+Não consigo decorar isso, então aqui está:
 
 ```bash
 rg -i pattern -l --null | xargs -0 cp -t destination/
 ```
 
-Ver também as páginas de [[regex]], [[glob]] e [[rg]].
+Ver também as páginas de [[Regex]], [[Glob]] e [[rg]].

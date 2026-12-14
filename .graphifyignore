@@ -1,4 +1,6 @@
 # Pasted screenshots/attachments: not knowledge-graph material.
-Anexos/
+anexos/
 # Obsidian templates are scaffolding, not notes.
-Templates/
+templates/
+# Generated semantic cache, not notes.
+graphify-out/

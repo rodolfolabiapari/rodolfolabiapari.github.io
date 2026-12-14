@@ -1,18 +1,20 @@
 ---
-date: 2026-06-30
+title: Hugo
+created: 2026-06-30
+updated: 2026-09-09
 draft: false
 tags:
+  - ferramenta
   - hugo
   - github
   - github-pages
   - jekyll
   - blog
-description: ""
-created: 2026-06-30
+description: Como iniciei o blog com Hugo antes de migrar para o Quartz.
+lang: pt-br
+enableToc: true
 aliases:
   - Iniciando Blog com Hugo
-title: Hugo
-updated: 2026-09-09
 ---
 
 ## Instalação
@@ -37,7 +39,7 @@ hugo new site . --force --format yaml
 
 ---
 
-## Aplicando Temas
+## Aplicando temas
 
 Temas são aplicados usando `git submodule`. Abaixo é exibido a aplicação do tema [PaperMod](https://github.com/adityatelange/hugo-PaperMod/tree/master).
 
@@ -45,9 +47,9 @@ Temas são aplicados usando `git submodule`. Abaixo é exibido a aplicação do 
 git submodule add https://github.com/adityatelange/hugo-PaperMod.git themes/PaperMod
 ```
 
-Depois precisa alterar o `./hugo.yaml` ou caso estiver modularizado, o`config/_default/hugo.toml`
+Depois precisa alterar o `./hugo.yaml` ou, caso esteja modularizado, o `config/_default/hugo.toml`
 
-### Trocando Tema
+### Trocando de tema
 
 Para trocar de tema, removemos o antigo e aplicamos o novo:
 
@@ -58,11 +60,11 @@ git rm themes/${nomeDoTema}
 rm -rf .git/modules/themes/${nomeDoTema}
 ```
 
-Ai voltamos no [[Hugo#aplicando-temas]] e configuramos o novo tema.
+Aí voltamos no [[Hugo#aplicando-temas]] e configuramos o novo tema.
 
 ---
 
-## Executando Servidor Local
+## Executando o servidor local
 
 Na raiz, executar:
 
@@ -73,4 +75,4 @@ hugo server
 ## Veja também
 
 - [[Quartz]]
-- [[projetos-open-source]]
+- [[Projetos Open Source]]

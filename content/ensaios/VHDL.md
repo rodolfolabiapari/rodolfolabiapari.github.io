@@ -1,5 +1,5 @@
 ---
-title: VHDL, concorrência e a implementação do for
+title: "VHDL, concorrência e a implementação do for"
 created: 2026-09-25
 updated: 2026-09-25
 draft: false
@@ -22,6 +22,7 @@ A maior diferença para o [[C (linguagem de programação)|C]] é a mentalidade.
 Não se descreve O QUE o processador deve fazer, você está dizendo QUAL circuito deve existir.
 
 Em linguagem C:
+
 ```c
 a = 1;
 b = 2;
@@ -29,12 +30,14 @@ b = 2;
 ```
 
 Em VHDL, fora de um `process`, tudo acontece AO MESMO TEMPO. Isso é a concorrência:
+
 ```vhdl
 a <= '1';
 b <= '0';
 ```
-Essas duas linhas viram dois fios ligados ao mesmo tempo. 
-Não há ordem. 
+
+Essas duas linhas viram dois fios ligados ao mesmo tempo.
+Não há ordem.
 
 É como ligar duas lâmpadas na tomada, as duas acendem juntas.
 
@@ -55,7 +58,7 @@ begin
 end process;
 ```
 
-> **Detalhe:** Você pode ter 20 `process` no seu arquivo, e os 20 estão funcionando em paralelo, como 20 circuitos separados em uma placa. 
+> **Detalhe:** Você pode ter 20 `process` no seu arquivo, e os 20 estão funcionando em paralelo, como 20 circuitos separados em uma placa.
 
 Em C, isso só seria possível com _threads_ complexas. Em VHDL, a concorrência é a **regra natural**.
 Até que isso entra na sua cabeça, abre um mundo na sua frente de como circuitos eletrônicos funcionam (e são desenvolvidos).
@@ -68,24 +71,26 @@ Em C, `for` repete uma ação no tempo.
 Em VHDL, existem dois `for` completamente diferentes:
 
 **1. `for...loop` dentro de um `process`:** Esse sim parece com C, é sequencial e serve para algoritmo.
+
 ```vhdl
 for i in 0 to 7 loop
   soma := soma + vetor(i);
 end loop;
 ```
 
-**2. `for...generate` FORA de um `process`:** Esse é o mais importante e mais usado. 
+**2. `for...generate` FORA de um `process`:** Esse é o mais importante e mais usado.
 Ele não repete no tempo, ele repete no ESPAÇO. Ele clona hardware.
 
-O código abaixo gera 8 portas `NOT` iguais, replicadas  dentro do hardware.
+O código abaixo gera 8 portas `NOT` iguais, replicadas dentro do hardware.
 
 ```vhdl
 gen_not: for i in 0 to 7 generate
   saida(i) <= not entrada(i);
 end generate;
 ```
+
 Isso não é um loop que vai executar 8 vezes. O footprint gerado vai ser fisicamente 8 portas NOT.
 
 Legal né?
 
-Uma vez eu fiz o algoritmo de #criptografia #3DES. Ele está [disponível no meu github](https://github.com/rodolfolabiapari/3des).
+Uma vez eu fiz o algoritmo de #criptografia #3des. Ele está [disponível no meu GitHub](https://github.com/rodolfolabiapari/3des).

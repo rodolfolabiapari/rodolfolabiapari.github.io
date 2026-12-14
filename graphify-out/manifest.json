@@ -1,374 +1,368 @@
 {
   "index.md": {
-    "mtime": 1797256883.6365447,
-    "seen": 1797257257.6432755,
-    "ast_hash": "98981f7db1efd55c65aa8d17b99a4b70",
-    "semantic_hash": "98981f7db1efd55c65aa8d17b99a4b70"
-  },
-  "projetos/projetos-open-source.md": {
-    "mtime": 1790362132.102805,
-    "seen": 1790364562.654868,
-    "ast_hash": "311a928a8876644a954016e03fc7b2c1",
-    "semantic_hash": "311a928a8876644a954016e03fc7b2c1"
+    "mtime": 1797262250.4879086,
+    "seen": 1797263507.6735,
+    "ast_hash": "46be247da0780cbe21b16c13f6cfb6ad",
+    "semantic_hash": "46be247da0780cbe21b16c13f6cfb6ad"
   },
   "ferramentas/tmux.md": {
-    "mtime": 1790362228.8667955,
-    "seen": 1790364562.654805,
-    "ast_hash": "9862f79bc00b036a85dfcff5a087f8ae",
-    "semantic_hash": "9862f79bc00b036a85dfcff5a087f8ae"
+    "mtime": 1797262291.3235502,
+    "seen": 1797263507.6734853,
+    "ast_hash": "1b82bc422386022f66e86192c285ae4d",
+    "semantic_hash": "1b82bc422386022f66e86192c285ae4d"
   },
   "ferramentas/git.md": {
-    "mtime": 1790368071.2524877,
-    "seen": 1797255873.3015184,
-    "ast_hash": "2f291af27c6738c4727f5fedc1c5e821",
-    "semantic_hash": "2f291af27c6738c4727f5fedc1c5e821"
-  },
-  "ferramentas/gpg (GnuPG).md": {
-    "mtime": 1790362228.86283,
-    "seen": 1790364562.6547573,
-    "ast_hash": "1fac57c7dacd093a22bdc0031a4940a9",
-    "semantic_hash": "1fac57c7dacd093a22bdc0031a4940a9"
+    "mtime": 1797262564.4223204,
+    "seen": 1797263507.6734564,
+    "ast_hash": "c6f9c16a5fc4fcfeb13fbbd535af18b0",
+    "semantic_hash": "c6f9c16a5fc4fcfeb13fbbd535af18b0"
   },
   "carreira/Certifica\u00e7\u00f5es.md": {
-    "mtime": 1790362228.8736386,
-    "seen": 1790364562.6546578,
-    "ast_hash": "40ce48940d112c6d8acef5b9556932e2",
-    "semantic_hash": "40ce48940d112c6d8acef5b9556932e2"
+    "mtime": 1797262564.1093197,
+    "seen": 1797263507.6733704,
+    "ast_hash": "8f7a644fdfce315a3c1f7a14b1961229",
+    "semantic_hash": "8f7a644fdfce315a3c1f7a14b1961229"
   },
   "carreira/Experi\u00eancia Profissional.md": {
-    "mtime": 1790362132.022813,
-    "seen": 1790364562.65467,
-    "ast_hash": "c52a4d8308b6fb56da53de3cb2e3961e",
-    "semantic_hash": "c52a4d8308b6fb56da53de3cb2e3961e"
+    "mtime": 1797262401.0733433,
+    "seen": 1797263507.673382,
+    "ast_hash": "55ef231754f2fbd8268b726771b006e8",
+    "semantic_hash": "55ef231754f2fbd8268b726771b006e8"
   },
   "carreira/Pesquisas e Publica\u00e7\u00f5es Cient\u00edficas.md": {
-    "mtime": 1790362132.02623,
-    "seen": 1790364562.6546786,
-    "ast_hash": "c6ca08bbe8ca2266a697d352e582f6b5",
-    "semantic_hash": "c6ca08bbe8ca2266a697d352e582f6b5"
+    "mtime": 1797262250.5160384,
+    "seen": 1797263507.6733882,
+    "ast_hash": "c859958fd766ea4ec87ce0b4f01c6869",
+    "semantic_hash": "c859958fd766ea4ec87ce0b4f01c6869"
   },
   "ferramentas/Catppuccin.md": {
-    "mtime": 1790362814.2415595,
-    "seen": 1790364562.6546836,
-    "ast_hash": "f0bcdb6992bead683528b183348d40c8",
-    "semantic_hash": "f0bcdb6992bead683528b183348d40c8"
+    "mtime": 1797262471.3182144,
+    "seen": 1797263507.6734254,
+    "ast_hash": "a4cdafe369d9bd5ef81697218fe5d369",
+    "semantic_hash": "a4cdafe369d9bd5ef81697218fe5d369"
   },
   "ferramentas/Chezmoi.md": {
-    "mtime": 1790363058.9709842,
-    "seen": 1790364562.654689,
-    "ast_hash": "456736e85146f88394df8ba82b7659d5",
-    "semantic_hash": "456736e85146f88394df8ba82b7659d5"
+    "mtime": 1797262250.4943132,
+    "seen": 1797263507.673428,
+    "ast_hash": "d26126013ee50fb27ffb982c81f95105",
+    "semantic_hash": "d26126013ee50fb27ffb982c81f95105"
   },
   "ferramentas/Equipamentos e Dispositivos.md": {
-    "mtime": 1790362814.2545593,
-    "seen": 1790364562.6546957,
-    "ast_hash": "77774314666a9314073de8862038e1c3",
-    "semantic_hash": "77774314666a9314073de8862038e1c3"
+    "mtime": 1797262393.9122014,
+    "seen": 1797263507.6734302,
+    "ast_hash": "2fd27d491b5fee17ab04945feb7c9006",
+    "semantic_hash": "2fd27d491b5fee17ab04945feb7c9006"
   },
   "ferramentas/Gerando Senhas Fortes.md": {
-    "mtime": 1790362814.2674248,
-    "seen": 1790364562.6547031,
-    "ast_hash": "4e006962fce3b45f530dac04fd36f665",
-    "semantic_hash": "4e006962fce3b45f530dac04fd36f665"
+    "mtime": 1797262250.495494,
+    "seen": 1797263507.6734326,
+    "ast_hash": "9274f4ef61617f956193deff559b6326",
+    "semantic_hash": "9274f4ef61617f956193deff559b6326"
   },
   "ferramentas/Hugo.md": {
-    "mtime": 1790362814.278559,
-    "seen": 1790364562.6547112,
-    "ast_hash": "bf3c32830d55600b285d6c98e8fa28b5",
-    "semantic_hash": "bf3c32830d55600b285d6c98e8fa28b5"
+    "mtime": 1797262250.494601,
+    "seen": 1797263507.673435,
+    "ast_hash": "13d3d50a2be8533d74d2d3c561f1fea1",
+    "semantic_hash": "13d3d50a2be8533d74d2d3c561f1fea1"
   },
   "ferramentas/Intelig\u00eancia Artificial.md": {
-    "mtime": 1790362228.8670413,
-    "seen": 1790364562.6547205,
-    "ast_hash": "360d13767b77478d2ed675c1bcd9c2d5",
-    "semantic_hash": "360d13767b77478d2ed675c1bcd9c2d5"
+    "mtime": 1797262393.9122972,
+    "seen": 1797263507.6734402,
+    "ast_hash": "c401030906175322b70e121384e63578",
+    "semantic_hash": "c401030906175322b70e121384e63578"
   },
   "ferramentas/Obsidian.md": {
-    "mtime": 1790369789.7314222,
-    "seen": 1797255873.3015153,
-    "ast_hash": "d85c1478fde6bf1ac29cf3854916ef6f",
-    "semantic_hash": "d85c1478fde6bf1ac29cf3854916ef6f"
+    "mtime": 1797262537.8909245,
+    "seen": 1797263507.6734426,
+    "ast_hash": "e6ec1faad1c576d93835794463c65126",
+    "semantic_hash": "e6ec1faad1c576d93835794463c65126"
   },
   "ferramentas/Omarchy.md": {
-    "mtime": 1790362814.355558,
-    "seen": 1790364562.654734,
-    "ast_hash": "bfeb11be7d370f56a82bd450f7bf7afc",
-    "semantic_hash": "bfeb11be7d370f56a82bd450f7bf7afc"
+    "mtime": 1797262564.6243207,
+    "seen": 1797263507.6734447,
+    "ast_hash": "0f06749f9595ad59e280ef85b7f22e26",
+    "semantic_hash": "0f06749f9595ad59e280ef85b7f22e26"
   },
   "ferramentas/Quartz.md": {
-    "mtime": 1790362228.8648202,
-    "seen": 1790364562.6547394,
-    "ast_hash": "45ce3e41dfc636a771b346402d07bf43",
-    "semantic_hash": "45ce3e41dfc636a771b346402d07bf43"
+    "mtime": 1797262250.4952798,
+    "seen": 1797263507.6734471,
+    "ast_hash": "9ac93bd0059af84c18ff82bb0c872209",
+    "semantic_hash": "9ac93bd0059af84c18ff82bb0c872209"
   },
   "ferramentas/Stow Dotfiles.md": {
-    "mtime": 1790362228.8640466,
-    "seen": 1790364562.6547453,
-    "ast_hash": "7cd0b5d41bf2c0e2b7ad56e4db5cbb25",
-    "semantic_hash": "7cd0b5d41bf2c0e2b7ad56e4db5cbb25"
+    "mtime": 1797262564.821321,
+    "seen": 1797263507.6734517,
+    "ast_hash": "7c8802d611a932aa03a25aeddeb12e19",
+    "semantic_hash": "7c8802d611a932aa03a25aeddeb12e19"
   },
   "ferramentas/macOS.md": {
-    "mtime": 1790362814.424557,
-    "seen": 1790364562.6547632,
-    "ast_hash": "20d27b85e69ce9ba87205878bc0538ec",
-    "semantic_hash": "20d27b85e69ce9ba87205878bc0538ec"
+    "mtime": 1797262250.4963064,
+    "seen": 1797263507.6734638,
+    "ast_hash": "41985a7b7ce931e3120ea6d19e8c0642",
+    "semantic_hash": "41985a7b7ce931e3120ea6d19e8c0642"
   },
   "ferramentas/relembrar/Conventional Commits.md": {
-    "mtime": 1790362814.434557,
-    "seen": 1790364562.6547692,
-    "ast_hash": "a5abc425fbca1ae19caf941d8ce654b4",
-    "semantic_hash": "a5abc425fbca1ae19caf941d8ce654b4"
+    "mtime": 1797262393.9138036,
+    "seen": 1797263507.6734667,
+    "ast_hash": "093801bfacbf362d700d267f04a96301",
+    "semantic_hash": "093801bfacbf362d700d267f04a96301"
   },
   "ferramentas/relembrar/Uso de cat com rg e xargs.md": {
-    "mtime": 1790362814.4415567,
-    "seen": 1790364562.6547751,
-    "ast_hash": "36a39b8f92fdd6180d173c51bab5b11c",
-    "semantic_hash": "36a39b8f92fdd6180d173c51bab5b11c"
-  },
-  "ferramentas/relembrar/diceware, pwgen e pass.md": {
-    "mtime": 1790369456.507318,
-    "seen": 1797255873.3015206,
-    "ast_hash": "35cea8190b53c0272fd7c396bece3e46",
-    "semantic_hash": "35cea8190b53c0272fd7c396bece3e46"
-  },
-  "ferramentas/relembrar/glob.md": {
-    "mtime": 1790362228.8616593,
-    "seen": 1790364562.6547873,
-    "ast_hash": "bab051404902dc015cdd6a3899b215f4",
-    "semantic_hash": "bab051404902dc015cdd6a3899b215f4"
-  },
-  "ferramentas/relembrar/regex.md": {
-    "mtime": 1790362228.861908,
-    "seen": 1790364562.6547935,
-    "ast_hash": "a308415f43cdffb243738b2c2b699408",
-    "semantic_hash": "a308415f43cdffb243738b2c2b699408"
+    "mtime": 1797262250.50063,
+    "seen": 1797263507.6734757,
+    "ast_hash": "e5b1afa5a0b701e9552cc8a6a6016d66",
+    "semantic_hash": "e5b1afa5a0b701e9552cc8a6a6016d66"
   },
   "ferramentas/relembrar/rg.md": {
-    "mtime": 1790362132.0792923,
-    "seen": 1790364562.6547995,
-    "ast_hash": "3c19b6f17fe6c597e762f26544831840",
-    "semantic_hash": "3c19b6f17fe6c597e762f26544831840"
-  },
-  "ferramentas/vim/Guia de Estudos sobe Neovim.md": {
-    "mtime": 1790362814.5465553,
-    "seen": 1790364562.6548111,
-    "ast_hash": "b0638d2cc465df665139ec7e0c72d1ac",
-    "semantic_hash": "b0638d2cc465df665139ec7e0c72d1ac"
+    "mtime": 1797262291.3233402,
+    "seen": 1797263507.6734805,
+    "ast_hash": "fbfb9f3504baffcf2c7d5cb12f0115f6",
+    "semantic_hash": "fbfb9f3504baffcf2c7d5cb12f0115f6"
   },
   "ferramentas/vim/Kickstart.nvim Project.md": {
-    "mtime": 1790362814.5645552,
-    "seen": 1790364562.654817,
-    "ast_hash": "9b5d64510b5700535e3d636f01b6d22a",
-    "semantic_hash": "9b5d64510b5700535e3d636f01b6d22a"
-  },
-  "ferramentas/vim/vi, vim e nvim.md": {
-    "mtime": 1790362814.6235542,
-    "seen": 1790364562.6548245,
-    "ast_hash": "4589ee28b4b47a401a06adda405711bc",
-    "semantic_hash": "4589ee28b4b47a401a06adda405711bc"
+    "mtime": 1797262250.4984095,
+    "seen": 1797263507.6734903,
+    "ast_hash": "5c458c17e85e62872aac75d13467b000",
+    "semantic_hash": "5c458c17e85e62872aac75d13467b000"
   },
   "ferramentas/vim/vim-fugitive.md": {
-    "mtime": 1790362228.8675554,
-    "seen": 1790364562.6548326,
-    "ast_hash": "c27773c001c6195ce8bf94bf8a8e0228",
-    "semantic_hash": "c27773c001c6195ce8bf94bf8a8e0228"
-  },
-  "projetos/Homelab Project.md": {
-    "mtime": 1790369607.3202932,
-    "seen": 1797255873.3015254,
-    "ast_hash": "bf3ec2649fdeef80531c7606b838efe6",
-    "semantic_hash": "bf3ec2649fdeef80531c7606b838efe6"
+    "mtime": 1797262291.3252025,
+    "seen": 1797263507.6734982,
+    "ast_hash": "1526b1b4357fdea1933dcb38186e2a0c",
+    "semantic_hash": "1526b1b4357fdea1933dcb38186e2a0c"
   },
   "projetos/Leitura.md": {
-    "mtime": 1790362814.723553,
-    "seen": 1790364562.6548622,
-    "ast_hash": "a2db444f09e589191f9d862a30e55f52",
-    "semantic_hash": "a2db444f09e589191f9d862a30e55f52"
+    "mtime": 1797262565.231322,
+    "seen": 1797263507.6735024,
+    "ast_hash": "cc251b7c7045b51992307c1eabbba883",
+    "semantic_hash": "cc251b7c7045b51992307c1eabbba883"
   },
   "sobre/Conquistas e Lembran\u00e7as.md": {
-    "mtime": 1797255452.2897387,
-    "seen": 1797255873.301527,
-    "ast_hash": "bfe6d79f9d00e11fbfd4fe62712675ac",
-    "semantic_hash": "bfe6d79f9d00e11fbfd4fe62712675ac"
+    "mtime": 1797262860.5525365,
+    "seen": 1797263507.6735122,
+    "ast_hash": "5b8b0d69f90a97f9f1d4130e3b24f0dc",
+    "semantic_hash": "5b8b0d69f90a97f9f1d4130e3b24f0dc"
   },
   "sobre/Contato via Criptografia GPG.md": {
-    "mtime": 1790362132.109311,
-    "seen": 1790364562.6548803,
-    "ast_hash": "d8a8528aa88efc6ef17ad8b89e802712",
-    "semantic_hash": "d8a8528aa88efc6ef17ad8b89e802712"
+    "mtime": 1797262250.4882624,
+    "seen": 1797263507.6735148,
+    "ast_hash": "30dbff97234a533bb441be52394c9ce7",
+    "semantic_hash": "30dbff97234a533bb441be52394c9ce7"
   },
   "sobre/Doa\u00e7\u00f5es.md": {
-    "mtime": 1790362228.8719084,
-    "seen": 1790364562.6548867,
-    "ast_hash": "bdbe854f80b865b47d45796b3271dc18",
-    "semantic_hash": "bdbe854f80b865b47d45796b3271dc18"
+    "mtime": 1797262250.488528,
+    "seen": 1797263507.6735172,
+    "ast_hash": "6a4bdb2d13aa1a951b899a5884d69f6f",
+    "semantic_hash": "6a4bdb2d13aa1a951b899a5884d69f6f"
   },
   "sobre/Encontre-me.md": {
-    "mtime": 1790362228.8716679,
-    "seen": 1790364562.6548924,
-    "ast_hash": "c326e7f237afd7818a3ec479535ce99a",
-    "semantic_hash": "c326e7f237afd7818a3ec479535ce99a"
+    "mtime": 1797262250.4887319,
+    "seen": 1797263507.6735196,
+    "ast_hash": "be2abd513b6720599dfe8005235f8711",
+    "semantic_hash": "be2abd513b6720599dfe8005235f8711"
   },
   "sobre/Forma\u00e7\u00e3o Acad\u00eamica.md": {
-    "mtime": 1790362132.116808,
-    "seen": 1790364562.654899,
-    "ast_hash": "6d4cfbdb4294e16b79236c1a613bd618",
-    "semantic_hash": "6d4cfbdb4294e16b79236c1a613bd618"
+    "mtime": 1797262471.3186083,
+    "seen": 1797263507.6735227,
+    "ast_hash": "a3cf8cbd5d17c16d0d544b77cac82775",
+    "semantic_hash": "a3cf8cbd5d17c16d0d544b77cac82775"
   },
   "sobre/Mascota Gaia.md": {
-    "mtime": 1797256247.3491547,
-    "seen": 1797257257.643281,
-    "ast_hash": "56754e5edbcd9e3da790e93901a3afac",
-    "semantic_hash": "56754e5edbcd9e3da790e93901a3afac"
+    "mtime": 1797262393.9144313,
+    "seen": 1797263507.6735303,
+    "ast_hash": "f812823c97b11e4f8501b9b9fac105d0",
+    "semantic_hash": "f812823c97b11e4f8501b9b9fac105d0"
   },
   "sobre/M\u00fasica.md": {
-    "mtime": 1790362228.872551,
-    "seen": 1790364562.6549113,
-    "ast_hash": "abb83d88c84f0df6642af99b346c8575",
-    "semantic_hash": "abb83d88c84f0df6642af99b346c8575"
+    "mtime": 1797262291.3266976,
+    "seen": 1797263507.6735332,
+    "ast_hash": "1e87355adacfaebf064a07adf8c26a92",
+    "semantic_hash": "1e87355adacfaebf064a07adf8c26a92"
   },
   "sobre/Shows.md": {
-    "mtime": 1790368623.133344,
-    "seen": 1797255873.301528,
-    "ast_hash": "6918a44065ad85563f8452406cdb5140",
-    "semantic_hash": "6918a44065ad85563f8452406cdb5140"
+    "mtime": 1797262565.5443227,
+    "seen": 1797263507.6735356,
+    "ast_hash": "3f4c4c00379824074e383272a5ee825a",
+    "semantic_hash": "3f4c4c00379824074e383272a5ee825a"
   },
   "sobre/Tricotilomania.md": {
-    "mtime": 1797256247.3491547,
-    "seen": 1797257257.6432831,
-    "ast_hash": "4bf6bf908d9d8324784a82cf27b99996",
-    "semantic_hash": "4bf6bf908d9d8324784a82cf27b99996"
-  },
-  "sobre/hipoglic\u00eamico.md": {
-    "mtime": 1790362143.3914063,
-    "seen": 1790364562.6549304,
-    "ast_hash": "96c0b0614104ccc6bd2fc8422fea71e5",
-    "semantic_hash": "96c0b0614104ccc6bd2fc8422fea71e5"
-  },
-  "sobre/idiomas.md": {
-    "mtime": 1790362132.1218078,
-    "seen": 1790364562.6549366,
-    "ast_hash": "b9f361a6cb3bb07eb39a06ee9327263b",
-    "semantic_hash": "b9f361a6cb3bb07eb39a06ee9327263b"
-  },
-  "todos.md": {
-    "mtime": 1790369817.125588,
-    "seen": 1797255873.3015304,
-    "ast_hash": "e249f9855bcebddc7619d051ea2b9a45",
-    "semantic_hash": "e249f9855bcebddc7619d051ea2b9a45"
+    "mtime": 1797262393.9145393,
+    "seen": 1797263507.6735375,
+    "ast_hash": "c369f206057351faefede348b6a41bf5",
+    "semantic_hash": "c369f206057351faefede348b6a41bf5"
   },
   "ensaios/VHDL.md": {
-    "mtime": 1790370462.624326,
-    "seen": 1797255873.301499,
-    "ast_hash": "4120c59150ec0396e35d3c6645681876",
-    "semantic_hash": "4120c59150ec0396e35d3c6645681876"
-  },
-  "ensaios/escravidao.md": {
-    "mtime": 1790369502.5466204,
-    "seen": 1797255873.3015032,
-    "ast_hash": "79391b819357592dcec5d17448fc99d0",
-    "semantic_hash": "79391b819357592dcec5d17448fc99d0"
-  },
-  "ensaios/excesso-falta.md": {
-    "mtime": 1790368010.6150427,
-    "seen": 1797255873.3015056,
-    "ast_hash": "5000ee498ece2b32998a3554d91cabb8",
-    "semantic_hash": "5000ee498ece2b32998a3554d91cabb8"
-  },
-  "ensaios/extraordinario-ordinario.md": {
-    "mtime": 1790367998.4097354,
-    "seen": 1797255873.3015068,
-    "ast_hash": "75029b4ddfe9167d416adfd9cedabb7a",
-    "semantic_hash": "75029b4ddfe9167d416adfd9cedabb7a"
-  },
-  "ensaios/ia-guerra-responsabilidade.md": {
-    "mtime": 1790368023.2913558,
-    "seen": 1797255873.3015082,
-    "ast_hash": "60858bfac6025e9782b81e671843e1d7",
-    "semantic_hash": "60858bfac6025e9782b81e671843e1d7"
+    "mtime": 1797262564.29832,
+    "seen": 1797263507.6734204,
+    "ast_hash": "6160d905683ef82cf5d35c520612dae6",
+    "semantic_hash": "6160d905683ef82cf5d35c520612dae6"
   },
   "ensaios/index.md": {
-    "mtime": 1797256883.6375446,
-    "seen": 1797257257.6432612,
-    "ast_hash": "ba70e17dbd41670dc790b5daa92e5cc3",
-    "semantic_hash": "ba70e17dbd41670dc790b5daa92e5cc3"
-  },
-  "ensaios/interface-homem-maquina.md": {
-    "mtime": 1790368015.4561632,
-    "seen": 1797255873.3015103,
-    "ast_hash": "4cde677927472c1c473fdc87b42fdf68",
-    "semantic_hash": "4cde677927472c1c473fdc87b42fdf68"
-  },
-  "ensaios/obsidian-ontologia.md": {
-    "mtime": 1790369770.655306,
-    "seen": 1797255873.3015115,
-    "ast_hash": "f11cf907283d82901a6aeae661b2993a",
-    "semantic_hash": "f11cf907283d82901a6aeae661b2993a"
-  },
-  "ensaios/p-np.md": {
-    "mtime": 1790369935.765297,
-    "seen": 1797255873.3015127,
-    "ast_hash": "41190513edb330cb8f94caf4f6eea7b6",
-    "semantic_hash": "41190513edb330cb8f94caf4f6eea7b6"
+    "mtime": 1797262250.503116,
+    "seen": 1797263507.673423,
+    "ast_hash": "61b0511ae8e5303b442209d996f3aa82",
+    "semantic_hash": "61b0511ae8e5303b442209d996f3aa82"
   },
   "ferramentas/brew.md": {
-    "mtime": 1790369443.22923,
-    "seen": 1797255873.3015165,
-    "ast_hash": "1dcbeff5fcaa3a84c917f7de8b35fa56",
-    "semantic_hash": "1dcbeff5fcaa3a84c917f7de8b35fa56"
-  },
-  "ferramentas/iso-8601.md": {
-    "mtime": 1790369721.5820057,
-    "seen": 1797255873.3015194,
-    "ast_hash": "33f3596c4eb87909784bc49e57c7421f",
-    "semantic_hash": "33f3596c4eb87909784bc49e57c7421f"
-  },
-  "ferramentas/rfcs.md": {
-    "mtime": 1790369806.382523,
-    "seen": 1797255873.3015218,
-    "ast_hash": "26461acb02a07fb082ad15dddbaa8ce3",
-    "semantic_hash": "26461acb02a07fb082ad15dddbaa8ce3"
+    "mtime": 1797262564.31632,
+    "seen": 1797263507.673454,
+    "ast_hash": "98a286cf33f4fa75917883f849c966e6",
+    "semantic_hash": "98a286cf33f4fa75917883f849c966e6"
   },
   "ferramentas/rsync.md": {
-    "mtime": 1790368035.4916515,
-    "seen": 1797255873.301523,
-    "ast_hash": "3ad9fc7749932b839e2dae973b2f6fa2",
-    "semantic_hash": "3ad9fc7749932b839e2dae973b2f6fa2"
+    "mtime": 1797262250.4969974,
+    "seen": 1797263507.673483,
+    "ast_hash": "c508c012e3db6649b9386da2a445b7e2",
+    "semantic_hash": "c508c012e3db6649b9386da2a445b7e2"
   },
   "sobre/index.md": {
-    "mtime": 1797253153.5565405,
-    "seen": 1797255873.3015292,
-    "ast_hash": "c71e60dab0ea337094a913c752eb8ee6",
-    "semantic_hash": "c71e60dab0ea337094a913c752eb8ee6"
+    "mtime": 1797262250.4913528,
+    "seen": 1797263507.6735399,
+    "ast_hash": "f080d9ca26994d9dc216518f8d078368",
+    "semantic_hash": "f080d9ca26994d9dc216518f8d078368"
   },
   "carreira/index.md": {
-    "mtime": 1797256247.3471549,
-    "seen": 1797257257.6432498,
-    "ast_hash": "96da975cdb3d9224d6dd636a33f0ef72",
-    "semantic_hash": "96da975cdb3d9224d6dd636a33f0ef72"
+    "mtime": 1797262250.5028934,
+    "seen": 1797263507.6733952,
+    "ast_hash": "4d868b807312f466041f519571a2f460",
+    "semantic_hash": "4d868b807312f466041f519571a2f460"
   },
   "ferramentas/index.md": {
-    "mtime": 1797256247.3471549,
-    "seen": 1797257257.643266,
-    "ast_hash": "5fb2d1162c0b915571dd8ad8fa07223d",
-    "semantic_hash": "5fb2d1162c0b915571dd8ad8fa07223d"
+    "mtime": 1797262250.4973829,
+    "seen": 1797263507.6734614,
+    "ast_hash": "a2b33842966b9238847fd74a2c000f3b",
+    "semantic_hash": "a2b33842966b9238847fd74a2c000f3b"
   },
   "ferramentas/relembrar/index.md": {
-    "mtime": 1797256247.3471549,
-    "seen": 1797257257.6432693,
-    "ast_hash": "18fae61302dff6e92d910dd91a47845c",
-    "semantic_hash": "18fae61302dff6e92d910dd91a47845c"
+    "mtime": 1797262393.9140809,
+    "seen": 1797263507.6734781,
+    "ast_hash": "d4c8e504a90967d6a82901472c7cf387",
+    "semantic_hash": "d4c8e504a90967d6a82901472c7cf387"
   },
   "ferramentas/vim/index.md": {
-    "mtime": 1797256247.3471549,
-    "seen": 1797257257.643272,
-    "ast_hash": "a9eea6c3a97b9276ad14480911495055",
-    "semantic_hash": "a9eea6c3a97b9276ad14480911495055"
+    "mtime": 1797262250.4988348,
+    "seen": 1797263507.6734955,
+    "ast_hash": "6a4319b5eb9b9a897b1e4b3b29da2f36",
+    "semantic_hash": "6a4319b5eb9b9a897b1e4b3b29da2f36"
   },
   "projetos/index.md": {
-    "mtime": 1797256247.3491547,
-    "seen": 1797257257.6432781,
-    "ast_hash": "0a98e484e6839da4b25d4c0e74afab7b",
-    "semantic_hash": "0a98e484e6839da4b25d4c0e74afab7b"
+    "mtime": 1797262250.4926744,
+    "seen": 1797263507.6735096,
+    "ast_hash": "b8610541afa5593916dd18dd3a7f86e0",
+    "semantic_hash": "b8610541afa5593916dd18dd3a7f86e0"
+  },
+  "ensaios/Escravid\u00e3o.md": {
+    "mtime": 1797262250.5035436,
+    "seen": 1797263507.6734,
+    "ast_hash": "61e7f1c98cc3b9ee003cad7018c90ace",
+    "semantic_hash": "61e7f1c98cc3b9ee003cad7018c90ace"
+  },
+  "ensaios/Excesso e Falta.md": {
+    "mtime": 1797262250.5037243,
+    "seen": 1797263507.673405,
+    "ast_hash": "1591b1da05984f9f6b06450f566bce2b",
+    "semantic_hash": "1591b1da05984f9f6b06450f566bce2b"
+  },
+  "ensaios/IA na Guerra e a Responsabilidade.md": {
+    "mtime": 1797262250.5040948,
+    "seen": 1797263507.6734073,
+    "ast_hash": "229406cee800815b967a344b32138a95",
+    "semantic_hash": "229406cee800815b967a344b32138a95"
+  },
+  "ensaios/Interface Homem-M\u00e1quina.md": {
+    "mtime": 1797262250.5042737,
+    "seen": 1797263507.67341,
+    "ast_hash": "dca49ec254055abe575260ffc5f3e2ab",
+    "semantic_hash": "dca49ec254055abe575260ffc5f3e2ab"
+  },
+  "ensaios/O Extraordin\u00e1rio \u00c9 o Ordin\u00e1rio.md": {
+    "mtime": 1797262250.5039039,
+    "seen": 1797263507.6734128,
+    "ast_hash": "c8c6e033d3e5879eb85c1fdd0a705609",
+    "semantic_hash": "c8c6e033d3e5879eb85c1fdd0a705609"
+  },
+  "ensaios/Obsidian e Ontologia.md": {
+    "mtime": 1797262250.5044506,
+    "seen": 1797263507.673415,
+    "ast_hash": "0de731724d328757783ad7e36c37f058",
+    "semantic_hash": "0de731724d328757783ad7e36c37f058"
+  },
+  "ensaios/P vs NP.md": {
+    "mtime": 1797262250.504624,
+    "seen": 1797263507.6734173,
+    "ast_hash": "8ce8821a483361fef6f62480673da548",
+    "semantic_hash": "8ce8821a483361fef6f62480673da548"
+  },
+  "ferramentas/ISO 8601.md": {
+    "mtime": 1797262564.5093205,
+    "seen": 1797263507.6734369,
+    "ast_hash": "4cb72a3ff1f3ab29fc669935987ef910",
+    "semantic_hash": "4cb72a3ff1f3ab29fc669935987ef910"
+  },
+  "ferramentas/RFCs.md": {
+    "mtime": 1797262250.4975698,
+    "seen": 1797263507.6734495,
+    "ast_hash": "6bb17c62acb557e79849d959076167ab",
+    "semantic_hash": "6bb17c62acb557e79849d959076167ab"
+  },
+  "ferramentas/gpg.md": {
+    "mtime": 1797262250.4977906,
+    "seen": 1797263507.6734583,
+    "ast_hash": "2d4be67dd15f811015be11f63e1dc089",
+    "semantic_hash": "2d4be67dd15f811015be11f63e1dc089"
+  },
+  "ferramentas/relembrar/Diceware pwgen e pass.md": {
+    "mtime": 1797262250.5014038,
+    "seen": 1797263507.6734686,
+    "ast_hash": "15de67554ff188cfd43527beec1724fe",
+    "semantic_hash": "15de67554ff188cfd43527beec1724fe"
+  },
+  "ferramentas/relembrar/Glob.md": {
+    "mtime": 1797262564.704321,
+    "seen": 1797263507.6734712,
+    "ast_hash": "d6aeef60ea3522152741392f87304139",
+    "semantic_hash": "d6aeef60ea3522152741392f87304139"
+  },
+  "ferramentas/relembrar/Regex.md": {
+    "mtime": 1797262291.323059,
+    "seen": 1797263507.6734734,
+    "ast_hash": "dd6ab0f973b59d1c2ed6459b134e172c",
+    "semantic_hash": "dd6ab0f973b59d1c2ed6459b134e172c"
+  },
+  "ferramentas/vim/Guia de Estudos sobre Neovim.md": {
+    "mtime": 1797262564.9533215,
+    "seen": 1797263507.6734874,
+    "ast_hash": "ead3fecf55ae89adb58d47368b738563",
+    "semantic_hash": "ead3fecf55ae89adb58d47368b738563"
+  },
+  "ferramentas/vim/Vi Vim e Neovim.md": {
+    "mtime": 1797262291.3246317,
+    "seen": 1797263507.6734927,
+    "ast_hash": "46c51c7c399702b65e35602d89898667",
+    "semantic_hash": "46c51c7c399702b65e35602d89898667"
+  },
+  "projetos/Projeto Homelab.md": {
+    "mtime": 1797262537.8902547,
+    "seen": 1797263507.6735048,
+    "ast_hash": "27b0d6b215e5492fede99976f8f53561",
+    "semantic_hash": "27b0d6b215e5492fede99976f8f53561"
+  },
+  "projetos/Projetos Open Source.md": {
+    "mtime": 1797262250.4934344,
+    "seen": 1797263507.6735072,
+    "ast_hash": "e6db41c091a1f45456b34409abc52b4d",
+    "semantic_hash": "e6db41c091a1f45456b34409abc52b4d"
+  },
+  "sobre/Hipoglic\u00eamico.md": {
+    "mtime": 1797262393.9142263,
+    "seen": 1797263507.6735256,
+    "ast_hash": "c92c2a3c405436deb1b6c011a34b72ec",
+    "semantic_hash": "c92c2a3c405436deb1b6c011a34b72ec"
+  },
+  "sobre/Idiomas.md": {
+    "mtime": 1797262393.9143307,
+    "seen": 1797263507.673528,
+    "ast_hash": "5fea84d2466b4708b59d5403389b5fb9",
+    "semantic_hash": "5fea84d2466b4708b59d5403389b5fb9"
   }
 }
