@@ -262,7 +262,7 @@ plugins:
       priority: 15
       display: all
   - source: "@quartz-themes/core"
-    enabled: true
+    enabled: false
     options:
       theme: Tokyo Night
       mode: both

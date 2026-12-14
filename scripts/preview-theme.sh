@@ -39,7 +39,9 @@ for line in lines:
     elif in_plugin and re.match(r'\s*-\s*source:', line):
         in_plugin = False
     if in_plugin:
-        if re.match(r'\s+theme:\s*', line):
+        if re.match(r'\s+enabled:\s*', line):
+            line = re.sub(r'enabled:.*', 'enabled: true', line)
+        elif re.match(r'\s+theme:\s*', line):
             line = re.sub(r'theme:.*', f'theme: {theme}', line)
         elif re.match(r'\s+mode:\s*', line):
             line = re.sub(r'mode:.*', f'mode: {mode}', line)
