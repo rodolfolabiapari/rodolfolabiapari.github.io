@@ -1,0 +1,93 @@
+views:
+  - type: table
+    name: Recentes
+    filters:
+      and:
+        - file.ext == "md"
+        - file.name != "index"
+        - file.name != "Mapa do Jardim"
+        - file.name != "Now"
+    order:
+      - file.name
+      - description
+      - tags
+      - updated
+    sort:
+      - property: updated
+        direction: DESC
+    limit: 10
+  - type: table
+    name: Ferramentas
+    filters:
+      and:
+        - file.ext == "md"
+        - file.inFolder("ferramentas")
+        - file.name != "index"
+    order:
+      - file.name
+      - description
+      - tags
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Projetos
+    filters:
+      and:
+        - file.ext == "md"
+        - file.inFolder("projetos")
+        - file.name != "index"
+    order:
+      - file.name
+      - description
+      - tags
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Carreira
+    filters:
+      and:
+        - file.ext == "md"
+        - file.inFolder("carreira")
+        - file.name != "index"
+    order:
+      - file.name
+      - description
+      - tags
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Ensaios
+    filters:
+      and:
+        - file.ext == "md"
+        - file.inFolder("ensaios")
+        - file.name != "index"
+    order:
+      - file.name
+      - description
+      - tags
+      - updated
+    sort:
+      - property: updated
+        direction: DESC
+  - type: table
+    name: Sobre
+    filters:
+      and:
+        - file.ext == "md"
+        - file.inFolder("sobre")
+        - file.name != "index"
+    order:
+      - file.name
+      - description
+      - tags
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC

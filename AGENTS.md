@@ -140,7 +140,7 @@ The content in `content/` has a knowledge graph built by [graphify](https://gith
 
 **Outputs:**
 
-- `graphify-out/graph.json` — raw graph (235 nodes, 319 edges, 16 communities)
+- `graphify-out/graph.json` — raw graph (235 nodes, 316 edges, 15 communities)
 - `graphify-out/graph.html` — interactive visualization
 - `graphify-out/GRAPH_REPORT.md` — full audit report with god nodes, surprising connections, community labels
 

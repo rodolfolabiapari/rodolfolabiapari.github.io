@@ -16,11 +16,7 @@ Este é o mapa do jardim. Aqui ficam os pontos de entrada de cada seção e as n
 
 ## Seções
 
-- [[ferramentas/index|Ferramentas]] - Terminal, Neovim, desktop, publicação e segurança.
-- [[projetos/index|Projetos]] - Homelab, leitura e projetos open source.
-- [[carreira/index|Carreira]] - Trabalho, formação, certificações e pesquisa.
-- [[ensaios/index|Ensaios]] - Ensaios publicados e ideias em produção.
-- [[sobre/index|Sobre mim]] - Quem sou, idiomas, música, saúde e contato.
+![[Jardim.base]]
 
 ## Em produção
 
