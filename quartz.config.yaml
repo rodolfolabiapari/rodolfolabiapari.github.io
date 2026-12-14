@@ -165,7 +165,7 @@ plugins:
       position: beforeBody
       priority: 20
   - source: github:quartz-community/tag-list
-    enabled: true
+    enabled: false
     layout:
       position: beforeBody
       priority: 30
@@ -225,15 +225,17 @@ plugins:
         Quartz GitHub: https://github.com/jackyzha0/quartz
 
   - source: github:quartz-community/recent-notes
-    enabled: false
+    enabled: true
     options:
-      title: Recent Notes
+      title: Recentes
       limit: 5
-      linkToMore: true
-      showTags: true
+      linkToMore: false
+      showTags: false
+      hideTagPages: true
+      hideFolderPages: true
     layout:
-      position: left
-      priority: 25
+      position: afterBody
+      priority: 50
   - source: github:quartz-community/spacer
     enabled: true
     options: {}

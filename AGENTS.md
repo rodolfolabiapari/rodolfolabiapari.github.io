@@ -37,7 +37,7 @@ Obsidian config (`content/.obsidian/`) is versioned (except `workspace.json` whi
 
 ## Deployment
 
-GitHub Pages, deployed from the `v5` branch via `.github/workflows/deploy.yml`. Only that workflow is active here; CI workflows for the upstream repo (`jackyzha0/quartz`) won't run. Theme (`catppuccin.macchiato`) is checked into `quartz/styles/themes/` so no external fetch at deploy time.
+GitHub Pages, deployed from the `v5` branch via `.github/workflows/deploy.yml`. Only that workflow is active here; CI workflows for the upstream repo (`jackyzha0/quartz`) won't run. Quartz is v5.5.0. The site uses the Quartz base theme: `@quartz-themes/core` is installed but disabled in `quartz.config.yaml`, and the deploy does not fetch a theme.
 
 To publish:
 
