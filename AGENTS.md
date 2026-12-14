@@ -25,6 +25,21 @@ npx quartz build --serve  # build + local dev server
 
 All content lives in `content/` as Markdown files with Obsidian-style frontmatter and `[[wiki-links]]`. Locale is `pt-BR`.
 
+### Origem das notas
+
+Notas podem vir do vault pessoal (Obsidian, privado no Forgejo) pela skill
+`publicar-nota` do repo `home-repo`. O export usa `./Scripts/vault.py
+publish-plan` do vault e só aceita nota pública marcada com `publish: true`.
+
+- A nota chega sempre como `draft: true`; publicar é um segundo commit, revisado.
+- `draft: true` não é privado: o arquivo existe neste repositório público. O
+  blog nunca é estágio de texto que não pode ser lido.
+- Wikilinks sem par no blog continuam como semente do jardim; não remover.
+- Anexos do vault vão para `content/anexos/` com nome descritivo, nunca
+  `Pasted image ...`.
+- O frontmatter do vault (`categories`, `topics`) é traduzido para `tags`
+  kebab-case; a origem não é registrada no arquivo.
+
 Links to notes that do not exist yet (including drafts) are intentional digital-garden markers. Quartz adds the `broken` class and dims them; the build warns, but that is expected. Do not remove the link to "fix" the warning.
 
 Templates live in `content/templates/`: `blog-post-template.md`, `nota-curta.md`, `ensaio.md` and `ferramenta.md`. The folder is ignored by the site and by graphify.
