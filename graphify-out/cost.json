@@ -19,8 +19,15 @@
       "output_tokens": 0,
       "files": 44,
       "note": "docs-only rebuild (tags+wikilinks)"
+    },
+    {
+      "date": "2026-12-14T13:45:32.941603+00:00",
+      "input_tokens": 14500,
+      "output_tokens": 9600,
+      "files": 63,
+      "note": "incremental update: home, indexes and image links"
     }
   ],
-  "total_input_tokens": 0,
-  "total_output_tokens": 0
+  "total_input_tokens": 14500,
+  "total_output_tokens": 9600
 }
