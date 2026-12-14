@@ -23,12 +23,13 @@ Sou Rodolfo Labiapari, arquiteto de nuvem. Este é meu caderno público: anoto o
 - [[Omarchy]] - Minha distro e o desktop que uso todos os dias.
 - [[VHDL]] - Um ensaio sobre hardware, concorrência e linguagens.
 
-## Sobre
+## Navegar
 
-- [[sobre/index|Quem sou eu]]
-- [[Experiência Profissional]]
-- [[Formação Acadêmica]]
-- [[Encontre-me]]
+- [[ferramentas/index|Ferramentas]] - Terminal, Neovim, desktop e publicação.
+- [[projetos/index|Projetos]] - Homelab, leitura e open source.
+- [[carreira/index|Carreira]] - Trabalho, formação, certificações e pesquisa.
+- [[sobre/index|Sobre mim]] - Quem sou, idiomas e o resto.
+- [[Encontre-me|Contato]] - Onde me encontrar.
 
 ## Destaques
 
