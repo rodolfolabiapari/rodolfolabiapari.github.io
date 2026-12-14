@@ -14,12 +14,6 @@ aliases: []
 
 Trajetória profissional, certificações e o que já pesquisei.
 
-## Trabalho e formação
+## Trajetória e pesquisa
 
-- [[Experiência Profissional]] - O que fiz e faço na área de infraestrutura e nuvem.
-- [[Formação Acadêmica]] - Graduação, mestrado e a passagem pela UFOP.
-- [[Certificações]] - Certificações que mantive e o que cada uma cobre.
-
-## Pesquisa
-
-- [[Pesquisas e Publicações Científicas]] - Artigos, projetos de pesquisa e temas que estudei.
+![[Jardim.base#Carreira]]

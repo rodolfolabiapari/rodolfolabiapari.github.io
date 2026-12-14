@@ -13,21 +13,26 @@ aliases:
   - Filosofia e Conceitos
 ---
 
-Este é o mapa dos ensaios. Alguns links estão esmaecidos porque a nota ainda está em produção. Eles são lembretes do que quero escrever, não erros.
+Este é o mapa dos ensaios. Os publicados aparecem automaticamente; os que ainda estão em produção ficam listados abaixo, com links esmaecidos que servem de lembrete do que quero escrever.
 
-## Sociedade e história
+## Publicados
+
+![[Jardim.base#Ensaios]]
+
+## Em produção
+
+### Sociedade e história
 
 - [[Escravidão|Sobre a escravidão]]
 - [[IA na Guerra e a Responsabilidade|IA na guerra e a responsabilidade]]
 
-## Computação
+### Computação
 
 - [[P vs NP|P = NP]]
-- [[VHDL|VHDL, concorrência e a implementação do for]]
 - [[Interface Homem-Máquina|Por que os apps são ruins de usar]]
 - [[Obsidian e Ontologia|Obsidian e a ontologia cedo e em excesso]]
 
-## Filosofia
+### Filosofia
 
 - [[O Extraordinário É o Ordinário|O extraordinário é o ordinário]]
 - [[Excesso e Falta|Todo excesso esconde uma falta]]

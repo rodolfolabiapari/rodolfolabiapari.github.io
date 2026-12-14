@@ -37,7 +37,4 @@ For me, the pursuit of knowledge is ongoing. That is why I devote my free time t
 
 ## Por aqui
 
-- [[Encontre-me]]
-- [[Formação Acadêmica]]
-- [[Idiomas]]
-- [[Conquistas e Lembranças]]
+![[Jardim.base#Sobre]]

@@ -67,6 +67,15 @@ aliases: []
 - Renaming a note requires updating wikilinks/embeds and adding the old filename to `aliases` for redirects.
 - Content folders are lowercase: `anexos/`, `carreira/`, `ensaios/`, `ferramentas/`, `projetos/`, `sobre/`, `templates/`.
 
+### Bases
+
+- Bases do site ficam em `content/bases/`; a base compartilhada e `Jardim.base`.
+- Views atuais: Recentes, Ferramentas, Projetos, Carreira, Ensaios e Sobre.
+- Use `![[Jardim.base]]` para todas as views ou `![[Jardim.base#Ferramentas]]` para uma view.
+- As views filtram com `file.inFolder(...)` e excluem `index.md`.
+- Bases so veem paginas publicadas: drafts e paginas `unlisted` ficam de fora. Secoes "Em producao" continuam manuais enquanto os drafts nao forem publicados.
+- Ao criar uma pasta ou hub novo, adicione a view correspondente em `Jardim.base` e embuta no indice.
+
 ### Attachments
 
 - Images live in `content/anexos/` (configured as Obsidian's attachment folder).
@@ -140,7 +149,7 @@ The content in `content/` has a knowledge graph built by [graphify](https://gith
 
 **Outputs:**
 
-- `graphify-out/graph.json` — raw graph (235 nodes, 316 edges, 15 communities)
+- `graphify-out/graph.json` — raw graph (238 nodes, 306 edges, 15 communities)
 - `graphify-out/graph.html` — interactive visualization
 - `graphify-out/GRAPH_REPORT.md` — full audit report with god nodes, surprising connections, community labels
 

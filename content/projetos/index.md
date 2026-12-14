@@ -14,14 +14,6 @@ aliases: []
 
 Projetos que mantenho, estudo ou uso como desculpa para aprender algo.
 
-## Em casa
+## Projetos
 
-- [[Projeto Homelab]] - Ansible, Raspberry Pi e os serviços que rodam no meu homelab.
-
-## Leitura
-
-- [[Leitura]] - O catálogo de livros lidos e o que estou lendo agora.
-
-## Código
-
-- [[Projetos Open Source]] - Projetos open source que publico ou contribuo.
+![[Jardim.base#Projetos]]

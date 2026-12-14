@@ -14,38 +14,8 @@ aliases: []
 
 Ferramentas que uso no dia a dia, com os comandos e decisões que sempre esqueço.
 
-## Terminal e sistema
+Para os comandos do dia a dia, veja [[ferramentas/vim/index|Neovim]] e [[ferramentas/relembrar/index|Relembrar]].
 
-- [[tmux]] - Sessões, janelas e o básico para não se perder.
-- [[git|Git]] - Rebase, stash, difftool e resolução de conflitos.
-- [[Stow Dotfiles|GNU Stow]] - Como organizo e aplico os dotfiles.
-- [[Chezmoi]] - Alternativa para gerenciar dotfiles.
-- [[brew]] - Pacotes no macOS e no Linux.
-- [[Equipamentos e Dispositivos]] - O hardware que uso.
+## Todas as ferramentas
 
-## Neovim
-
-- [[ferramentas/vim/index|Índice do Neovim]] - Referência, guia de estudos, kickstart e fugitive.
-
-## Desktop
-
-- [[Omarchy]] - Minha distro e o desktop no dia a dia.
-- [[Catppuccin]] - Paleta e tema que uso nos editores e no terminal.
-- [[macOS]] - Notas de quando uso o Mac.
-
-## Publicação e conhecimento
-
-- [[Obsidian]] - Kanban, plugins e o workflow do vault.
-- [[Quartz]] - Como este blog é publicado.
-- [[Hugo]] - Alternativa de gerador de site estático.
-- [[ISO 8601]] - Datas no formato ISO 8601 dentro do Obsidian.
-- [[Inteligência Artificial]] - IA no dia a dia, sem hype.
-
-## Segurança
-
-- [[gpg|GPG]] - Security keys e assinatura de commits.
-- [[Gerando Senhas Fortes]] - Senhas, diceware e pass.
-
-## Para relembrar
-
-- [[ferramentas/relembrar/index|Comandos para relembrar]] - Regex, glob, rg, xargs e commits.
+![[Jardim.base#Ferramentas]]
