@@ -34,10 +34,10 @@ Teve Gravidez Psicológica e tivemos que castrar bem cedo.
 Hoje ela mantém cerca de 10 kilos constante, caminha mais de 6 kilometros comigo todos os dias e adora correr.
 
 Aniversário de 2 anos:
-![[Pasted image 20260909091907.jpg]]
+![[Pasted image 20260909091907.webp]]
 
 Tomando sol num dia de inverno (veja também meu projeto de [[Leitura|Livros que já li]])
-![[Pasted image 20260909091952.jpg]]
+![[Pasted image 20260909091952.webp]]
 
 Quando ela chegou na nossa vida
 ![[Pasted image 20260909092142.jpg]]

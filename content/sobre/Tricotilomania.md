@@ -44,7 +44,7 @@ Faço atividades físicas, tento comer bem e tenho ajuda de amigos para lembrar 
 
 A música ([[Shows]]) e meu projeto de [[Leitura]] também me ajudam bastante.
 
-![[Pasted image 20260909095502.jpg]]
+![[Pasted image 20260909095502.webp]]
 
 Saiba mais em [tricotilomania: sintomas e tratamento](https://www.tuasaude.com/como-parar-a-tricotilomania/) e **procure ajuda**!
 

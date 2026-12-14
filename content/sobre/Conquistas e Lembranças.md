@@ -22,11 +22,11 @@ updated: 2026-09-09
 - Antígua é Patrimônio Mundial da #unesco (inscrita em 1979, [site oficial](https://whc.unesco.org/en/list/65)).
 - 8 horas de caminhada íngreme saindo de Aldea La soledad subindo a encosta do vulcão adormecido [Acatenango](https://pt.wikipedia.org/wiki/Volcán_de_Acatenango).
 - Acampamos com vista para o vulcão Fuego, a menos de 5 km de distância.
-  ![[Pasted image 20260908114435.png]]
+  ![[Pasted image 20260908114435.webp]]
 - À noite, ver a lava incandescente do Fuego explodindo no escuro é hipnotizante.
 - O equipamento de acampamento amanheceu congelado — a altitude bate forte.
 - A subida passa por plantações de café nas encostas.
-  ![[Pasted image 20260908114550.png]]
+  ![[Pasted image 20260908114550.webp]]
 - Dormimos e retornamos no dia seguinte.
 - Por um erro de comunicação com a empresa de turismo guatemalteca (que depois descobrimos que a pessoa era levemente analfabeta e nós não falávamos espanhol), contratamos um guia local exclusivamente para nós.
   Pagamos caro por isso e quase estragou nossa viagem, mas no final foi uma das melhores experiências que tivemos na vida.
@@ -49,7 +49,7 @@ updated: 2026-09-09
 - Uma coisa que descobrimos por acaso é que, na igreja central, há uma imagem de #jesus negro.
 - Como ainda não tivemos tempo de visitar #mexico, em #guatemala comemos o melhor burrito mexicano.
 - [Wikipedia — Lago Petén Itzá](https://pt.wikipedia.org/wiki/Lago_Petén_Itzá)
-  ![[Pasted image 20260908114821.png]]
+  ![[Pasted image 20260908114821.webp]]
 
 ### Ruínas Maias de Tikal
 
@@ -77,7 +77,7 @@ updated: 2026-09-09
 - Os "ascensores" (funiculares históricos) sobem e descem os morros íngremes.
 - Murais de grafite e casas coloridas cobrem cada ladeira, é muito bonito e de longe fica bem charmoso o conjunto de casas.
 - Pablo Neruda tinha uma casa lá, [La Sebastiana](https://pt.wikipedia.org/wiki/La_Sebastiana), hoje museu com vista para o porto, infelizmente não visitamos.
-  ![[Pasted image 20260909093253.jpg]]
+  ![[Pasted image 20260909093253.webp]]
 
 ### Subida ao Edifício Costanera
 
@@ -92,7 +92,7 @@ updated: 2026-09-09
 - Foi sentido por todas as pessoas em seu entorno e, segundo informações, foi Intensidade Nível II.
 - Terremotos são eventos normais em toda a região — os países já possuem sistemas de resposta.
 - [link para mais detalhes](https://www.volcanodiscovery.com/es/sismos/informe-sismo/7126283/mag3quake-Oct-10-2022-22-km-S-of-Llaillay-Chile.html)
-  ![[Pasted image 20260908112107.png]]
+  ![[Pasted image 20260908112107.webp]]
 
 ### Moai del Ahu
 
@@ -116,9 +116,9 @@ updated: 2026-09-09
   ![[Pasted image 20260908115346.png]]
 - Visita às [ilhas flutuantes artificiais dos Uros](https://pt.wikipedia.org/wiki/Uros), no meio do lago.
 - Os [Uros](https://en.wikipedia.org/wiki/Uru_people) reconstroem as ilhas com juncos totora constantemente — cada uma dura cerca de 15 anos.
-  ![[Pasted image 20260908115225.png]]
+  ![[Pasted image 20260908115225.webp]]
 - Lenda inca: o primeiro Inca, Manco Cápac, teria emergido do lago para fundar o império.
-  ![[Pasted image 20260908113510.png]]
+  ![[Pasted image 20260908113510.webp]]
 
 ### Montanha Vinicunca/Winikunka (das 7 Cores)
 
@@ -162,7 +162,7 @@ updated: 2026-09-09
 - Lá eu pude ficar a cerca de 100 metros de uma Plataforma de Petróleo, que fica na [Praia de Tugboat](https://maps.app.goo.gl/pWacrgAnz5xBDnuA7), ao sul da Capital e bem [ao sul da ilha](https://www.magnific.com/br/video-premium/filmagem-aerea-4k-drone-sobrevoando-plataforma-petroleo-baia-caracas-curacao_2776166). Abaixo é exibido uma foto de autoria minha
   ![[Pasted image 20260909092818.jpg]]
 - Detalhe importante é que nessa baía, há um [pequeno barco afundado que pode-se megulhar para ver](https://maps.app.goo.gl/iXH7YBgsn5g51xcy8), mas não tivemos coragem sem um guia/mergulhador por perto para nos orientar
-  ![[Pasted image 20260908121005.png]]
+  ![[Pasted image 20260908121005.webp]]
 - Entrei e joguei num Cassino estilo estadunidense. Perdi 20 dólares (100 reais na época) e não recomendo. não entro nunca mais pra gastar dinheiro.
 - Também tive a oportunidade de nadar ao lado de tartarugas livres no mar
   ![[Pasted image 20260909092945.jpg]]
