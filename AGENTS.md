@@ -74,11 +74,12 @@ aliases: []
 ### Filenames and folders
 
 - Note filenames use Title Case with spaces and no commas or parentheses: `Guia de Estudos sobre Neovim.md`.
+- Note names must be globally unique: the same name cannot repeat in another folder, and a name cannot collide with another note's `title` or `alias`. Wikilinks resolve by shortest name in Obsidian, so a repeated `index.md` or a duplicate name silently points to the wrong note. Check for collisions before creating a note.
 - Connectors stay lowercase (`de`, `da`, `do`, `das`, `dos`, `e`, `em`, `para`, `sobre`, `com`, `sem`).
 - Acronyms and brands keep their official casing: `VHDL.md`, `macOS.md`, `ISO 8601.md`, `Neovim`.
 - Single-word commands and tools keep their official lowercase form: `brew.md`, `git.md`, `gpg.md`, `rg.md`, `tmux.md`, `rsync.md`.
 - Single-word concepts and personal notes use Title Case: `Glob.md`, `Regex.md`, `Idiomas.md`, `Hipoglicêmico.md`.
-- Index files stay lowercase: `index.md`.
+- Index files stay lowercase: `index.md`. Only the root `content/index.md` exists; do not create per-folder indexes, because their identical names collide. Folder navigation lives in `content/index.md` through `![[Jardim.base#...]]` embeds.
 - Renaming a note requires updating wikilinks/embeds and adding the old filename to `aliases` for redirects.
 - Content folders are lowercase: `anexos/`, `carreira/`, `ensaios/`, `ferramentas/`, `projetos/`, `sobre/`, `templates/`.
 
@@ -89,7 +90,7 @@ aliases: []
 - Use `![[Jardim.base]]` para todas as views ou `![[Jardim.base#Ferramentas]]` para uma view.
 - As views filtram com `file.inFolder(...)` e excluem `index.md`.
 - Bases so veem paginas publicadas: drafts e paginas `unlisted` ficam de fora. Secoes "Em producao" continuam manuais enquanto os drafts nao forem publicados.
-- Ao criar uma pasta ou hub novo, adicione a view correspondente em `Jardim.base` e embuta no indice.
+- Ao criar uma pasta ou hub novo, adicione a view correspondente em `Jardim.base` e embuta na home `content/index.md`.
 
 ### Attachments
 
@@ -142,7 +143,7 @@ Then refresh the graph with `/graphify content/ --update`.
 ## Writing style
 
 - Write in Portuguese (`pt-BR`). Keep code, commands, proper names, tool names, official link titles and established technical terms in English when translation is unnatural.
-- Translate prose, headings, frontmatter titles and descriptions. Do not leave notes or headings in English. Exception: `content/sobre/index.md` is intentionally bilingual (`Em português` / `Em inglês`); keep both sections.
+- Translate prose, headings, frontmatter titles and descriptions. Do not leave notes or headings in English.
 - Titles and headings use sentence case (capitalize only the first word and proper nouns/acronyms): `O que é`, `Sobre a escravidão`.
 - Never use em-dashes (`--` / `—`) or en-dashes (`–`). Use a regular hyphen (`-`) or simple punctuation instead.
 - Never use emojis or checkmark symbols (`✓`, `✅`, `⚠`) unless explicitly requested. Use plain text or Markdown checkboxes (`- [x]`).
@@ -156,7 +157,7 @@ Then refresh the graph with `/graphify content/ --update`.
 - The only hierarchical exceptions are the book catalog tags `#autor/` and `#editora/` (Title Case names with hyphens, e.g. `#autor/Agatha-Christie`, `#editora/Companhia-das-Letras`).
 - Inline hashtags in the body are tags too: Quartz parses them and merges them into `frontmatter.tags`. Keep them lowercase kebab-case, never at the start of a line (Markdown would treat them as a heading), and remove any hierarchy outside `autor/` and `editora/`.
 - Dates and series numbers are plain text, not tags: write dates as `2024-05-10` (ISO 8601) and series as `vol. 1` or similar. Do not use `#` for them.
-- `frontmatter.tags` is the note's canonical tag set. Type tags are consistent: `ferramenta` on every note under `ferramentas/`, `ensaio` on every note under `ensaios/`, and `indice` on every `index.md`.
+- `frontmatter.tags` is the note's canonical tag set. Type tags are consistent: `ferramenta` on every note under `ferramentas/`, `ensaio` on every note under `ensaios/`, and `indice` on the root `content/index.md`.
 - Canonical topic tags: `ia` (not `ai`), `certificacao` (not `certifications`), `conquistas` (not `achievements`), `viagens` (not `trips`), `livros` (not `books`), `gpg` (not `pgp`), `neovim` (not `nvim`), `rg` (not `ripgrep`).
 - Do not use status tags such as `wip`; draft status lives in the `draft` field.
 

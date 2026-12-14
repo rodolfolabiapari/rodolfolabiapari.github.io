@@ -28,14 +28,41 @@ Sou Rodolfo Labiapari, arquiteto de nuvem. Este é meu caderno público: anoto o
 
 ## Navegar
 
-- [[ferramentas/index|Ferramentas]] - Terminal, Neovim, desktop e publicação.
-- [[projetos/index|Projetos]] - Homelab, leitura e open source.
-- [[carreira/index|Carreira]] - Trabalho, formação, certificações e pesquisa.
-- [[ensaios/index|Ensaios]] - Ideias em produção e notas futuras.
 - [[Mapa do Jardim|Mapa do jardim]] - Visão geral do jardim e das notas em produção.
 - [[Now|Agora]] - O que estou fazendo neste momento.
-- [[sobre/index|Sobre mim]] - Quem sou, idiomas e o resto.
 - [[Encontre-me|Contato]] - Onde me encontrar.
+
+## Seções
+
+### Ferramentas
+
+![[Jardim.base#Ferramentas]]
+
+### Projetos
+
+![[Jardim.base#Projetos]]
+
+### Carreira
+
+![[Jardim.base#Carreira]]
+
+### Ensaios
+
+![[Jardim.base#Ensaios]]
+
+### Sobre
+
+![[Jardim.base#Sobre]]
+
+## Sobre mim
+
+Meu nome é Rodolfo Labiapari Mansur Guimarães e, ao longo dos anos, tenho me dedicado à Ciência da Computação, com ênfase em análise de desempenho de sistemas vestíveis, IoT e hardware reconfigurável (FPGA).
+
+Da graduação ao mestrado na Universidade Federal de Ouro Preto (UFOP), dediquei-me à pesquisa e ao desenvolvimento de soluções inovadoras. Com apoio de uma bolsa do CNPq, explorei computação móvel, FPGA, criptografia de dados e drivers de dispositivos Linux.
+
+Profissionalmente, migrei para arquitetura de ambientes em nuvem e abracei a cultura DevOps. Ao dominar tecnologias como Kubernetes, Docker, microsserviços e GitOps, desenvolvi soluções robustas em nuvem e aprimorei minhas habilidades em Amazon Web Services (AWS), Google Cloud Platform (GCP) e serviços distribuídos.
+
+Para mim, a busca pelo conhecimento é constante. Por isso, dedico meu tempo livre à leitura, o que me permite manter atualizado sobre as transformações e inovações do mercado.
 
 ## Destaques
 
