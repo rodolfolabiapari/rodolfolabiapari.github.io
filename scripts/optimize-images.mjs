@@ -20,7 +20,7 @@ import { basename, extname, join, relative } from "node:path"
 import sharp from "sharp"
 
 const root = process.cwd()
-const attachmentsDir = join(root, "content", "Anexos")
+const attachmentsDir = join(root, "content", "anexos")
 const contentDir = join(root, "content")
 const textExtensions = new Set([".md", ".canvas", ".base"])
 const rasterExtensions = new Set([".png", ".jpg", ".jpeg"])
