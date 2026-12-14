@@ -25,6 +25,10 @@ npx quartz build --serve  # build + local dev server
 
 All content lives in `content/` as Markdown files with Obsidian-style frontmatter and `[[wiki-links]]`. Locale is `pt-BR`.
 
+Links to notes that do not exist yet (including drafts) are intentional digital-garden markers. Quartz adds the `broken` class and dims them; the build warns, but that is expected. Do not remove the link to "fix" the warning.
+
+Templates live in `content/Templates/`: `blog-post-template.md`, `nota-curta.md`, `ensaio.md` and `ferramenta.md`. The folder is ignored by the site and by graphify.
+
 Obsidian config (`content/.obsidian/`) is versioned (except `workspace.json` which is gitignored since it contains personal window state).
 
 ## Tech stack

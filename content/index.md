@@ -28,6 +28,7 @@ Sou Rodolfo Labiapari, arquiteto de nuvem. Este é meu caderno público: anoto o
 - [[ferramentas/index|Ferramentas]] - Terminal, Neovim, desktop e publicação.
 - [[projetos/index|Projetos]] - Homelab, leitura e open source.
 - [[carreira/index|Carreira]] - Trabalho, formação, certificações e pesquisa.
+- [[ensaios/index|Ensaios]] - Ideias em produção e notas futuras.
 - [[sobre/index|Sobre mim]] - Quem sou, idiomas e o resto.
 - [[Encontre-me|Contato]] - Onde me encontrar.
 
