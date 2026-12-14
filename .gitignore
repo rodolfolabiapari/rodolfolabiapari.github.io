@@ -15,3 +15,5 @@ quartz/cli/tui/dist/
 content/graphify-out/
 graphify-out/.graphify_incremental.json
 graphify-out/cache/
+todo.md
+content/todo.md
