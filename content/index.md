@@ -32,6 +32,8 @@ Sou Rodolfo Labiapari, arquiteto de nuvem. Este é meu caderno público: anoto o
 - [[projetos/index|Projetos]] - Homelab, leitura e open source.
 - [[carreira/index|Carreira]] - Trabalho, formação, certificações e pesquisa.
 - [[ensaios/index|Ensaios]] - Ideias em produção e notas futuras.
+- [[Mapa do Jardim|Mapa do jardim]] - Visão geral do jardim e das notas em produção.
+- [[Now|Agora]] - O que estou fazendo neste momento.
 - [[sobre/index|Sobre mim]] - Quem sou, idiomas e o resto.
 - [[Encontre-me|Contato]] - Onde me encontrar.
 

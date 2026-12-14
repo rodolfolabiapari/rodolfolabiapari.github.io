@@ -1,9 +1,9 @@
 {
   "index.md": {
-    "mtime": 1797262250.4879086,
-    "seen": 1797263507.6735,
-    "ast_hash": "46be247da0780cbe21b16c13f6cfb6ad",
-    "semantic_hash": "46be247da0780cbe21b16c13f6cfb6ad"
+    "mtime": 1797268743.0063145,
+    "seen": 1797268945.849704,
+    "ast_hash": "fcc80ac99c253608aacce332fba082c4",
+    "semantic_hash": "fcc80ac99c253608aacce332fba082c4"
   },
   "ferramentas/tmux.md": {
     "mtime": 1797262291.3235502,
@@ -364,5 +364,17 @@
     "seen": 1797263507.673528,
     "ast_hash": "5fea84d2466b4708b59d5403389b5fb9",
     "semantic_hash": "5fea84d2466b4708b59d5403389b5fb9"
+  },
+  "Mapa do Jardim.md": {
+    "mtime": 1797268742.9933145,
+    "seen": 1797268945.8496826,
+    "ast_hash": "5f3e81fe6e638f87da3317de40c46005",
+    "semantic_hash": "5f3e81fe6e638f87da3317de40c46005"
+  },
+  "Now.md": {
+    "mtime": 1797268742.9933145,
+    "seen": 1797268945.8496945,
+    "ast_hash": "59582248b29c8c5c0585f8e835373366",
+    "semantic_hash": "59582248b29c8c5c0585f8e835373366"
   }
 }

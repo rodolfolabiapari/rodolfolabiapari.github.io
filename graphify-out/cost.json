@@ -46,6 +46,13 @@
       "output_tokens": 0,
       "files": 61,
       "note": "incremental update: Projetos Open Source; host subagent did not report usage"
+    },
+    {
+      "date": "2026-12-14T17:22:42.701277+00:00",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "files": 63,
+      "note": "incremental update: Mapa do Jardim and Now; host subagent did not report usage"
     }
   ],
   "total_input_tokens": 14500,

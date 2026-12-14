@@ -13,3 +13,4 @@ replit.nix
 quartz/cli/tui/dist/
 .turbo/
 content/graphify-out/
+graphify-out/.graphify_incremental.json
