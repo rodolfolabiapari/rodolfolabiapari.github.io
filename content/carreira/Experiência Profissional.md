@@ -24,7 +24,7 @@ Belo Horizonte e Região, Brasil
 Atuação em arquitetura de ambientes em #nuvem com cultura #devops, utilizando
 tecnologias como #kubernetes, #docker, #microsservicos e #gitops. Design de
 infraestruturas, construção, implantação e manutenção de infraestrutura
-(#sre) e automação de CI/CD de aplicações. Experiência consolidada em #aws, #gcp e serviços distribuídos.
+( #sre ) e automação de CI/CD de aplicações. Experiência consolidada em #aws, #gcp e serviços distribuídos.
 
 > Minhas [[Certificações]] em cloud refletem essa trajetória.
 
@@ -52,12 +52,12 @@ em diversas [[Pesquisas e Publicações Científicas|publicações científicas]
 **Arquivista e Professor de Prática Musical de Flauta Transversal** - _janeiro a dezembro de 2011, 1 ano_
 
 Estágio aprendiz pela Prefeitura Municipal. Ensino de [[Música|flauta transversal]],
-leitura de partitura e arquivamento de documentos musicais.
+leitura de partitura e digitalização e arquivamento de documentos musicais.
 
 ## Teia Virtual
 
 **Web Designer** - _janeiro de 2007 a dezembro de 2008, 2 anos_
 
 Trainee em #html, #css, #javascript e #jquery. Treinamento em
-Otimização para motores de busca (#seo) para promoção de páginas e otimização de
+Otimização para motores de busca ( #seo ) para promoção de páginas e otimização de
 conversão.

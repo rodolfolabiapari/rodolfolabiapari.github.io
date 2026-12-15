@@ -20,7 +20,7 @@ Atuo com arquitetura de nuvem, Kubernetes, GitOps e automação. A rotina contin
 ## Estudos
 
 - [[Vi Vim e Neovim|Neovim]] e LazyVim, com foco em SRE, YAML e Kubernetes.
-- Organização do [[Mapa do Jardim|jardim]] e do vault no Obsidian.
+- Organização do [[Mapa do Jardim|jardim]] e do vault no [[Obsidian]].
 - [[Inteligência Artificial]] como ferramenta de apoio, sem substituir o entendimento.
 
 ## Projetos
