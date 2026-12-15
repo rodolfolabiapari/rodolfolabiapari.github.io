@@ -124,13 +124,15 @@ The blog vault also lives on the phone: `content/` of this repo, opened in Obsid
 
 - `clone-blog.sh` — sparse/partial clone (only `content/`), with the `.git` moved out of the shared folder (Android corrupts `.git` under `storage/shared`).
 - `sync-blog.sh` — backup, stash, `fetch` + `reset --hard origin/v5`, `stash pop`, commit `sync(android): ...`, then `git push origin v5`. On conflict, `.md`/`.yaml` keep the phone version and the rest keep the server version; the original state goes to `backup/android/conflito-<data>`.
-- `blog.sh` — wrapper for the Termux widget (`~/.shortcuts/tasks/`).
+- `blog.sh` — entry point called by the Termux widget wrapper; calls `sync-blog.sh`.
+- `install-widgets.sh` — creates `~/.shortcuts/tasks/blog.sh`, a one-line wrapper that calls `blog.sh` in this repo. The wrapper is local; the script stays versioned here, so a `git pull` on the phone updates it.
 
 Rules:
 
 - Publishing is a push to `v5` (automatic deploy). The `draft` frontmatter field controls what goes live; `draft: true` stays in the repo but off the site.
 - `content/.obsidian/` does not version: the sync discards the phone's local config.
 - `.gitattributes` uses `merge=union` for `.md`, like the personal vault.
+- The wrapper must keep the shebang `#!/data/data/com.termux/files/usr/bin/bash`; the Termux:Widget plugin does not load the Termux environment (`termux-exec`).
 - A PNG/JPEG of 200 KB or more, or wider than 1600 px, fails the deploy (`npm run images:check`). The sync only warns; optimize with `npm run images` on the desktop.
 - Notes coming from the personal vault still enter through the `publicar-nota` skill on the desktop; the phone is direct blog editing.
 
