@@ -11,7 +11,7 @@ enableToc: false
 aliases: []
 ---
 
-Sou Rodolfo Labiapari, arquiteto de nuvem. Este é meu caderno público: anoto o que aprendo com homelab, ferramentas de terminal, leitura e carreira. As notas são curtas de propósito, e o resto vive em [[Leitura|livros]] e [[Projeto Homelab|projetos]].
+Sou Rodolfo Labiapari, arquiteto de nuvem. Este é meu caderno de notas público: anoto o que aprendo com homelab, ferramentas de terminal, leitura e carreira. As notas são curtas de propósito, e o resto vive em [[Leitura|livros]] e [[Projeto Homelab|projetos]].
 
 > [!quote] Oathbringer, capítulo 9
 > "The sum of my experiences has pointed at this moment. This decision."
