@@ -6,9 +6,6 @@ draft: false
 tags:
   - ferramenta
   - ia
-  - llm
-  - opencode
-  - claude
 description: Ferramentas de IA que uso no dia a dia como desenvolvedor
 lang: pt-br
 enableToc: true
@@ -25,7 +22,7 @@ o controle do design.
 
 ## Meu uso
 
-Hoje eu estou apaixonado pelo #opencode que já é integrado ao meu [[Omarchy]].
+Hoje eu estou apaixonado pelo opencode que já é integrado ao meu [[Omarchy]].
 
 ## Veja também
 

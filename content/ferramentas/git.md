@@ -6,10 +6,6 @@ draft: false
 tags:
   - ferramenta
   - git
-  - rebase
-  - stash
-  - conflitos
-  - difftool
   - dicas
 description: "Operações de git que uso com frequência: mover arquivos, stashing, rebase, difftool e resolução de conflitos."
 lang: pt-br
@@ -19,7 +15,7 @@ aliases: []
 
 ## Motivo desta página
 
-Aqui guardarei algumas informações importantes que uso no meu dia a dia sobre #git.
+Aqui guardarei algumas informações importantes que uso no meu dia a dia sobre git.
 
 ## `git mv`
 

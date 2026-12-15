@@ -5,11 +5,11 @@ updated: 2026-09-15
 draft: false
 tags:
   - ferramenta
+  - nota-curta
   - glob
   - shell
   - bash
   - rg
-  - ls
   - busca
 description: "Padrões glob (wildcard) para filtrar arquivos no terminal com ls, rm e rg."
 lang: pt-br

@@ -4,13 +4,14 @@ created: 2024-03-04
 updated: 2026-09-09
 draft: false
 tags:
+  - carreira
   - aws
   - gcp
   - kubernetes
   - cloud
-  - cloudarchitect
   - vhdl
   - certificacao
+  - fpga
 description: Resumo das minhas principais certificações.
 lang: pt-br
 enableToc: true
@@ -39,7 +40,7 @@ aliases: []
 | 4Linux                                                                     | Kubernetes: Orquestração de Ambientes Escaláveis - CKA | out de 2019    |                               |
 | Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais (IFMG) | Linguagens de Descrição de Hardware                    | out de 2014    |                               |
 
-Existem outras (como #arduino, #fpga, #latex), mas não lembro e/ou perdi o link/papel da certificação em alguma pasta virtual ou armário físico.
+Existem outras (como arduino, fpga, latex), mas não lembro e/ou perdi o link/papel da certificação em alguma pasta virtual ou armário físico.
 
 > Essa certificação de VHDL se conecta diretamente com minha pesquisa acadêmica em [[Pesquisas e Publicações Científicas|FPGA e hardware reconfigurável]], que também influenciou meu [[Projeto Homelab]].
 

@@ -4,9 +4,7 @@ created: 2026-09-09
 updated: 2026-09-09
 draft: false
 tags:
-  - dog
-  - gaia
-  - pessoal
+  - sobre
 description: Meu cachorro caramelo
 lang: pt-br
 enableToc: true

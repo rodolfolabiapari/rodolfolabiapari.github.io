@@ -5,6 +5,7 @@ updated: 2026-09-09
 draft: false
 tags:
   - ferramenta
+  - nota-curta
   - seguranca
   - senha
   - diceware

@@ -4,6 +4,7 @@ created: 2026-09-08
 updated: 2026-09-09
 draft: false
 tags:
+  - sobre
   - saude
   - hipoglicemia
 description: Informação sobre minha hipoglicemia

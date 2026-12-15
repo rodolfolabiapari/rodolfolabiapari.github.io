@@ -6,8 +6,6 @@ draft: true
 tags:
   - ensaio
   - obsidian
-  - ontologia
-  - metodo
 description: Sobre definir uma ontologia de notas cedo demais e em excesso
 lang: pt-br
 enableToc: true

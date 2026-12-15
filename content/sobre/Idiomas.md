@@ -4,10 +4,8 @@ created: 2026-09-08
 updated: 2026-09-09
 draft: false
 tags:
+  - sobre
   - idiomas
-  - portugues
-  - ingles
-  - espanhol
 description: Idiomas que falo e níveis de proficiência
 lang: pt-br
 enableToc: false

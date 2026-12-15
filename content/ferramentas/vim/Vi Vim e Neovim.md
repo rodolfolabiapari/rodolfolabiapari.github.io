@@ -5,10 +5,8 @@ updated: 2026-09-10
 draft: false
 tags:
   - ferramenta
-  - vi
   - vim
   - neovim
-  - editor
 description: "Comandos e atalhos essenciais do vi, vim e Neovim - consulta rápida."
 lang: pt-br
 enableToc: true

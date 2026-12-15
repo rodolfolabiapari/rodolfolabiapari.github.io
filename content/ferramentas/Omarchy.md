@@ -6,10 +6,7 @@ draft: false
 tags:
   - ferramenta
   - omarchy
-  - arch
-  - hyprland
   - linux
-  - wayland
 description: Distribuição Arch Linux opinada com Hyprland - meu ambiente diário.
 lang: pt-br
 enableToc: true
@@ -18,10 +15,10 @@ aliases: []
 
 ## O que é
 
-> O #gnu-linux não precisa ser feio, difícil e desagradável de usar. [[Omarchy]] consegue ser excelente e tudo integrado ao conceito de _mouse free_.
+> O gnu-linux não precisa ser feio, difícil e desagradável de usar. [[Omarchy]] consegue ser excelente e tudo integrado ao conceito de _mouse free_.
 
-Omarchy é uma distribuição #arch #gnu-linux _"opinada"_, construída sobre #hyprland, com
-uma shell própria (barra de status, notificações, launcher) baseada em #quickshell. Veja a documentação [aqui](https://omarchy.org/).
+Omarchy é uma distribuição arch gnu-linux _"opinada"_, construída sobre hyprland, com
+uma shell própria (barra de status, notificações, launcher) baseada em quickshell. Veja a documentação [aqui](https://omarchy.org/).
 
 É meu sistema operacional principal e onde passo a maior parte do meu tempo
 codando, escrevendo e administrando o [[Projeto Homelab]].

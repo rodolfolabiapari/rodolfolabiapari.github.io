@@ -6,8 +6,6 @@ draft: false
 tags:
   - ferramenta
   - tmux
-  - terminal
-  - multiplexer
 description: "Terminal multiplexer, sessões, janelas e painéis"
 lang: pt-br
 enableToc: true
@@ -16,10 +14,10 @@ aliases: []
 
 ## O que é
 
-O #tmux é um terminal multiplexer. Permite gerenciar múltiplas sessões, janelas e
+O tmux é um terminal multiplexer. Permite gerenciar múltiplas sessões, janelas e
 painéis dentro de um único terminal, persistindo processos mesmo após desconexão.
 
-> A palavra multiplexador é muito legal. Lembra das minhas aulas da graduação de Redes Móveis, falando sobre #fdma, #tdma, #cdma #ofdma, espectivamente sendo Redes 1G, 2G (GSM), 3G, 4 e 5G.
+> A palavra multiplexador é muito legal. Lembra das minhas aulas da graduação de Redes Móveis, falando sobre fdma, tdma, cdma ofdma, espectivamente sendo Redes 1G, 2G (GSM), 3G, 4 e 5G.
 
 ## Conceitos
 

@@ -8,7 +8,6 @@ tags:
   - hugo
   - github
   - github-pages
-  - jekyll
   - blog
 description: Como iniciei o blog com Hugo antes de migrar para o Quartz.
 lang: pt-br

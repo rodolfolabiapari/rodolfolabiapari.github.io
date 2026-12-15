@@ -5,10 +5,10 @@ updated: 2026-09-15
 draft: false
 tags:
   - ferramenta
+  - nota-curta
   - regex
   - rg
   - neovim
-  - pcre
   - busca
 description: Expressões regulares no estilo PCRE (Rust) para usar com rg e no Neovim
 lang: pt-br

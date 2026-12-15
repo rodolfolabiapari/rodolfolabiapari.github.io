@@ -5,7 +5,6 @@ updated: 2026-12-14
 draft: false
 tags:
   - indice
-  - jardim
 description: Visão geral das seções do blog e das notas em produção.
 lang: pt-br
 enableToc: true

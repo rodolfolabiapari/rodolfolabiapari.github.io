@@ -6,8 +6,6 @@ draft: false
 tags:
   - ferramenta
   - neovim
-  - lazyvim
-  - estudo
   - sre
 description: "Plano de estudos progressivo para Neovim + LazyVim, com foco em SRE e YAML/K8s."
 lang: pt-br

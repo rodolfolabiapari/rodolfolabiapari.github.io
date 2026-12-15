@@ -4,6 +4,7 @@ created: 2024-03-04
 updated: 2026-09-09
 draft: false
 tags:
+  - sobre
   - gpg
   - contato
   - seguranca
@@ -17,7 +18,7 @@ aliases: []
 
 ## Contato de segurança e validações
 
-Chave #gpg disponível [aqui (E240754FEDFB405556D82A173A0990FAE12D319E)](https://keys.openpgp.org/search?q=E240754FEDFB405556D82A173A0990FAE12D319E).
+Chave gpg disponível [aqui (E240754FEDFB405556D82A173A0990FAE12D319E)](https://keys.openpgp.org/search?q=E240754FEDFB405556D82A173A0990FAE12D319E).
 
 Ou aqui
 

@@ -5,7 +5,6 @@ updated: 2026-09-25
 draft: true
 tags:
   - ensaio
-  - historia
   - sociedade
 description: Ensaio sobre a escravidão
 lang: pt-br

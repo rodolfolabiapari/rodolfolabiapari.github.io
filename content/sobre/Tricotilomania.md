@@ -4,6 +4,7 @@ created: 2026-09-08
 updated: 2026-09-09
 draft: false
 tags:
+  - sobre
   - saude
   - tricotilomania
 description: Transtorno psicológico em que se arranca os pelos da cabeça e da barba de forma incontrolável.

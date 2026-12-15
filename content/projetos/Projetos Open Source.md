@@ -4,7 +4,7 @@ created: 2024-03-04
 updated: 2026-12-14
 draft: false
 tags:
-  - open-source
+  - projeto
   - github
   - git
 description: Projetos open source que mantenho no GitHub, dos dotfiles aos trabalhos acadêmicos.

@@ -4,6 +4,7 @@ created: 2026-12-14
 updated: 2026-12-14
 draft: false
 tags:
+  - sobre
   - now
 description: O que estou fazendo, estudando e lendo neste momento.
 lang: pt-br

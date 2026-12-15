@@ -12,6 +12,7 @@ tags:
   - tmux
   - zsh
   - neovim
+  - ansible
 description: Organizador de dotfiles
 lang: pt-br
 enableToc: true
@@ -22,8 +23,8 @@ aliases: []
 
 > Disponível em [chezmoi.io](https://www.chezmoi.io/).
 
-Meu primeiro organizador de #dotfiles, utilizando [[git]].
-Utilizo pois preciso ter minhas configurações constantes em todos os sistemas que costumo mexer, como [[macOS]] e #gnu-linux, utilizando o máximo de [[git]] e versionamento possível para poder testar ferramentas novas.
+Meu primeiro organizador de dotfiles, utilizando [[git]].
+Utilizo pois preciso ter minhas configurações constantes em todos os sistemas que costumo mexer, como [[macOS]] e gnu-linux, utilizando o máximo de [[git]] e versionamento possível para poder testar ferramentas novas.
 
 ## Por que parei de usar atualmente #adr
 
@@ -34,10 +35,10 @@ Tentei, por meio dela, fazer todas as configurações de todos os meus dispositi
 também das instalações básicas dos serviços nos meus sistemas.
 
 Até aí tudo bem. O problema foi os meus sistemas.
-Tentei, por meio do [[Chezmoi]], fazer a configuração de tudo, desde uma configuração de #ssh, [[git]], #apt, #dotfiles, até configurações específicas de hostname para cada sistema.
+Tentei, por meio do [[Chezmoi]], fazer a configuração de tudo, desde uma configuração de ssh, [[git]], apt, dotfiles, até configurações específicas de hostname para cada sistema.
 E como vocês podem ver, eu tenho uma [[Equipamentos e Dispositivos|lista]], nem tão grande, mas bastante heterogênea na qual eu queria cuidar também.
 
-Também tentei utilizar #ansible no meu [[Projeto Homelab]] (disponível [aqui](https://github.com/rodolfolabiapari/homelab)) para tentar minimizar o uso do [[Chezmoi]], mas eu já tinha deixado ele inviável.
+Também tentei utilizar ansible no meu [[Projeto Homelab]] (disponível [aqui](https://github.com/rodolfolabiapari/homelab)) para tentar minimizar o uso do [[Chezmoi]], mas eu já tinha deixado ele inviável.
 
 ## O que utilizo agora
 
