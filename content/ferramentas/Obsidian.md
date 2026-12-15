@@ -6,9 +6,7 @@ draft: false
 tags:
   - ferramenta
   - obsidian
-  - kanban
-  - produtividade
-  - notas
+  - bash
 description: "Como uso o Obsidian no dia a dia - kanban, plugins essenciais e integração com Neovim"
 lang: pt-br
 enableToc: true
@@ -20,7 +18,7 @@ As configs do meu Obsidian estão dentro do [[Stow Dotfiles]].
 
 Todas as minhas notas diárias são configuradas utilizando [[ISO 8601]].
 
-> Futuramente quero escrever um #ensaio sobre [[Obsidian e Ontologia]].
+> Futuramente quero escrever um ensaio sobre [[Obsidian e Ontologia]].
 
 ## Kanban
 
@@ -64,17 +62,17 @@ No meu nvim eu consigo habilitar renderização nativa dentro do [[kitty]] e fic
 Eu possuo um [[Leitura|projeto de leitura]] no qual catalogo todos os livros que tenho e faço algumas anotações nos que já li.
 Todo esse material também é guardado em notas dentro do meu Obsidian.
 
-Por isso utilizo plugins como o #book-search, #globalbooksearch e o #bookshelf-plugin para organizar minha estante.
+Por isso utilizo plugins como o book-search, globalbooksearch e o bookshelf-plugin para organizar minha estante.
 
-Inclusive, antigamente eu utilizava o #skoob (link disponível em [[Encontre-me]]) para registrar diariamente todas as páginas lidas.
-Mas com o #bookshelf-plugin eu agora faço todas as minhas anotações localmente, no qual consigo anotar quantas páginas li dentro do [[Leitura|livros que já li]]. Impossível ser melhor que isso.
+Inclusive, antigamente eu utilizava o skoob (link disponível em [[Encontre-me]]) para registrar diariamente todas as páginas lidas.
+Mas com o bookshelf-plugin eu agora faço todas as minhas anotações localmente, no qual consigo anotar quantas páginas li dentro do [[Leitura|livros que já li]]. Impossível ser melhor que isso.
 
 ## Backup das notas
 
-Já tentei o uso do #syncthing para sincronizar minhas notas entre meus dispositivos mas não funcionou bem.
+Já tentei o uso do syncthing para sincronizar minhas notas entre meus dispositivos mas não funcionou bem.
 
-Hoje, a estratégia que funciona para mim é o uso de [[git]] como fonte da verdade. Uso um servidor interno privado do #forgejo no qual salvo minhas notas aqui comigo no meu [[Projeto Homelab]], que ainda será detalhado melhor.
-No meu telefone tenho scripts #bash que são executados dentro do aplicativo #termux.
+Hoje, a estratégia que funciona para mim é o uso de [[git]] como fonte da verdade. Uso um servidor interno privado do forgejo no qual salvo minhas notas aqui comigo no meu [[Projeto Homelab]], que ainda será detalhado melhor.
+No meu telefone tenho scripts bash que são executados dentro do aplicativo termux.
 
 Ainda preciso encontrar uma forma de fazer notas mais rápidas no telefone, pois digitar tudo é um saco.
 
@@ -82,7 +80,7 @@ Ainda preciso encontrar uma forma de fazer notas mais rápidas no telefone, pois
 
 Eu consegui chegar em um meio termo em utilizar [[Inteligência Artificial]] e notas no meu vault.
 
-Utilizo a mesma estratégia que o Kepano demonstra no seu [How I use Obsidian](https://stephango.com/vault) e minha ideia é utilizar também conceitos de #second-brain, #ia-database e #wiki-llm , mantendo minhas notas sempre originais e fazendo inferências novas e mostrando novas organizações.
+Utilizo a mesma estratégia que o Kepano demonstra no seu [How I use Obsidian](https://stephango.com/vault) e minha ideia é utilizar também conceitos de second-brain, ia-database e wiki-llm , mantendo minhas notas sempre originais e fazendo inferências novas e mostrando novas organizações.
 Este processo está em teste ainda.
 
 Aqui está um pedaço das instruções de uso para a IA:

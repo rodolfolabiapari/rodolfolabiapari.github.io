@@ -5,11 +5,9 @@ updated: 2026-09-09
 draft: false
 tags:
   - ferramenta
+  - nota-curta
   - dicas
   - rg
-  - xargs
-  - cat
-  - cp
   - busca
   - shell
 description: Pipe com xargs para copiar arquivos com espaços no nome.

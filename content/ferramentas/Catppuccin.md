@@ -6,7 +6,6 @@ draft: false
 tags:
   - ferramenta
   - catppuccin
-  - tema
 description: Meu uso do tema Catppuccin e a experiência recente com Tokyo Night.
 lang: pt-br
 enableToc: true

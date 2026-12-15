@@ -4,10 +4,9 @@ created: 2024-02-04
 updated: 2026-09-09
 draft: false
 tags:
-  - social-media
+  - sobre
   - publicacoes
   - gpg
-  - credenciais
   - ufop
   - ifmg
   - contato

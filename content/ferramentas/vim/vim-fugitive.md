@@ -6,7 +6,6 @@ draft: false
 tags:
   - ferramenta
   - vim
-  - fugitive
   - git
   - neovim
 description: Comandos essenciais do plugin vim-fugitive para Git dentro do Neovim

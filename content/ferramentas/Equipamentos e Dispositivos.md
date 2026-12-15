@@ -9,6 +9,7 @@ tags:
   - zigbee
   - home-assistant
   - hardware
+  - fpga
 description: Itens que uso no dia a dia e os dispositivos do meu homelab.
 lang: pt-br
 enableToc: true
@@ -21,20 +22,20 @@ aliases: []
 
 ### Dispositivos de processamento
 
-- #raspberrypi1b
-- #raspberrypi3b
-- #orangepi3b
-- #fpga. Não sei exatamente o modelo dela. Precisava confirmar.
-- [[macOS]] #intel
-- [[macOS]] #arm
-- #gnu-linux #mint
-- #gnu-linux [[Omarchy]]
+- raspberrypi1b
+- raspberrypi3b
+- orangepi3b
+- fpga. Não sei exatamente o modelo dela. Precisava confirmar.
+- [[macOS]] intel
+- [[macOS]] arm
+- gnu-linux mint
+- gnu-linux [[Omarchy]]
 
 ### Casa conectada, internet das coisas #iot
 
-- Dispositivos #zigbee espalhados pela casa;
-- Dispositivos controladores de rede #zigbee que eu mesmo montei no #home-assistant, configurando toda a parte de mensageria com o #rabbitmq;
-- Dispositivos inteligentes #wifi que eu não recomendo de forma alguma. Desconectam constantemente e precisa ficar dando manutenção. **Opte pelo #zigbee, #z-wave, #thread ou #matter**. Veja qual é o melhor no seu caso.
+- Dispositivos zigbee espalhados pela casa;
+- Dispositivos controladores de rede zigbee que eu mesmo montei no home-assistant, configurando toda a parte de mensageria com o rabbitmq;
+- Dispositivos inteligentes wifi que eu não recomendo de forma alguma. Desconectam constantemente e precisa ficar dando manutenção. **Opte pelo zigbee, z-wave, thread ou matter**. Veja qual é o melhor no seu caso.
 
 ## Veja também
 

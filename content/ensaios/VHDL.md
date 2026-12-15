@@ -7,14 +7,14 @@ tags:
   - ensaio
   - vhdl
   - hardware
-  - concorrencia
+  - criptografia
 description: O conceito de concorrência em VHDL e como o for é implementado
 lang: pt-br
 enableToc: true
 aliases: []
 ---
 
-> Ensaio sobre o conceito de concorrência em #vhdl e a implementação do `for` em hardware.
+> Ensaio sobre o conceito de concorrência em vhdl e a implementação do `for` em hardware.
 
 A maior diferença para o [[C (linguagem de programação)|C]] é a mentalidade. C é uma _linguagem sequencial_: uma linha executa depois da outra na CPU.
 
@@ -47,7 +47,7 @@ Para ter um comportamento sequencial parecido com C, usamos o `process`.
 
 Dentro de um `process`, as instruções SÃO sequenciais, mas entre processos diferentes, tudo continua concorrente.
 
-É a forma de modelar hardware síncrono, como um #flip-flop:
+É a forma de modelar hardware síncrono, como um flip-flop:
 
 ```vhdl
 process(clk)
@@ -93,4 +93,4 @@ Isso não é um loop que vai executar 8 vezes. O footprint gerado vai ser fisica
 
 Legal né?
 
-Uma vez eu fiz o algoritmo de #criptografia #3des. Ele está [disponível no meu GitHub](https://github.com/rodolfolabiapari/3des).
+Uma vez eu fiz o algoritmo de criptografia #3des. Ele está [disponível no meu GitHub](https://github.com/rodolfolabiapari/3des).

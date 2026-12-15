@@ -6,7 +6,6 @@ draft: false
 tags:
   - ferramenta
   - neovim
-  - kickstart
   - vim
 description: Projeto inicial pronto para configurar o Neovim.
 lang: pt-br
@@ -17,7 +16,7 @@ aliases:
 
 Pra você que está começando, um excelente início é começar com o [Projeto Kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim).
 
-É simples, siga o [vídeo demonstrativo no youtube](https://www.youtube.com/watch?v=m8C0Cq9Uv9o) do TJ DeVries (que posta muita coisa sobre #neovim e #lua que são bem interessantes) e demonstra como é fácil fazer a configuração (no caso dele, completa) no #neovim no seu computador.
+É simples, siga o [vídeo demonstrativo no youtube](https://www.youtube.com/watch?v=m8C0Cq9Uv9o) do TJ DeVries (que posta muita coisa sobre neovim e lua que são bem interessantes) e demonstra como é fácil fazer a configuração (no caso dele, completa) no neovim no seu computador.
 
 Esse mesmo cara fez um vídeo de mais de 9 horas [lendo toda a documentação do Vim](https://www.youtube.com/watch?v=rT-fbLFOCy0&t=3s).
 

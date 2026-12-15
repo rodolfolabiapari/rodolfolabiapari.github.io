@@ -5,9 +5,6 @@ updated: 2026-09-25
 draft: true
 tags:
   - ensaio
-  - hci
-  - interface
-  - usabilidade
 description: Reflexão sobre a má usabilidade dos apps e a disciplina de Interface Homem-Máquina
 lang: pt-br
 enableToc: true

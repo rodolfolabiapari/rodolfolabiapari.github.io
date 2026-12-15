@@ -4,9 +4,8 @@ created: 2026-09-08
 updated: 2026-09-09
 draft: false
 tags:
+  - sobre
   - musica
-  - flauta
-  - partitura
 description: "Flauta transversal, partitura e vida musical"
 lang: pt-br
 enableToc: true

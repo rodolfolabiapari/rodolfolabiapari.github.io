@@ -4,9 +4,7 @@ created: 2024-03-04
 updated: 2026-09-09
 draft: false
 tags:
-  - bitcoin
-  - doacao
-  - medicos-sem-fronteiras
+  - sobre
 description: Como apoiar meu trabalho com doações.
 lang: pt-br
 enableToc: true

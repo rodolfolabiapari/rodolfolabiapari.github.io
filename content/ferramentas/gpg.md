@@ -8,7 +8,6 @@ tags:
   - gpg
   - seguranca
   - criptografia
-  - cheatsheet
 description: Operações e comandos do GPG (GnuPG).
 lang: pt-br
 enableToc: true
@@ -37,7 +36,7 @@ gpg --list-secret-keys
 
 ### Gerando uma nova chave PGP/GPG
 
-Instale o comando gpg (#gnupg).
+Instale o comando gpg (gnupg).
 
 ```bash
 sudo apt install gnupg

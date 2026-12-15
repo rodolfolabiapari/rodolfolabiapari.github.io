@@ -7,14 +7,11 @@ tags:
   - ferramenta
   - git
   - quartz
-  - npm
-  - node
-  - npx
   - hugo
   - github
   - github-pages
-  - github-actions
   - blog
+  - catppuccin
 description: Como eu substituí o Hugo pelo Quartz.
 lang: pt-br
 enableToc: true
@@ -24,14 +21,14 @@ aliases: []
 ## #adr
 
 > [!info] **Decisão:** Por que Quartz?
-> Eu queria muito usar #wikilinks e o [[Hugo]] não tem (e não terá) suporte por enquanto.
+> Eu queria muito usar wikilinks e o [[Hugo]] não tem (e não terá) suporte por enquanto.
 
 ---
 
 ## Requisitos
 
-- #node
-- conta no #github
+- node
+- conta no github
 
 ---
 
@@ -39,7 +36,7 @@ aliases: []
 
 ### Configurando
 
-Para o #quartz funcionar, eu fiz:
+Para o quartz funcionar, eu fiz:
 
 1. Fiz fork do projeto [jackyzha0/quartz](https://github.com/jackyzha0/quartz);
 2. Clonei;
@@ -81,9 +78,9 @@ No GitHub:
    1. Configure o GitHub Actions;
    2. Vá até a página `Environment` e remova a policy;
 
-Adicione o `deploy.yaml` em `.github/workflows/deploy.yaml` como a [documentação oficial pede](https://quartz.jzhao.xyz/hosting#github-pages).
+Adicione o `deploy.yaml` em `.github/workflows/deploy.yaml` como a [documentação oficial pede](https://quartz.jzhao.xyz/hostinggithub-pages).
 
-O YAML abaixo já tem o tema #catppuccin do [repositório saberzero1](https://github.com/saberzero1/quartz-themes).
+O YAML abaixo já tem o tema catppuccin do [repositório saberzero1](https://github.com/saberzero1/quartz-themes).
 
 ```yaml
 name: Deploy Quartz site to GitHub Pages

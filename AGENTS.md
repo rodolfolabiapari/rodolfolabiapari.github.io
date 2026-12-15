@@ -38,7 +38,9 @@ publish-plan` do vault e só aceita nota pública marcada com `publish: true`.
 - Anexos do vault vão para `content/anexos/` com nome descritivo, nunca
   `Pasted image ...`.
 - O frontmatter do vault (`categories`, `topics`) é traduzido para `tags`
-  kebab-case; a origem não é registrada no arquivo.
+  kebab-case; a origem não é registrada no arquivo. O exportador sinaliza tags
+  que seriam novas e de uso único (regra dos 2); a pessoa decide antes de
+  publicar.
 
 Links to notes that do not exist yet (including drafts) are intentional digital-garden markers. Quartz adds the `broken` class and dims them; the build warns, but that is expected. Do not remove the link to "fix" the warning.
 
@@ -171,13 +173,56 @@ Then refresh the graph with `/graphify content/ --update`.
 
 ## Tags
 
-- Tags use flat lowercase kebab-case (one word or simple key phrase, no spaces): `home-assistant`, `conversao`.
-- The only hierarchical exceptions are the book catalog tags `#autor/` and `#editora/` (Title Case names with hyphens, e.g. `#autor/Agatha-Christie`, `#editora/Companhia-das-Letras`).
-- Inline hashtags in the body are tags too: Quartz parses them and merges them into `frontmatter.tags`. Keep them lowercase kebab-case, never at the start of a line (Markdown would treat them as a heading), and remove any hierarchy outside `autor/` and `editora/`.
-- Dates and series numbers are plain text, not tags: write dates as `2024-05-10` (ISO 8601) and series as `vol. 1` or similar. Do not use `#` for them.
-- `frontmatter.tags` is the note's canonical tag set. Type tags are consistent: `ferramenta` on every note under `ferramentas/`, `ensaio` on every note under `ensaios/`, and `indice` on the root `content/index.md`.
-- Canonical topic tags: `ia` (not `ai`), `certificacao` (not `certifications`), `conquistas` (not `achievements`), `viagens` (not `trips`), `livros` (not `books`), `gpg` (not `pgp`), `neovim` (not `nvim`), `rg` (not `ripgrep`).
+Tags live in the frontmatter. Never use inline `#tags` in the body: Quartz merges
+them into `frontmatter.tags`, but the canonical source becomes ambiguous and
+auditing breaks. Inline hashtags are removed by the cleanup script.
+
+Three axes, not one:
+
+| Axis    | Where                                        | Rule                                                                                       |
+| ------- | -------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Type    | `tags` in the frontmatter                    | closed set: `ferramenta`, `ensaio`, `indice`, `nota-curta`, `projeto`, `sobre`, `carreira` |
+| Topic   | `tags` in the frontmatter                    | recurring concepts                                                                         |
+| Catalog | plain text in the body, or a dedicated field | author, publisher and place are not tags                                                   |
+
+- Every note carries the type tag of its folder. `ferramentas/relembrar/` also
+  carries `nota-curta`; `index.md` and `Mapa do Jardim.md` carry `indice`.
+- Topic tags use flat lowercase kebab-case: `home-assistant`, `conversao`.
+- Canonical topic spelling: `ia` (not `ai`), `certificacao` (not
+  `certifications`), `gpg` (not `pgp`), `neovim` (not `nvim`), `rg` (not
+  `ripgrep`).
+- A new topic tag is only added when another note already uses it (rule of 2).
+- A tag used by one note that is not a type tag, is not the target of a
+  `[[wikilink]]` and does not match a note name is removed.
+  `node scripts/audit-tags.mjs --prune` applies this.
+- Tag-to-note promotion: a tag with 3+ notes, or already the target of a
+  wikilink, becomes a note candidate. Create the note, remove the tag from the
+  frontmatter, and the link starts resolving to the note.
 - Do not use status tags such as `wip`; draft status lives in the `draft` field.
+
+## Wikilinks
+
+- A wikilink is the relation axis; a tag is the classification axis. They are not
+  stages of the same path.
+- `[[#section]]` points to a section of the current note. It is not a tag and
+  must not be stripped.
+- Links to notes that do not exist are garden seeds; list them in
+  `Mapa do Jardim`.
+
+## Tag audit
+
+`scripts/audit-tags.mjs` reads `content/**/*.md` and reports tag health.
+
+- no argument: report (tags per note, single-use tags, missing type tags, inline).
+- `--check`: exit 1 on inline hashtags, type tags outside their folder or duplicate tags.
+- `--catalog`: convert `#autor/` and `#editora/` into canonical text.
+- `--inline`: move inline tags into the frontmatter.
+- `--prune`: remove single-use tags by the rule above.
+- `--types`: enforce the folder type tag.
+- `--clean`: catalog, inline, prune and types, in that order.
+- `--dry-run`: print without writing.
+
+Run `node scripts/audit-tags.mjs --check` before committing new content.
 
 The content in `content/` has a knowledge graph built by [graphify](https://github.com/safishamsi/graphify). Use it to understand relationships between blog posts, tools, projects, and interests before answering questions or suggesting edits.
 

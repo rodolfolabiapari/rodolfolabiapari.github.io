@@ -5,10 +5,8 @@ updated: 2026-09-25
 draft: true
 tags:
   - ferramenta
-  - rfc
   - padrao
   - redes
-  - especificacao
 description: Coleção de RFCs que vale a pena ler
 lang: pt-br
 enableToc: true

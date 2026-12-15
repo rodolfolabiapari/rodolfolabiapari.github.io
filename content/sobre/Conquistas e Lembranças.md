@@ -4,8 +4,7 @@ created: 2026-09-09
 updated: 2026-09-09
 draft: false
 tags:
-  - viagens
-  - conquistas
+  - sobre
   - certificacao
 description: Lista de coisas legais que já fiz na minha vida. Sempre em construção.
 lang: pt-br
@@ -17,8 +16,8 @@ aliases: []
 
 ### Vulcão Acatenango e o Fuego em erupção
 
-- Local: [cidade de Antígua](https://pt.wikipedia.org/wiki/Antígua_Guatemala), #guatemala.
-- Antígua é Patrimônio Mundial da #unesco (inscrita em 1979, [site oficial](https://whc.unesco.org/en/list/65)).
+- Local: [cidade de Antígua](https://pt.wikipedia.org/wiki/Antígua_Guatemala), guatemala.
+- Antígua é Patrimônio Mundial da unesco (inscrita em 1979, [site oficial](https://whc.unesco.org/en/list/65)).
 - 8 horas de caminhada íngreme saindo de Aldea La soledad subindo a encosta do vulcão adormecido [Acatenango](https://pt.wikipedia.org/wiki/Volcán_de_Acatenango).
 - Acampamos com vista para o vulcão Fuego, a menos de 5 km de distância.
 
@@ -33,7 +32,7 @@ aliases: []
 - Dormimos e retornamos no dia seguinte.
 - Por um erro de comunicação com a empresa de turismo guatemalteca (que depois descobrimos que a pessoa era levemente analfabeta e nós não falávamos espanhol), contratamos um guia local exclusivamente para nós.
   Pagamos caro por isso e quase estragou nossa viagem, mas no final foi uma das melhores experiências que tivemos na vida.
-  Ficamos mais de 24h com o guia, que contou a vida dele, falou sobre como a [Erupção de 2018](https://en.wikipedia.org/wiki/2018_Volc%C3%A1n_de_Fuego_eruption) foi devastadora - a fumaça chegou até #belize e matou cerca de 190 pessoas.
+  Ficamos mais de 24h com o guia, que contou a vida dele, falou sobre como a [Erupção de 2018](https://en.wikipedia.org/wiki/2018_Volc%C3%A1n_de_Fuego_eruption) foi devastadora - a fumaça chegou até belize e matou cerca de 190 pessoas.
   Aprendemos muito sobre a cultura local, sobre ele e sua família. Tive a oportunidade de praticar meu espanhol com ele, que teve paciência e compreensão.
   Acredito que Menphis não verá esta descrição, mas meu muito obrigado.
 - A foto abaixo é de autoria minha. É possível ver o vulcão e também o cruzeiro do sul, visto por poucas épocas do ano e em condições bem específicas:
@@ -52,8 +51,8 @@ aliases: []
   ![[guatemala-isla-de-flores.jpg]]
 
 - Primeira vez que viajei de ATR (turbohélice ATR 42/72).
-- Uma coisa que descobrimos por acaso é que, na igreja central, há uma imagem de #jesus negro.
-- Como ainda não tivemos tempo de visitar #mexico, em #guatemala comemos o melhor burrito mexicano.
+- Uma coisa que descobrimos por acaso é que, na igreja central, há uma imagem de jesus negro.
+- Como ainda não tivemos tempo de visitar mexico, em guatemala comemos o melhor burrito mexicano.
 - [Wikipedia - Lago Petén Itzá](https://pt.wikipedia.org/wiki/Lago_Petén_Itzá)
 
   ![[guatemala-lago-peten-itza.webp]]
@@ -61,7 +60,7 @@ aliases: []
 ### Ruínas maias de Tikal
 
 - No coração da selva de Petén, dentro do antigo Império Maia.
-- Patrimônio Mundial da #unesco - Parque Nacional de Tikal, inscrito em 1979 ([site oficial](https://whc.unesco.org/en/list/64)).
+- Patrimônio Mundial da unesco - Parque Nacional de Tikal, inscrito em 1979 ([site oficial](https://whc.unesco.org/en/list/64)).
 - Pirâmides de mais de 100 metros de altura.
 - O Templo IV se ergue acima do dossel da floresta - a vista lá de cima é de perder o fôlego.
 - O rugido dos macacos-uivadores (monos aulladores) ecoa pela selva ao amanhecer; parece que o chão treme.
@@ -70,7 +69,7 @@ aliases: []
 - Diferentemente de [[#machu Picchu]], que está 100% preparada para o público (e seu alto volume), percebi que Tikal ainda precisa ser restaurada - há muitas partes cobertas por floresta e não é possível ver muito. Por exemplo, a pirâmide mais alta do parque quase não é visível pois há muita vegetação ao seu redor.
 - Tikal serviu de cenário para a base rebelde da lua de Yavin 4 em [Star Wars: Episódio IV - Uma Nova Esperança (1977)](https://starwars.fandom.com/wiki/Tikal).
 - Provei um cacau excelente por lá.
-- Parque Nacional de Tikal é uma floresta tropical tão grande que no momento que visitamos, só perdia para o tamanho da #floresta-amazonica.
+- Parque Nacional de Tikal é uma floresta tropical tão grande que no momento que visitamos, só perdia para o tamanho da floresta-amazonica.
 - [Wikipedia - Tikal](https://pt.wikipedia.org/wiki/Tikal)
 - ![[guatemala-tikal.jpg]]
 
@@ -78,8 +77,8 @@ aliases: []
 
 ### Valparaíso e o Oceano Pacífico
 
-- O Oceano Pacífico que banha [Valparaíso](https://pt.wikipedia.org/wiki/Valparaíso) e Viña del Mar, no #chile.
-- Valparaíso é Patrimônio Mundial da #unesco - seu bairro histórico foi inscrito em 2003 ([site oficial](https://whc.unesco.org/en/list/959)).
+- O Oceano Pacífico que banha [Valparaíso](https://pt.wikipedia.org/wiki/Valparaíso) e Viña del Mar, no chile.
+- Valparaíso é Patrimônio Mundial da unesco - seu bairro histórico foi inscrito em 2003 ([site oficial](https://whc.unesco.org/en/list/959)).
 
   ![[chile-valparaiso-pacifico.jpg]]
 
@@ -97,7 +96,7 @@ aliases: []
 
 ### Terremoto moderado (4.7)
 
-- Enquanto estávamos no #chile, tivemos um terremoto moderado de escala 4.1 a 4.7 segundo registros no dia 2022-10-10. Como foi de madrugada, por volta de 03:58 horário local, nem percebemos. Todas as pessoas estavam comentando no dia seguinte.
+- Enquanto estávamos no chile, tivemos um terremoto moderado de escala 4.1 a 4.7 segundo registros no dia 2022-10-10. Como foi de madrugada, por volta de 03:58 horário local, nem percebemos. Todas as pessoas estavam comentando no dia seguinte.
 - Aconteceu na região entre Valparaíso e Santiago.
 - Foi sentido por todas as pessoas em seu entorno e, segundo informações, foi de intensidade nível II.
 - Terremotos são eventos normais em toda a região - os países já possuem sistemas de resposta.
@@ -107,12 +106,12 @@ aliases: []
 
 ### Moai del Ahu
 
-- Vi um Moai de 2,81 metros de altura originário da #ilha-de-pascoa-rapa-nui ao lado do Museu Fonk em Viña del Mar, no #chile
+- Vi um Moai de 2,81 metros de altura originário da ilha-de-pascoa-rapa-nui ao lado do Museu Fonk em Viña del Mar, no chile
 - ![[chile-vina-del-mar-museo-fonck-moai.webp]].
 
 ### Portillo e a Cordilheira dos Andes
 
-- #portillo fica na Cordilheira dos #andes, bem perto da fronteira do #chile com a #argentina.
+- portillo fica na Cordilheira dos andes, bem perto da fronteira do chile com a argentina.
 - É uma vila de esqui construída ao redor da Laguna del Inca, a cerca de 2.900 metros de altitude.
 - Fica no caminho entre Santiago e Mendoza, na mesma rota do Paso Los Libertadores.
 - Foi sede do Campeonato Mundial de Esqui Alpino de 1966.
@@ -121,9 +120,9 @@ aliases: []
 
 ### Lago Titicaca
 
-- Na divisa do #peru com a #bolivia, [Wikipedia](https://pt.wikipedia.org/wiki/Lago_Titicaca).
+- Na divisa do peru com a bolivia, [Wikipedia](https://pt.wikipedia.org/wiki/Lago_Titicaca).
 - Não cheguei até a Bolívia pois o lago é grande.
-- A 3.812 metros acima do mar e 8.372 km quadrados [(referência)](https://en.wikipedia.org/wiki/Lake_Titicaca#Highest_lake) - quase o dobro da altitude de Machu Picchu e o lago é maior que #cabo-verde, #luxemburgo e #singapura. Maior que a região metropolitana de #sao-paulo.
+- A 3.812 metros acima do mar e 8.372 km quadrados [(referência)](https://en.wikipedia.org/wiki/Lake_TiticacaHighest_lake) - quase o dobro da altitude de Machu Picchu e o lago é maior que cabo-verde, luxemburgo e singapura. Maior que a região metropolitana de sao-paulo.
 
   ![[peru-lago-titicaca.png]]
 
@@ -138,7 +137,7 @@ aliases: []
 
 ### Montanha Vinicunca/Winikunka (das 7 cores)
 
-- Montanha nos #andes com 5.036 metros de altura, colorida pelos minerais do seu solo.
+- Montanha nos andes com 5.036 metros de altura, colorida pelos minerais do seu solo.
 - Só ganhou fama mundial por volta de 2015-2016, [Wikipedia](https://pt.wikipedia.org/wiki/Montanha_Arco-Íris).
 - A trilha passa por rebanhos de lhamas e alpacas.
 - As cores são mais vivas na época da seca.
@@ -150,7 +149,7 @@ aliases: []
 ### Machu Picchu
 
 - Situada a 2.430 metros de altitude, no meio da selva de nuvens.
-- Patrimônio Mundial da #unesco - Santuário Histórico, inscrito em 1983 ([site oficial](https://whc.unesco.org/en/list/274)).
+- Patrimônio Mundial da unesco - Santuário Histórico, inscrito em 1983 ([site oficial](https://whc.unesco.org/en/list/274)).
 - Eleita uma das 7 maravilhas do mundo moderno (2007) - é a única nas Américas junto com Chichén Itzá e Cristo Redentor.
 - Arquitetura magnífica: pedras encaixadas a seco, sem argamassa, que resistem a terremotos há séculos.
 - Construída por volta de 1450 pelo imperador Pachacútec.
@@ -160,7 +159,7 @@ aliases: []
 
 ### Cusco gastronômico
 
-- [Cusco](https://pt.wikipedia.org/wiki/Cusco) é Patrimônio Mundial da #unesco - inscrita em 1983, no mesmo ano que Machu Picchu ([site oficial](https://whc.unesco.org/en/list/273)).
+- [Cusco](https://pt.wikipedia.org/wiki/Cusco) é Patrimônio Mundial da unesco - inscrita em 1983, no mesmo ano que Machu Picchu ([site oficial](https://whc.unesco.org/en/list/273)).
 - Foi a capital do Império Inca.
 - O [Qorikancha](https://pt.wikipedia.org/wiki/Qorikancha) (Templo do Sol) no centro da cidade.
 - A [Pedra dos 12 Ângulos](https://pt.wikipedia.org/wiki/Pedra_dos_12_Ângulos), em San Blas.
@@ -172,8 +171,8 @@ aliases: []
 
 ## Curaçau (2024)
 
-- Conheci a ilha caribenha, situada no Caribe Neerlandês a apenas 65 km da #venezuela, colonizada pelos #paises-baixo.
-- Você sabia que o termo _#canibal_ vem da derivação do nome das #ilhas-caribe? Referência em [# Cannibalism in the Americas](https://en.wikipedia.org/wiki/Cannibalism_in_the_Americas).
+- Conheci a ilha caribenha, situada no Caribe Neerlandês a apenas 65 km da venezuela, colonizada pelos paises-baixo.
+- Você sabia que o termo _canibal_ vem da derivação do nome das ilhas-caribe? Referência em [# Cannibalism in the Americas](https://en.wikipedia.org/wiki/Cannibalism_in_the_Americas).
 - Eles falam papiamento, uma língua nativa crioula de base portuguesa, mas não dá para entender o que eles falam.
 
   ![[curacao-ilha.jpg]]
@@ -212,14 +211,14 @@ aliases: []
 
 ### Minha primeira vez na praia
 
-- Fui apresentar um Artigo Científico em #salvador. Fui sozinho e pude conhecer a praia pela primeira vez.
-- Conheci a #ufba, #barra, #pelourinho e o maravilhoso #museu-da-misericordia.
+- Fui apresentar um Artigo Científico em salvador. Fui sozinho e pude conhecer a praia pela primeira vez.
+- Conheci a ufba, barra, pelourinho e o maravilhoso museu-da-misericordia.
 
 ### Apresentação da banda ucraniana DakhaBrakha no Teatro de Ouro Preto
 
 - Já começo dizendo que o [Teatro Municipal de Ouro Preto](https://pt.wikipedia.org/wiki/Teatro_Municipal_de_Ouro_Preto), antigamente chamado de a Casa da Ópera de Vila Rica, foi construído em 1770 com estilo arquitetônico barroco e está na lista dos mais **antigos do continente!**
-- É tombado como patrimônio histórico e artístico nacional (#iphan) e hoje é declarado como **patrimônio mundial**.
-- Já reconhecido pelo #guinness-book como o teatro mais antigo do Brasil. Com isso, já espero que valha a pena a visita.
+- É tombado como patrimônio histórico e artístico nacional (iphan) e hoje é declarado como **patrimônio mundial**.
+- Já reconhecido pelo guinness-book como o teatro mais antigo do Brasil. Com isso, já espero que valha a pena a visita.
 - Então, assisti ao grupo ucraniano [DakhaBrakha](https://en.wikipedia.org/wiki/DakhaBrakha) tocar ao vivo, de graça nesse teatro. Desde então ouço eles sempre.
 
   ![[ouro-preto-teatro-municipal-dakhbrakha.jpg]]

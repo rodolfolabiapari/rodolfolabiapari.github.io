@@ -6,8 +6,6 @@ draft: true
 tags:
   - ensaio
   - computacao
-  - matematica
-  - complexidade
 description: O problema P vs NP
 lang: pt-br
 enableToc: true

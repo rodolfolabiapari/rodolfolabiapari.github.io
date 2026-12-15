@@ -6,9 +6,14 @@ draft: false
 tags:
   - carreira
   - cloud
-  - devops
   - pesquisa
   - linux
+  - kubernetes
+  - docker
+  - sre
+  - aws
+  - gcp
+  - fpga
 description: "Trajetória profissional: cloud, pesquisa e tecnologia."
 lang: pt-br
 enableToc: true
@@ -21,10 +26,10 @@ aliases: []
 
 Belo Horizonte e Região, Brasil
 
-Atuação em arquitetura de ambientes em #nuvem com cultura #devops, utilizando
-tecnologias como #kubernetes, #docker, #microsservicos e #gitops. Design de
+Atuação em arquitetura de ambientes em nuvem com cultura devops, utilizando
+tecnologias como kubernetes, docker, microsservicos e gitops. Design de
 infraestruturas, construção, implantação e manutenção de infraestrutura
-( #sre ) e automação de CI/CD de aplicações. Experiência consolidada em #aws, #gcp e serviços distribuídos.
+(sre) e automação de CI/CD de aplicações. Experiência consolidada em aws, gcp e serviços distribuídos.
 
 > Minhas [[Certificações]] em cloud refletem essa trajetória.
 
@@ -41,7 +46,7 @@ brasileiro, incluindo identificação e solução de problemas de conectividade.
 
 Universidade Federal de Ouro Preto
 
-Pesquisador acadêmico em #sistemas-embarcados, #fpga e #hardware-reconfiguravel,
+Pesquisador acadêmico em sistemas-embarcados, fpga e hardware-reconfiguravel,
 além de mantenedor do laboratório e suas ferramentas. Essa experiência resultou
 em diversas [[Pesquisas e Publicações Científicas|publicações científicas]].
 
@@ -58,6 +63,6 @@ leitura de partitura e digitalização e arquivamento de documentos musicais.
 
 **Web Designer** - _janeiro de 2007 a dezembro de 2008, 2 anos_
 
-Trainee em #html, #css, #javascript e #jquery. Treinamento em
-Otimização para motores de busca ( #seo ) para promoção de páginas e otimização de
+Trainee em html, css, javascript e jquery. Treinamento em
+Otimização para motores de busca (seo) para promoção de páginas e otimização de
 conversão.

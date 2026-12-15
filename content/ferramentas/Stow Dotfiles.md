@@ -7,7 +7,6 @@ tags:
   - ferramenta
   - linux
   - dotfiles
-  - stow
   - bash
   - zsh
   - tmux
@@ -21,7 +20,7 @@ aliases: []
 
 ## O que é
 
-[GNU Stow](https://www.gnu.org/software/stow/) é um gerenciador de symlinks que uso para versionar meus #dotfiles. A abordagem é simples: os arquivos de configuração ficam no diretório que você espera (`~/.config/`, `~/.bashrc`, etc.) mas são **symlinks** apontando para o repositório git.
+[GNU Stow](https://www.gnu.org/software/stow/) é um gerenciador de symlinks que uso para versionar meus dotfiles. A abordagem é simples: os arquivos de configuração ficam no diretório que você espera (`~/.config/`, `~/.bashrc`, etc.) mas são **symlinks** apontando para o repositório git.
 
 Sem templating, sem ferramentas mágicas. Você edita no lugar certo e o git já vê a mudança.
 

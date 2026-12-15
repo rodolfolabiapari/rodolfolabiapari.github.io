@@ -5,10 +5,9 @@ updated: 2026-09-15
 draft: false
 tags:
   - ferramenta
+  - nota-curta
   - rg
-  - grep
   - neovim
-  - quickfix
   - busca
 description: "Como usar rg com --vimgrep e carregar resultados no quickfix do Neovim com :cfile"
 lang: pt-br

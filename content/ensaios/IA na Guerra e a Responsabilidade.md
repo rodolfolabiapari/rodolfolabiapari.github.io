@@ -6,7 +6,6 @@ draft: true
 tags:
   - ensaio
   - ia
-  - etica
   - sociedade
 description: "IA na guerra, o abismo entre países, a dessensibilização e a responsabilidade"
 lang: pt-br
