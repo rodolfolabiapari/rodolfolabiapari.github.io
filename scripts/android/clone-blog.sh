@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # clone-blog.sh — clona o blog (Quartz) no Termux para editar no Obsidian.
 #
-# - sparse/partial clone: baixa só content/ (~7 MB), não o Quartz inteiro;
+# - sparse/partial clone: baixa content/ e scripts/android/ (~7 MB), não o
+#   Quartz inteiro;
 # - .git fica fora da pasta compartilhada (o Android corrompe .git em
 #   storage/shared), referenciado por um arquivo .git com gitdir:;
 # - remote "origin" = GitHub; a chave é ~/.ssh/rodolfolabiapari_android.
@@ -25,10 +26,10 @@ if [ -e "$SHARED" ]; then
   exit 1
 fi
 
-echo "== clone (sparse/partial, so content/) =="
+echo "== clone (sparse/partial: content/ e scripts/android/) =="
 git clone --depth 1 --filter=blob:none --sparse "$REPO_URL" "$SHARED"
 cd "$SHARED"
-git sparse-checkout set content
+git sparse-checkout set content scripts/android
 
 echo "== movendo .git para fora da pasta compartilhada =="
 mv "$SHARED/.git" "$GIT_DIR"
@@ -40,4 +41,4 @@ git status --short
 git remote -v
 echo
 echo "Pronto. Abra $SHARED/content como vault no Obsidian."
-echo "Para sincronizar, use scripts/android/sync-blog.sh."
+echo "Os scripts do celular ficam em $SHARED/scripts/android/ (também no sparse)."
