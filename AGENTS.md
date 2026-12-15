@@ -23,22 +23,24 @@ npx quartz build --serve  # build + local dev server
 
 ## Content
 
-All content lives in `content/` as Markdown files with Obsidian-style frontmatter and `[[wiki-links]]`. Locale is `pt-BR`.
+`content/` é gerado a partir do vault e não é editado aqui. Locale é `pt-BR`.
 
 ### Origem das notas
 
-Notas podem vir do vault pessoal (Obsidian, privado no Forgejo) pela skill
-`publicar-nota` do repo `home-repo`. O export usa `./Scripts/vault.py
-publish-plan` do vault e só aceita nota pública marcada com `publish: true`.
+As notas vivem no vault pessoal (Obsidian, privado no Forgejo). Um pipeline no
+vault exporta o `content/`, builda este Quartz (motor em `obsidian/blog-engine`)
+e publica o build em `gh-pages`. Detalhes em `docs/blog.md` e
+`docs/blog-publish.md` no repo `home-repo`.
 
-- A nota chega sempre como `draft: true`; publicar é um segundo commit, revisado.
-- `draft: true` não é privado: o arquivo existe neste repositório público. O
-  blog nunca é estágio de texto que não pode ser lido.
+- `publish: true` no vault é o que coloca a nota no ar.
+- Não existe draft aqui; o gate é a revisão antes do merge no vault.
 - Wikilinks sem par no blog continuam como semente do jardim; não remover.
 - Anexos do vault vão para `content/anexos/` com nome descritivo, nunca
   `Pasted image ...`.
 - O frontmatter do vault (`categories`, `topics`) é traduzido para `tags`
   kebab-case; a origem não é registrada no arquivo.
+- Anexos vêm do vault (`System/Attachments/`) para `content/anexos/` no build.
+- Edição direta em `content/` será sobrescrita na próxima geração.
 
 Links to notes that do not exist yet (including drafts) are intentional digital-garden markers. Quartz adds the `broken` class and dims them; the build warns, but that is expected. Do not remove the link to "fix" the warning.
 
@@ -108,33 +110,29 @@ aliases: []
 
 ## Deployment
 
-GitHub Pages, deployed from the `v5` branch via `.github/workflows/deploy.yml`. Only that workflow is active here; CI workflows for the upstream repo (`jackyzha0/quartz`) won't run. Quartz is v5.5.0. The site uses the Quartz base theme: `@quartz-themes/core` is installed but disabled in `quartz.config.yaml`, and the deploy does not fetch a theme.
+O site sai pelo pipeline do vault (Forgejo Actions), que publica o build no
+branch `gh-pages`. GitHub Pages está em modo branch (`build_type=legacy`, fonte
+`gh-pages`). O workflow legado `deploy.yml` está desabilitado; `master` e `v5`
+guardam histórico e rollback.
 
-To publish:
+Para publicar: marcar `publish: true` no vault e mesclar no `master`; o CI faz o
+resto. Detalhes em `docs/blog.md` (home-repo).
 
-1. `git add` and `git commit` the changes
-2. `git push github v5` (the `github` remote triggers the pipeline)
-3. Watch the run at https://github.com/rodolfolabiapari/rodolfolabiapari.github.io/actions
-
-Remotes: `github` (publish target), `quartz` (your fork), `upstream` (jackyzha0/quartz, read-only). The Forgejo `origin` was removed on 2026-12-14 because the repository returned 404; a pull mirror is the planned backup if it comes back.
+Remotes: `github` (build), `quartz` (fork), `upstream` (jackyzha0/quartz,
+read-only). Quartz 5.5.0, tema Base; `@quartz-themes/core` instalado mas
+desabilitado.
 
 ## No celular (Termux)
 
-The blog vault also lives on the phone: `content/` of this repo, opened in Obsidian for Android. The clone and sync scripts are versioned in `scripts/android/`.
+O blog não é mais editado no celular. Edita-se o vault pessoal, que já vive no
+celular (`~/storage/shared/git/obsidian/personal`) com sync próprio
+(`personal.sh` / `personal-vpn.sh`).
 
-- `clone-blog.sh` — sparse/partial clone (only `content/`), with the `.git` moved out of the shared folder (Android corrupts `.git` under `storage/shared`).
-- `sync-blog.sh` — backup, stash, `fetch` + `reset --hard origin/v5`, `stash pop`, commit `sync(android): ...`, then `git push origin v5`. On conflict, `.md`/`.yaml` keep the phone version and the rest keep the server version; the original state goes to `backup/android/conflito-<data>`.
-- `blog.sh` — entry point called by the Termux widget wrapper; calls `sync-blog.sh`.
-- `install-widgets.sh` — creates `~/.shortcuts/tasks/blog.sh`, a one-line wrapper that calls `blog.sh` in this repo. The wrapper is local; the script stays versioned here, so a `git pull` on the phone updates it.
-
-Rules:
-
-- Publishing is a push to `v5` (automatic deploy). The `draft` frontmatter field controls what goes live; `draft: true` stays in the repo but off the site.
-- `content/.obsidian/` does not version: the sync discards the phone's local config.
-- `.gitattributes` uses `merge=union` for `.md`, like the personal vault.
-- The wrapper must keep the shebang `#!/data/data/com.termux/files/usr/bin/bash`; the Termux:Widget plugin does not load the Termux environment (`termux-exec`).
-- A PNG/JPEG of 200 KB or more, or wider than 1600 px, fails the deploy (`npm run images:check`). The sync only warns; optimize with `npm run images` on the desktop.
-- Notes coming from the personal vault still enter through the `publicar-nota` skill on the desktop; the phone is direct blog editing.
+- Capturar ideias vai para o Inbox do vault; nunca criar nota no `content/` do blog.
+- Os scripts de clone/sync do blog (`clone-blog.sh`, `sync-blog.sh`, `blog.sh`,
+  `install-widgets.sh`) ficam como legado, sem uso.
+- Anexo com PNG/JPEG de 200 KB ou mais, ou maior que 1600 px, reprova o deploy
+  (`npm run images:check`); otimize com `npm run images` no desktop.
 
 ## Gotchas
 
