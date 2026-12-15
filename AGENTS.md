@@ -118,6 +118,22 @@ To publish:
 
 Remotes: `github` (publish target), `quartz` (your fork), `upstream` (jackyzha0/quartz, read-only). The Forgejo `origin` was removed on 2026-12-14 because the repository returned 404; a pull mirror is the planned backup if it comes back.
 
+## No celular (Termux)
+
+The blog vault also lives on the phone: `content/` of this repo, opened in Obsidian for Android. The clone and sync scripts are versioned in `scripts/android/`.
+
+- `clone-blog.sh` — sparse/partial clone (only `content/`), with the `.git` moved out of the shared folder (Android corrupts `.git` under `storage/shared`).
+- `sync-blog.sh` — backup, stash, `fetch` + `reset --hard origin/v5`, `stash pop`, commit `sync(android): ...`, then `git push origin v5`. On conflict, `.md`/`.yaml` keep the phone version and the rest keep the server version; the original state goes to `backup/android/conflito-<data>`.
+- `blog.sh` — wrapper for the Termux widget (`~/.shortcuts/tasks/`).
+
+Rules:
+
+- Publishing is a push to `v5` (automatic deploy). The `draft` frontmatter field controls what goes live; `draft: true` stays in the repo but off the site.
+- `content/.obsidian/` does not version: the sync discards the phone's local config.
+- `.gitattributes` uses `merge=union` for `.md`, like the personal vault.
+- A PNG/JPEG of 200 KB or more, or wider than 1600 px, fails the deploy (`npm run images:check`). The sync only warns; optimize with `npm run images` on the desktop.
+- Notes coming from the personal vault still enter through the `publicar-nota` skill on the desktop; the phone is direct blog editing.
+
 ## Gotchas
 
 - `.gitignore` excludes `.quartz/` (plugin installs) and `public/` (build output) — both are ephemeral.
