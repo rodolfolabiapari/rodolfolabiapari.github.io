@@ -34,6 +34,10 @@ e publica o build em `gh-pages`. Detalhes em `docs/blog.md` e
 
 - `publish: true` no vault é o que coloca a nota no ar.
 - Não existe draft aqui; o gate é a revisão antes do merge no vault.
+- O vault não declara `blog_*`: título, pasta, tags, descrição, data e aliases
+  são derivados da nota pelo exportador.
+- `aliases` do vault viram páginas de redirect (`alias-redirects`); a migração
+  das URLs legadas fica em `System/Blog redirects.csv` no vault.
 - Wikilinks sem par no blog continuam como semente do jardim; não remover.
 - Anexos do vault vão para `content/anexos/` com nome descritivo, nunca
   `Pasted image ...`.
