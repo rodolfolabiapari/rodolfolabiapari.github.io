@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr"><head><title>Guia de Estudos sobre Neovim</title><meta charset="utf-8"/><link rel="preload" href="../index-346c9ca6.css" as="style"/><link rel="preload" href="../prescript-c90dcbf0.js" as="script"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta property="og:site_name" content="Rodolfo's Lab Micro Blog"/><meta property="og:title" content="Guia de Estudos sobre Neovim"/><meta property="og:type" content="article"/><meta property="article:modified_time" content="2026-12-17T00:00:00.000Z"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Guia de Estudos sobre Neovim"/><meta name="twitter:description" content="Plano progressivo para aprender Neovim e LazyVim do zero."/><meta property="og:description" content="Plano progressivo para aprender Neovim e LazyVim do zero."/><meta property="og:image:alt" content="Plano progressivo para aprender Neovim e LazyVim do zero."/><meta property="twitter:domain" content="rodolfolabiapari.github.io"/><meta property="og:url" content="https://rodolfolabiapari.github.io/ferramentas/guia-de-estudos-sobre-neovim"/><meta property="twitter:url" content="https://rodolfolabiapari.github.io/ferramentas/guia-de-estudos-sobre-neovim"/><link rel="canonical" href="https://rodolfolabiapari.github.io/ferramentas/guia-de-estudos-sobre-neovim"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="Plano progressivo para aprender Neovim e LazyVim do zero."/><meta name="generator" content="Quartz"/><link href="../index-346c9ca6.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-1bc5cdab.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-f58522a5.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-12ad65a1.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-cc3b757c.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-1f3a175f.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-9857b007.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-d3a1a224.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript-c90dcbf0.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json() }).catch(e => { console.warn("[Quartz] Could not load ../static/contentIndex.json (" + e.message + "); is configuration.contentIndex disabled?"); return {} });window.quartzStaticUrl = new URL("../static/", location.href).href</script><link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" data-persist="true"/><noscript data-persist="true"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" data-persist="true"/></noscript><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image" content="https://rodolfolabiapari.github.io/ferramentas/guia-de-estudos-sobre-neovim-og-image.webp"/><meta property="og:image:url" content="https://rodolfolabiapari.github.io/ferramentas/guia-de-estudos-sobre-neovim-og-image.webp"/><meta name="twitter:image" content="https://rodolfolabiapari.github.io/ferramentas/guia-de-estudos-sobre-neovim-og-image.webp"/><meta property="og:image:type" content="image/webp"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted%20Grotesk%3Awght%40400%3B700&amp;family=Source%20Sans%20Pro%3Aital%2Cwght%400%2C400%3B0%2C600%3B1%2C400%3B1%2C600&amp;family=IBM%20Plex%20Mono%3Awght%40400%3B600&amp;display=swap"/></head><body data-slug="ferramentas/guia-de-estudos-sobre-neovim" data-basepath><div id="quartz-root" class="page" data-frame="default"><div id="quartz-body"><aside class="left sidebar" data-sidebar-mode="fit"><h2 class="page-title" data-quartz-plugin="page-title" data-quartz-component="PageTitle"><a href="..">Rodolfo's Lab Micro Blog</a></h2><div class="mobile-only"><div class="spacer" data-quartz-plugin="spacer" data-quartz-component="Spacer"></div></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 0.5rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search" data-quartz-plugin="search" data-quartz-component="Search"><button class="search-button" aria-label="Pesquisar" aria-expanded="false"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Pesquisar</p></button><div class="search-container mod-dim"><div class="search-space" data-preview="true"><div class="search-preview popover hover-popover"></div><div class="search-prompt prompt"><input autocomplete="off" class="search-bar prompt-input" name="search" type="text" aria-label="Pesquisar por algo" placeholder="Pesquisar por algo"/><div class="search-layout" data-preview="true" data-field-priority="[&quot;title&quot;,&quot;content&quot;,&quot;tags&quot;]"></div></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode" aria-label="Tema escuro" data-quartz-plugin="darkmode" data-quartz-component="Darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Tema escuro"><title>Tema escuro</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Tema claro"><title>Tema claro</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sort&quot;:[{&quot;by&quot;:&quot;folder&quot;},{&quot;by&quot;:&quot;title&quot;}],&quot;filterFn&quot;:&quot;(node) => node.slugSegment !== \&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;(node) => {\n    return node;\n  }&quot;}" data-quartz-plugin="explorer" data-quartz-component="Explorer"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-28" aria-label="Explorador"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorador</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-28" class="explorer-content" role="group"><ul class="explorer-ul nav-files-container overflow" id="explorer-list-0"><li class="overflow-end"></li></ul></div><template class="template-file"><li class="tree-item nav-file"><a href="#" class="nav-file-title tree-item-self tappable is-clickable"><span class="tree-item-inner nav-file-title-content"></span></a></li></template><template class="template-folder"><li class="tree-item nav-folder"><div class="folder-container nav-folder-title tree-item-self is-clickable mod-collapsible"><div class="folder-icon tree-item-icon collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><polyline points="6 9 12 15 18 9"></polyline></svg></div><div><button class="folder-button"><span class="folder-title tree-item-inner nav-folder-title-content"></span></button></div></div><div class="folder-outer"><ul class="content tree-item-children nav-folder-children"><li class="tree-item-spacer" aria-hidden="true"></li></ul></div></li></template></div></aside><main class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs" data-quartz-plugin="breadcrumbs" data-quartz-component="Breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../ferramentas/">ferramentas</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Guia de Estudos sobre Neovim</a></div></nav><h1 class="article-title inline-title" data-quartz-plugin="article-title" data-quartz-component="ArticleTitle">Guia de Estudos sobre Neovim</h1><details class="note-properties metadata-container" open data-collapsed="false" data-property-count="3" data-quartz-plugin="note-properties" data-quartz-component="NotePropertiesComponent"><summary class="note-properties-header metadata-properties-heading"><div class="collapse-indicator collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle" aria-hidden="true"><path d="M3 8L12 17L21 8"></path></svg></div><div class="note-properties-title metadata-properties-title">Properties</div><span class="note-properties-count">3</span></summary><div class="metadata-content"><div class="metadata-properties"><div class="note-properties-row metadata-property" data-property-key="description"><div class="note-properties-key metadata-property-key"><span class="metadata-property-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-text"><path d='M21 5H3'/><path d='M15 12H3'/><path d='M17 19H3'/></svg></span><span class="metadata-property-key-input">description</span></div><div class="note-properties-value metadata-property-value" data-property-type="text"><div class="metadata-input-longtext"><span class="note-properties-text">Plano progressivo para aprender Neovim e LazyVim do zero.</span></div></div></div><div class="note-properties-row metadata-property" data-property-key="tags"><div class="note-properties-key metadata-property-key"><span class="metadata-property-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-tags"><path d='M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z'/><path d='M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193'/><circle cx='10.5' cy='6.5' r='.5' fill='currentColor'/></svg></span><span class="metadata-property-key-input">tags</span></div><div class="note-properties-value metadata-property-value" data-property-type="tags"><div class="multi-select-container note-properties-list"><div class="multi-select-pill"><div class="multi-select-pill-content"><a href="../tags/ferramenta" class="internal tag-link note-properties-tag">ferramenta</a></div></div><div class="multi-select-pill"><div class="multi-select-pill-content"><a href="../tags/neovim" class="internal tag-link note-properties-tag">neovim</a></div></div><div class="multi-select-pill"><div class="multi-select-pill-content"><a href="../tags/lazyvim" class="internal tag-link note-properties-tag">lazyvim</a></div></div></div></div></div><div class="note-properties-row metadata-property" data-property-key="aliases"><div class="note-properties-key metadata-property-key"><span class="metadata-property-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-forward"><path d='m15 17 5-5-5-5'/><path d='M4 18v-2a4 4 0 0 1 4-4h12'/></svg></span><span class="metadata-property-key-input">aliases</span></div><div class="note-properties-value metadata-property-value" data-property-type="aliases"><div class="multi-select-container note-properties-list"><div class="multi-select-pill"><div class="multi-select-pill-content"><span class="note-properties-text">ferramentas/nvim-estudo</span></div></div><div class="multi-select-pill"><div class="multi-select-pill-content"><span class="note-properties-text">ferramentas/neovim---guia-de-estudos</span></div></div><div class="multi-select-pill"><div class="multi-select-pill-content"><span class="note-properties-text">ferramentas/vim/guia-de-estudos-sobre-neovim</span></div></div></div></div></div></div></div></details><p show-comma="true" class="content-meta" data-quartz-plugin="content-meta" data-quartz-component="ContentMeta"><time datetime="2026-12-17T00:00:00.000Z">17 de dez. de 2026</time><span>Leitura de 11 min</span></p><div class="graph jardim-grafo" data-quartz-plugin="jardim-grafo" data-quartz-component="Graph"><div class="jardim-grafo-head"><h3>Grafo da nota</h3><button type="button" class="jardim-grafo-expand" data-jardim-grafo-expand>Expandir</button></div><div class="graph-outer"><div class="jardim-grafo-expanded-head"><div class="jardim-grafo-expanded-text"><h3>Conexões da nota</h3><span>Vizinhos até dois links de distância.</span></div><button type="button" class="jardim-grafo-close" data-jardim-grafo-close>Fechar</button></div><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:28,&quot;centerForce&quot;:0.05,&quot;linkDistance&quot;:120,&quot;fontSize&quot;:1.1,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[&quot;ferramenta&quot;,&quot;ensaio&quot;,&quot;projeto&quot;,&quot;carreira&quot;,&quot;sobre&quot;,&quot;indice&quot;],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button type="button" class="global-graph-icon" aria-label="Mapa completo do jardim" title="Mapa completo (Ctrl/Cmd+G)"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve" aria-hidden="true"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button><div class="jardim-grafo-legenda" aria-label="Legenda do grafo"><span class="jardim-grafo-legenda-titulo">Legenda</span><span class="jardim-grafo-legenda-item"><i class="jardim-grafo-cor jardim-grafo-cor-ferramentas" aria-hidden="true"></i>Ferramentas</span><span class="jardim-grafo-legenda-item"><i class="jardim-grafo-cor jardim-grafo-cor-ensaios" aria-hidden="true"></i>Ensaios</span><span class="jardim-grafo-legenda-item"><i class="jardim-grafo-cor jardim-grafo-cor-projetos" aria-hidden="true"></i>Projetos</span><span class="jardim-grafo-legenda-item"><i class="jardim-grafo-cor jardim-grafo-cor-carreira" aria-hidden="true"></i>Carreira</span><span class="jardim-grafo-legenda-item"><i class="jardim-grafo-cor jardim-grafo-cor-sobre" aria-hidden="true"></i>Sobre</span><span class="jardim-grafo-legenda-item"><i class="jardim-grafo-cor jardim-grafo-cor-outros" aria-hidden="true"></i>Outros</span><span class="jardim-grafo-legenda-nota">Contorno: nota atual. Esmaecido: já visitada. Anel colorido: tag.</span></div></div><p class="jardim-grafo-hint">Clique num nó para abrir. <kbd>Ctrl/Cmd+G</kbd> abre o mapa completo.</p><div class="global-graph-outer" role="dialog" aria-modal="true"><div class="jardim-grafo-modal-head"><div><h3>Mapa completo do jardim</h3><p>Todo o jardim, as tags que conectam as notas e as cores de cada seção.</p></div><button type="button" class="jardim-grafo-close" data-jardim-grafo-close>Fechar</button></div><div class="jardim-grafo-modal-body"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:3,&quot;centerForce&quot;:0.1,&quot;linkDistance&quot;:60,&quot;fontSize&quot;:1,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[&quot;ferramenta&quot;,&quot;ensaio&quot;,&quot;projeto&quot;,&quot;carreira&quot;,&quot;sobre&quot;,&quot;indice&quot;],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div><div class="jardim-grafo-legenda" aria-label="Legenda do grafo"><span class="jardim-grafo-legenda-titulo">Legenda</span><span class="jardim-grafo-legenda-item"><i class="jardim-grafo-cor jardim-grafo-cor-ferramentas" aria-hidden="true"></i>Ferramentas</span><span class="jardim-grafo-legenda-item"><i class="jardim-grafo-cor jardim-grafo-cor-ensaios" aria-hidden="true"></i>Ensaios</span><span class="jardim-grafo-legenda-item"><i class="jardim-grafo-cor jardim-grafo-cor-projetos" aria-hidden="true"></i>Projetos</span><span class="jardim-grafo-legenda-item"><i class="jardim-grafo-cor jardim-grafo-cor-carreira" aria-hidden="true"></i>Carreira</span><span class="jardim-grafo-legenda-item"><i class="jardim-grafo-cor jardim-grafo-cor-sobre" aria-hidden="true"></i>Sobre</span><span class="jardim-grafo-legenda-item"><i class="jardim-grafo-cor jardim-grafo-cor-outros" aria-hidden="true"></i>Outros</span><span class="jardim-grafo-legenda-nota">Contorno: nota atual. Esmaecido: já visitada. Anel colorido: tag.</span></div></div></div></div></div></div><article class="popover-hint" data-quartz-plugin="content-page" data-quartz-component="ContentPage"><div class="markdown-preview-view markdown-rendered"><div class="el-blockquote"><blockquote>
+<p>Precisa de um comando? Consulte a <a href="../ferramentas/neovim" class="internal internal-link alias" data-slug="ferramentas/neovim">Referência Rápida</a>.</p>
+</blockquote></div>
+<div class="el-p"><p>Este guia é o roteiro progressivo para aprender Neovim + LazyVim do zero, com foco
+no dia a dia de SRE: YAML, Git, K8s e documentação. Cada fase constrói sobre a
+anterior - pule fases só se já estiver confortável. A consulta de comandos avulsos
+fica na <a href="../ferramentas/neovim" class="internal internal-link alias" data-slug="ferramentas/neovim">Referência Rápida</a>.</p></div>
+<div class="el-blockquote"><blockquote>
+<p>Minha configuração atual fica em <code>~/.config/nvim/</code>, versionada no meu repositório de dotfiles com <a href="../ferramentas/gnu-stow---gerenciamento-de-dotfiles" class="internal internal-link alias" data-slug="ferramentas/gnu-stow---gerenciamento-de-dotfiles">Stow Dotfiles</a>. Ela usa LazyVim + lazy.nvim; o <a href="https://github.com/rodolfolabiapari/kickstart.nvim" class="external external-link">rodolfolabiapari/kickstart.nvim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> foi meu ponto de partida e continua sendo uma boa referência de estudo (veja <a href="../ferramentas/projeto-kickstart.nvim" class="internal internal-link alias" data-slug="ferramentas/projeto-kickstart.nvim">Kickstart.nvim</a>).</p>
+</blockquote></div>
+<div class="el-hr"><hr/></div>
+<div class="el-h2"><h2 data-heading="Fase 0 - fundação: conheça seu ambiente" id="fase-0---fundação-conheça-seu-ambiente"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Fase 0 - fundação: conheça seu ambiente<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#fase-0---fundação-conheça-seu-ambiente" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2></div>
+<div class="el-p"><p><strong>Objetivo:</strong> entender a estrutura do Neovim e navegar com which-key.</p></div>
+<div class="el-h3"><h3 data-heading="Estrutura do projeto" id="estrutura-do-projeto"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Estrutura do projeto<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#estrutura-do-projeto" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-pre"><pre><code>~/.config/nvim/
+|-- init.lua                       -> ponto de entrada (carrega config.lazy)
+|-- lazyvim.json                   -> extras do LazyVim (mini-surround, neo-tree, markdown)
+|-- lua/config/
+|   |-- lazy.lua                   -> bootstrap do lazy.nvim + LazyVim + plugins
+|   |-- options.lua                -> opções globais (indentação, wrap, spell, diagnósticos)
+|   |-- keymaps.lua                -> atalhos pessoais (Obsidian, TreeSJ, formatação)
+|   |-- autocmds.lua               -> autocmds (spell em markdown, dashboard, win separator)
+|   `-- remote_clipboard.lua       -> clipboard local + OSC 52 (tmux/SSH)
+|-- lua/plugins/                   -> specs por plugin (mine-*.lua, tema, extras)
+|-- lua/config/local.lua           -> opcional, não versionado (caminho do vault etc.)
+`-- plugin/after/transparency.lua  -> ajustes de transparência carregados por último
+</code></pre></div>
+<div class="el-p"><p>O diretório é linkado por Stow para <code>~/.dotfiles/nvim/.config/nvim/</code>. O arquivo
+<code>lua/config/local.lua</code> é ignorado pelo git e carregado com <code>pcall</code>, então cada
+máquina pode definir o caminho do vault do Obsidian sem sujar o repositório.</p></div>
+<div class="el-h3"><h3 data-heading="Which-key - seu melhor amigo" id="which-key---seu-melhor-amigo"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Which-key - seu melhor amigo<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#which-key---seu-melhor-amigo" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-p"><p>Pressione <code>&lt;space></code> e espere 1s. Aparece a paleta de comandos agrupados:</p></div>
+<div class="el-ul"><ul class="has-list-bullet">
+<li><span class="list-bullet"></span><code>f</code> - find (arquivos, buffers, grep)</li>
+<li><span class="list-bullet"></span><code>g</code> - git</li>
+<li><span class="list-bullet"></span><code>s</code> - search</li>
+<li><span class="list-bullet"></span><code>l</code> - LSP</li>
+<li><span class="list-bullet"></span><code>w</code> - window (janelas)</li>
+</ul></div>
+<div class="el-h3"><h3 data-heading="Prática" id="prática"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Prática<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#prática" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-pre"><pre><code>1. nvim                          -> abra o neovim
+2. &lt;space>                       -> veja o which-key
+3. &lt;space>e                      -> abra o neo-tree (explorador)
+4. Navegue com j/k, Enter abre   -> explore arquivos
+5. &lt;space>-                      -> divida tela horizontal
+6. Ctrl+l / Ctrl+h               -> navegue entre janelas
+7. &lt;space>bb                     -> liste buffers abertos
+</code></pre></div>
+<div class="el-hr"><hr/></div>
+<div class="el-h2"><h2 data-heading="Fase 1 - locomoção e edição de texto" id="fase-1---locomoção-e-edição-de-texto"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Fase 1 - locomoção e edição de texto<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#fase-1---locomoção-e-edição-de-texto" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2></div>
+<div class="el-p"><p><strong>Objetivo:</strong> navegar e editar YAML sem tirar as mãos do teclado.</p></div>
+<div class="el-h3"><h3 data-heading="Movimento básico" id="movimento-básico"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Movimento básico<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#movimento-básico" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Tecla</th><th>Vai para</th></tr></thead><tbody><tr><td><code>h</code> <code>j</code> <code>k</code> <code>l</code></td><td>esquerda, baixo, cima, direita</td></tr><tr><td><code>w</code> <code>W</code></td><td>próxima palavra (espaço / qualquer char)</td></tr><tr><td><code>b</code> <code>B</code></td><td>palavra anterior</td></tr><tr><td><code>e</code> <code>E</code></td><td>final da palavra</td></tr><tr><td><code>0</code> / <code>^</code> / <code>$</code></td><td>início / primeiro char / fim da linha</td></tr><tr><td><code>gg</code> / <code>G</code></td><td>início / fim do arquivo</td></tr><tr><td><code>{</code> / <code>}</code></td><td>parágrafo anterior / próximo</td></tr><tr><td><code>%</code></td><td>pareamento de <code>(){}[]</code></td></tr><tr><td><code>Ctrl+d</code> / <code>Ctrl+u</code></td><td>meia tela para baixo / cima</td></tr></tbody></table></div></div>
+<div class="el-blockquote"><blockquote>
+<p>Pratique num YAML de deployment: navegue entre <code>kind:</code>, <code>metadata:</code>, <code>spec:</code>.</p>
+</blockquote></div>
+<div class="el-h3"><h3 data-heading="Text objects - crítico para YAML" id="text-objects---crítico-para-yaml"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Text objects - crítico para YAML<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#text-objects---crítico-para-yaml" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-p"><p>O formato é <code>ação + objeto</code>. Exemplos:</p></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Comando</th><th>Efeito</th></tr></thead><tbody><tr><td><code>ciw</code></td><td>Troca palavra sob o cursor</td></tr><tr><td><code>ci&quot;</code></td><td>Troca conteúdo de aspas duplas</td></tr><tr><td><code>ca&quot;</code></td><td>Troca aspas + conteúdo</td></tr><tr><td><code>ci'</code></td><td>Troca conteúdo de aspas simples</td></tr><tr><td><code>ci(</code> ou <code>ci)</code></td><td>Troca conteúdo de parênteses</td></tr><tr><td><code>ci[</code></td><td>Troca conteúdo de colchetes</td></tr><tr><td><code>ci{</code> ou <code>ciB</code></td><td>Troca conteúdo de chaves</td></tr><tr><td><code>dip</code></td><td>Deleta o parágrafo inteiro</td></tr><tr><td><code>yiw</code></td><td>Copia palavra</td></tr><tr><td><code>viw</code></td><td>Seleciona palavra visualmente</td></tr></tbody></table></div></div>
+<div class="el-p"><p><strong>Exemplo real:</strong> em <code>image: &quot;nginx:1.25&quot;</code>, com o cursor em qualquer lugar dentro
+das aspas, <code>ci&quot;</code> + <code>&quot;nginx:1.26&quot;</code> troca a versão.</p></div>
+<div class="el-h3"><h3 data-heading="Busca e replace" id="busca-e-replace"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Busca e replace<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#busca-e-replace" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Comando</th><th>Efeito</th></tr></thead><tbody><tr><td><code>/texto</code></td><td>Busca para frente</td></tr><tr><td><code>?texto</code></td><td>Busca para trás</td></tr><tr><td><code>n</code> / <code>N</code></td><td>Próximo / anterior</td></tr><tr><td><code>*</code> / <code>#</code></td><td>Palavra sob cursor (frente / trás)</td></tr><tr><td><code>:%s/velho/novo/g</code></td><td>Replace em todo arquivo</td></tr><tr><td><code>:%s/velho/novo/gc</code></td><td>Replace com confirmação</td></tr></tbody></table></div></div>
+<div class="el-h3"><h3 data-heading="Macros" id="macros"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Macros<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#macros" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-pre"><pre><code>qa              -> começa a gravar na tecla a
+(navega, edita)
+q               -> para de gravar
+@a              -> executa macro a
+5@a             -> executa 5 vezes
+@@              -> repete última macro
+</code></pre></div>
+<div class="el-h3"><h3 data-heading="Ponto (.)" id="ponto-"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Ponto (<code>.</code>)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#ponto-" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-p"><p>O <code>.</code> repete a última alteração. É o comando mais subestimado do vim.
+Depois de <code>ci&quot;</code> + <code>&quot;novo&quot;</code>, basta apertar <code>.</code> para repetir em outra ocorrência.</p></div>
+<div class="el-h3"><h3 data-heading="Exercício prático" id="exercício-prático"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Exercício prático<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#exercício-prático" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-pre"><pre><code>1. gg -> /kind -> n -> n -> { -> }        navegue
+2. /image -> ci&quot; -> &quot;nginx:1.26&quot;       troque imagem
+3. n -> .                              repita na próxima
+4. /replicas -> ciW -> 5               troque réplicas
+5. /namespace -> yiw -> p              copie e cole
+6. qa -> j -> ci&quot; -> &quot;v2&quot; -> Esc -> q     macro: desce e troca aspas
+   5@a                                 executa 5 vezes
+</code></pre></div>
+<div class="el-hr"><hr/></div>
+<div class="el-h2"><h2 data-heading="Fase 2 - Git dentro do Neovim" id="fase-2---git-dentro-do-neovim"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Fase 2 - Git dentro do Neovim<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#fase-2---git-dentro-do-neovim" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2></div>
+<div class="el-p"><p><strong>Objetivo:</strong> fazer todo fluxo git sem sair do editor.</p></div>
+<div class="el-p"><p>Os comandos completos do plugin ficam em <a href="../ferramentas/vim-fugitive" class="internal internal-link" data-slug="ferramentas/vim-fugitive">vim-fugitive</a>;
+aqui está o essencial para praticar o fluxo.</p></div>
+<div class="el-h3"><h3 data-heading="Gitsigns (sinais na gutter)" id="gitsigns-sinais-na-gutter"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Gitsigns (sinais na gutter)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#gitsigns-sinais-na-gutter" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Comando</th><th>Efeito</th></tr></thead><tbody><tr><td><code>]c</code> / <code>[c</code></td><td>Próximo / anterior hunk</td></tr><tr><td><code>&lt;leader>hs</code></td><td>Stage hunk</td></tr><tr><td><code>&lt;leader>hu</code></td><td>Undo hunk</td></tr><tr><td><code>&lt;leader>hr</code></td><td>Reset hunk</td></tr><tr><td><code>:Gitsigns blame</code></td><td>Blame inline</td></tr><tr><td><code>:Gitsigns toggle_signs</code></td><td>Mostra/esconde sinais</td></tr></tbody></table></div></div>
+<div class="el-h3"><h3 data-heading="Fugitive (git completo)" id="fugitive-git-completo"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Fugitive (git completo)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#fugitive-git-completo" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Atalho</th><th>Ação</th></tr></thead><tbody><tr><td><code>&lt;leader>gs</code></td><td>Git Status</td></tr><tr><td><code>&lt;leader>gd</code></td><td>Git Diff vertical</td></tr><tr><td><code>&lt;leader>gD</code></td><td>Git Diff 3-way (conflito)</td></tr><tr><td><code>&lt;leader>gb</code></td><td>Git Blame</td></tr><tr><td><code>&lt;leader>gl</code></td><td>Git Log</td></tr><tr><td><code>&lt;leader>ga</code></td><td>Git add do buffer atual (<code>Gwrite</code>)</td></tr><tr><td><code>&lt;leader>gA</code></td><td>Git add -A</td></tr><tr><td><code>&lt;leader>gC</code></td><td>Git commit (só staged)</td></tr><tr><td><code>&lt;leader>gca</code></td><td>Git Commit All</td></tr><tr><td><code>&lt;leader>gp</code></td><td>Git push</td></tr><tr><td><code>&lt;leader>gu</code></td><td>Git push -u origin HEAD (nova branch)</td></tr><tr><td><code>&lt;leader>gP</code></td><td>Git pull (rebase)</td></tr><tr><td><code>&lt;leader>gU</code></td><td>Git pull da branch atual (ff-only)</td></tr><tr><td><code>&lt;leader>grb</code></td><td>Git rebase -i</td></tr><tr><td><code>&lt;leader>grc</code></td><td>Git rebase —continue</td></tr><tr><td><code>&lt;leader>gM</code></td><td>Merge de origin/master</td></tr></tbody></table></div></div>
+<div class="el-p"><p>Na tela de Status (<code>&lt;leader>gs</code>):</p></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Tecla</th><th>Ação</th></tr></thead><tbody><tr><td><code>s</code> / <code>u</code></td><td>Stage / unstage arquivo</td></tr><tr><td><code>-</code></td><td>Stage/reverse toggle</td></tr><tr><td><code>=</code></td><td>Mostrar diff</td></tr><tr><td><code>cc</code></td><td>Commit</td></tr><tr><td><code>ca</code> / <code>cA</code></td><td>Amend (sem / com edição)</td></tr><tr><td><code>D</code></td><td>Diff contra HEAD</td></tr><tr><td><code>q</code></td><td>Sair</td></tr></tbody></table></div></div>
+<div class="el-h3"><h3 data-heading="Snacks picker e Lazygit" id="snacks-picker-e-lazygit"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Snacks picker e Lazygit<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#snacks-picker-e-lazygit" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-p"><p>O Telescope está desabilitado na configuração atual; os pickers usam o <code>Snacks.picker</code>.</p></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Atalho</th><th>Ação</th></tr></thead><tbody><tr><td><code>&lt;leader>gc</code></td><td>Buscar commits por mensagem</td></tr><tr><td><code>&lt;leader>gt</code></td><td>Ver arquivos modificados</td></tr><tr><td><code>&lt;leader>gg</code></td><td>Abrir o Lazygit</td></tr><tr><td><code>&lt;leader>fH</code></td><td>Buscar arquivos incluindo hidden/ignored</td></tr></tbody></table></div></div>
+<div class="el-h3"><h3 data-heading="Fluxo completo: diff -> stage -> commit -> rebase" id="fluxo-completo-diff---stage---commit---rebase"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Fluxo completo: diff -> stage -> commit -> rebase<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#fluxo-completo-diff---stage---commit---rebase" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-p"><p>Dois caminhos:</p></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Ferramenta</th><th>Atalho</th><th>Pra quê</th></tr></thead><tbody><tr><td><strong>Fugitive</strong></td><td><code>&lt;leader>gs</code></td><td>Git puro, via teclado</td></tr><tr><td><strong>Lazygit</strong> (Snacks)</td><td><code>&lt;leader>gg</code></td><td>Interface visual (mais fácil p/ aprender diff e rebase)</td></tr></tbody></table></div></div>
+<div class="el-p"><p><strong>Com Fugitive (<code>&lt;leader>gs</code> -> tela de status):</strong></p></div>
+<div class="el-ol"><ol>
+<li><code>=</code> sobre um arquivo -> vê o diff das mudanças</li>
+<li><code>s</code> -> stage (preparar) | <code>u</code> -> unstage | <code>-</code> -> alterna</li>
+<li><code>cc</code> -> escreve a mensagem, <code>:wq</code> -> commit</li>
+<li><code>:G rebase -i HEAD~N</code> -> rebase (r=reword, e=edit, s=squash, d=drop)</li>
+</ol></div>
+<div class="el-p"><p><strong>Entendendo os diffs:</strong></p></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Comando</th><th style="text-align:right;">O que compara</th></tr></thead><tbody><tr><td><code>&lt;leader>gd</code></td><td style="text-align:right;">Working tree vs HEAD (mudanças <strong>não commitadas</strong>)</td></tr><tr><td><code>=</code> no status</td><td style="text-align:right;">Mudanças <strong>não staged</strong> (vs index)</td></tr><tr><td><code>D</code> no status</td><td style="text-align:right;">Arquivo inteiro vs HEAD</td></tr></tbody></table></div></div>
+<div class="el-p"><p><strong>Com Lazygit (<code>&lt;leader>gg</code>):</strong> use as setas, <code>space</code> para stage, <code>c</code> para commit, <code>Enter</code> no diff. A interface é tipo <code>tig</code>/<code>lazygit</code> original.</p></div>
+<div class="el-h3"><h3 data-heading="Exercício prático" id="exercício-prático-1"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Exercício prático<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#exercício-prático-1" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-pre"><pre><code>1. &lt;leader>gs          -> veja status
+    j/k navega, s stage, cc commit, :wq sai
+
+2. &lt;leader>gd          -> diff vertical
+    ]c / [c             -> navegue entre hunks
+
+3. &lt;leader>gb          -> blame
+    Enter em linha      -> veja commit completo
+
+4. :G rebase -i HEAD~5 -> rebase interativo
+    r = reword, e = edit, s = squash, d = drop
+
+5. &lt;leader>gg          -> lazygit visual
+    space = stage, c = commit, setas navegam
+</code></pre></div>
+<div class="el-hr"><hr/></div>
+<div class="el-h2"><h2 data-heading="Fase 3 - LSP, YAML e K8s" id="fase-3---lsp-yaml-e-k8s"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Fase 3 - LSP, YAML e K8s<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#fase-3---lsp-yaml-e-k8s" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2></div>
+<div class="el-p"><p><strong>Objetivo:</strong> autocomplete, diagnóstico e formatação para YAML K8s.</p></div>
+<div class="el-h3"><h3 data-heading="LSP básico" id="lsp-básico"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>LSP básico<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#lsp-básico" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Comando</th><th>Ação</th></tr></thead><tbody><tr><td><code>gd</code></td><td>Go to Definition</td></tr><tr><td><code>K</code></td><td>Hover (documentação do campo)</td></tr><tr><td><code>&lt;space>ca</code></td><td>Code Actions</td></tr><tr><td><code>&lt;space>rn</code></td><td>Rename</td></tr><tr><td><code>]d</code> / <code>[d</code></td><td>Navega entre diagnósticos</td></tr><tr><td><code>&lt;space>le</code></td><td>Lista diagnósticos (trouble.nvim)</td></tr></tbody></table></div></div>
+<div class="el-h3"><h3 data-heading="YAML + autocomplete K8s" id="yaml--autocomplete-k8s"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>YAML + autocomplete K8s<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#yaml--autocomplete-k8s" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-p"><p>O LSP (<code>jsonls</code> + SchemaStore.org) já entende schemas K8s:</p></div>
+<div class="el-ul"><ul class="has-list-bullet">
+<li><span class="list-bullet"></span><code>Deployment</code> + Enter -> autocomplete sugere <code>apps/v1</code></li>
+<li><span class="list-bullet"></span><code>kind:</code> -> sugere tipos</li>
+<li><span class="list-bullet"></span>Campos específicos (<code>replicas</code>, <code>containers</code>, <code>selector</code>) têm autocomplete</li>
+</ul></div>
+<div class="el-h3"><h3 data-heading="Telescope search" id="telescope-search"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Telescope search<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#telescope-search" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Atalho</th><th>Uso</th></tr></thead><tbody><tr><td><code>&lt;space>ff</code></td><td>Buscar <code>deployment-prod.yaml</code></td></tr><tr><td><code>&lt;space>sg</code></td><td>Buscar <code>ClusterIssuer</code> em todo repo</td></tr><tr><td><code>&lt;space>sw</code></td><td>Palavra sob cursor em todos arquivos</td></tr><tr><td><code>&lt;space>fp</code></td><td>Buscar arquivos de plugins</td></tr></tbody></table></div></div>
+<div class="el-h3"><h3 data-heading="Exercício prático" id="exercício-prático-2"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Exercício prático<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#exercício-prático-2" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-pre"><pre><code>1. Abra um deployment.yaml
+   kind: -> autocomplete com apiVersion
+   K sobre replicas -> documentação
+   gd em referência -> vai para definição
+
+2. &lt;space>sg -> digite &quot;Ingress&quot; -> Enter
+
+3. &lt;space>le -> veja diagnósticos
+   ]d / [d   -> navegue entre problemas
+</code></pre></div>
+<div class="el-h3"><h3 data-heading="Formatação (auto-format está desligado)" id="formatação-auto-format-está-desligado"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Formatação (auto-format está desligado)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#formatação-auto-format-está-desligado" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-p"><p>O LazyVim formata no save por padrão, mas na nossa config o <strong>auto-format foi
+desligado</strong> (<code>vim.g.autoformat = false</code>). A formatação é manual, quando você quiser:</p></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Atalho</th><th>Ação</th></tr></thead><tbody><tr><td><code>&lt;leader>cf</code></td><td>Formatar buffer/linha atual</td></tr><tr><td><code>&lt;space>cF</code></td><td>Formatar languages injetadas</td></tr><tr><td><code>&lt;leader>uf</code></td><td>Toggle auto-format global (save)</td></tr><tr><td><code>&lt;leader>uF</code></td><td>Toggle auto-format só deste buffer</td></tr><tr><td><code>:LazyFormat</code></td><td>Formatar buffer manualmente</td></tr><tr><td><code>:LazyFormatInfo</code></td><td>Ver formatadores ativos e status</td></tr></tbody></table></div></div>
+<div class="el-p"><p>Formatadores configurados no conform: <code>stylua</code> (lua), <code>shfmt</code> (bash/sh/zsh),
+<code>terraform_fmt</code> (terraform/hcl), <code>ruff_format</code> e <code>ruff_organize_imports</code> (python),
+<code>prettier</code> e <code>yamlfmt</code> (json/yaml), e para markdown <code>prettier</code>, <code>markdownlint-cli2</code>
+e <code>markdown-toc</code>. O <code>nvim-lint</code> usa <code>hadolint</code> (dockerfile), <code>markdownlint-cli2</code>
+(markdown), <code>tflint</code> (terraform) e <code>yamllint</code> (yaml).</p></div>
+<div class="el-hr"><hr/></div>
+<div class="el-h2"><h2 data-heading="Fase 4 - Markdown + Obsidian" id="fase-4---markdown--obsidian"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Fase 4 - Markdown + Obsidian<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#fase-4---markdown--obsidian" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2></div>
+<div class="el-p"><p><strong>Objetivo:</strong> escrever documentação técnica, runbooks e notas.</p></div>
+<div class="el-h3"><h3 data-heading="Obsidian.nvim" id="obsidiannvim"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Obsidian.nvim<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#obsidiannvim" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-p"><p>O workspace é configurado em <code>lua/config/local.lua</code> (<code>obsidian_work_path</code>), com
+fallback para o meu vault pessoal em <code>~/Documents/obsidian/personal/</code>.</p></div>
+<div class="el-p"><p>Os comandos ficam no grupo <code>&lt;leader>o</code>:</p></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Atalho</th><th>Ação</th></tr></thead><tbody><tr><td><code>&lt;leader>o</code></td><td>Menu do Obsidian</td></tr><tr><td><code>&lt;leader>od</code></td><td>Nota de hoje</td></tr><tr><td><code>&lt;leader>oy</code></td><td>Nota de ontem</td></tr><tr><td><code>&lt;leader>om</code></td><td>Nota de amanhã</td></tr><tr><td><code>&lt;leader>oa</code></td><td>Dailies dos últimos 30 dias</td></tr><tr><td><code>&lt;leader>ob</code></td><td>Backlinks</td></tr><tr><td><code>&lt;leader>oc</code></td><td>Table of contents</td></tr><tr><td><code>&lt;leader>og</code></td><td>Tags</td></tr><tr><td><code>&lt;leader>oq</code></td><td>Quick switch</td></tr><tr><td><code>&lt;leader>os</code></td><td>Buscar notas</td></tr><tr><td><code>&lt;leader>or</code></td><td>Renomear nota</td></tr><tr><td><code>&lt;leader>on</code></td><td>Nova nota a partir de template</td></tr><tr><td><code>&lt;leader>ot</code></td><td>Template</td></tr><tr><td><code>&lt;leader>ow</code></td><td>Workspace</td></tr><tr><td><code>&lt;leader>oi</code></td><td>Inserir data <code>YYYY-MM-DD</code> no cursor</td></tr><tr><td><code>&lt;leader>ol</code></td><td>Inserir link da daily no formato de wikilink</td></tr><tr><td><code>&lt;leader>oh</code></td><td>Inserir hora <code>HH:MM</code></td></tr></tbody></table></div></div>
+<div class="el-p"><p>Em markdown, o spell check fica ligado em português e inglês
+(<code>spelllang = { &quot;pt&quot;, &quot;en&quot; }</code>). O <code>render-markdown.nvim</code> renderiza negrito,
+itálico e código inline visualmente, e o <code>marksman</code> ajuda com links e headings.</p></div>
+<div class="el-h3"><h3 data-heading="Markdown - entendendo os sinais e avisos" id="markdown---entendendo-os-sinais-e-avisos"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Markdown - entendendo os sinais e avisos<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#markdown---entendendo-os-sinais-e-avisos" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-p"><p>Três coisas diferentes aparecem ao mesmo tempo:</p></div>
+<div class="el-ul"><ul class="has-list-bullet">
+<li><span class="list-bullet"></span><strong>Spell check</strong> - palavras erradas aparecem sublinhadas (vermelho/ondulado).
+<code>]s</code>/<code>[s</code> navega, <code>z=</code> vê sugestões, <code>zg</code> adiciona ao dicionário, <code>zug</code> desfaz.</li>
+<li><span class="list-bullet"></span><strong>Diagnósticos do LSP (marksman)</strong> - links quebrados, avisos de formatação.
+<code>]d</code>/<code>[d</code> navega, <code>&lt;space>le</code> lista todos, <code>&lt;space>cd</code> ou <code>K</code> mostra detalhes.</li>
+<li><span class="list-bullet"></span><strong>Caracteres invisíveis (<code>list</code>)</strong> - <code>·</code> para espaços, <code>$</code> para fim de linha.
+Desligue com <code>:set nolist</code>.</li>
+</ul></div>
+<div class="el-p"><p><strong>Renderização inline</strong> - o negrito/itálico/código aparecem visuais no markdown
+graças ao <code>render-markdown.nvim</code>. Para ver o raw: <code>:set conceallevel=0</code>.
+Toggle com <code>&lt;space>um</code>.</p></div>
+<div class="el-h3"><h3 data-heading="Markdown" id="markdown"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Markdown<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#markdown" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-pre"><pre><code># Título          -> cabeçalho h1
+## Subtítulo      -> h2
+- item            -> lista
+**bold** *itálico* -> formatação
+`code`            -> código inline
+```yaml           -> bloco de código
+[título](url)     -> link
+</code></pre></div>
+<div class="el-p"><p>Snippets: <code>code</code> + Tab -> bloco de código; <code>table</code> + Tab -> tabela.</p></div>
+<div class="el-h3"><h3 data-heading="Exercício prático" id="exercício-prático-3"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Exercício prático<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#exercício-prático-3" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-pre"><pre><code>1. &lt;space>od            -> daily note de hoje
+   ## Runbook: Incidente X
+
+2. &lt;space>on            -> cria uma nota a partir de template
+   :Obsidian search &quot;deployment&quot;
+
+3. ```yaml              -> bloco de código
+   apiVersion: apps/v1
+   kind: Deployment
+</code></pre></div>
+<div class="el-hr"><hr/></div>
+<div class="el-h2"><h2 data-heading="Fase 5 - Macros e snippets" id="fase-5---macros-e-snippets"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Fase 5 - Macros e snippets<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#fase-5---macros-e-snippets" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2></div>
+<div class="el-p"><p><strong>Objetivo:</strong> automatizar tarefas repetitivas.</p></div>
+<div class="el-h3"><h3 data-heading="Macros na prática" id="macros-na-prática"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Macros na prática<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#macros-na-prática" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+<div class="el-p"><p>Exemplo: adicionar <code>env:</code> em containers de um YAML multi-deployment.</p></div>
+<div class="el-pre"><pre><code>qa                          -> gravar
+/containers                 -> buscar
+j                           -> descer
+oenv:                       -> nova linha com env:
+Esc                         -> volta ao normal
+q                           -> parar
+10@a                        -> executar 10 vezes
+</code></pre></div>
+<div class="el-h3"><h3 data-heading="Snippets (friendly-snippets + LuaSnip)" id="snippets-friendly-snippets--luasnip"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Snippets (friendly-snippets + LuaSnip)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#snippets-friendly-snippets--luasnip" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Trigger</th><th>Expande para</th></tr></thead><tbody><tr><td><code>deploy</code> + Tab</td><td>Esqueleto de Deployment YAML</td></tr><tr><td><code>svc</code> + Tab</td><td>Esqueleto de Service</td></tr><tr><td><code>ing</code> + Tab</td><td>Esqueleto de Ingress</td></tr><tr><td><code>cm</code> + Tab</td><td>Esqueleto de ConfigMap</td></tr><tr><td><code>code</code> + Tab</td><td>Bloco de código Markdown</td></tr><tr><td><code>table</code> + Tab</td><td>Tabela Markdown</td></tr></tbody></table></div></div>
+<div class="el-blockquote"><blockquote>
+<p><code>:Inspect</code> mostra quais snippets estão disponíveis no contexto atual.</p>
+</blockquote></div>
+<div class="el-hr"><hr/></div>
+<div class="el-h2"><h2 data-heading="Fase 6 - Plugins" id="fase-6---plugins"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Fase 6 - Plugins<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#fase-6---plugins" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2></div>
+<div class="el-p"><p>Espaço vivo para registrar plugins que for testando e adotando.</p></div>
+<div class="el-h3"><h3 data-heading="Instalados" id="instalados"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Instalados<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#instalados" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Plugin</th><th>Pra quê</th></tr></thead><tbody><tr><td><a href="https://github.com/LazyVim/LazyVim" class="external external-link">LazyVim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Distribuição base do Neovim, com lazy.nvim e extras (mini-surround, neo-tree, markdown)</td></tr><tr><td><a href="https://github.com/folke/snacks.nvim" class="external external-link">Snacks.nvim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Dashboard, pickers, terminal, notifier, lazygit, zen, scratchpad e renomear arquivo</td></tr><tr><td><a href="https://github.com/lewis6991/gitsigns.nvim" class="external external-link">gitsigns.nvim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Hunk changes na gutter, stage/undo/reset e blame</td></tr><tr><td><a href="https://github.com/tpope/vim-fugitive" class="external external-link">vim-fugitive<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Git completo dentro do editor (status, diff, blame, log, commit, rebase, push/pull)</td></tr><tr><td><a href="https://github.com/stevearc/conform.nvim" class="external external-link">conform.nvim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Formatação manual com <code>stylua</code>, <code>shfmt</code>, <code>terraform_fmt</code>, <code>ruff</code>, <code>prettier</code>, <code>yamlfmt</code></td></tr><tr><td><a href="https://github.com/mfussenegger/nvim-lint" class="external external-link">nvim-lint<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Linting com <code>hadolint</code>, <code>markdownlint-cli2</code>, <code>tflint</code> e <code>yamllint</code></td></tr><tr><td><a href="https://github.com/neovim/nvim-lspconfig" class="external external-link">nvim-lspconfig<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Clientes LSP (<code>yamlls</code>, <code>jsonls</code>, <code>marksman</code>, <code>terraformls</code>, <code>lua_ls</code>, <code>pyright</code> etc.)</td></tr><tr><td><a href="https://github.com/mason-org/mason.nvim" class="external external-link">mason.nvim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Instalação automática de LSPs, linters e formatadores</td></tr><tr><td><a href="https://github.com/saghen/blink.cmp" class="external external-link">blink.cmp<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Autocomplete com menu de sugestões e fonte de keywords</td></tr><tr><td><a href="https://github.com/folke/which-key.nvim" class="external external-link">which-key.nvim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Paleta de atalhos e descrições dos grupos</td></tr><tr><td><a href="https://github.com/Wansmer/treesj" class="external external-link">treesj<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Join/split de objetos JSON/YAML</td></tr><tr><td><a href="https://github.com/obsidian-nvim/obsidian.nvim" class="external external-link">obsidian.nvim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Vault do Obsidian, daily notes, templates, links e busca</td></tr><tr><td><a href="https://github.com/christoomey/vim-tmux-navigator" class="external external-link">vim-tmux-navigator<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Navegação integrada entre janelas do Neovim e painéis do tmux com <code>Ctrl+h/j/k/l</code></td></tr><tr><td><a href="https://github.com/MeanderingProgrammer/render-markdown.nvim" class="external external-link">render-markdown.nvim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Renderização inline do markdown</td></tr><tr><td><a href="https://github.com/nvim-treesitter/nvim-treesitter" class="external external-link">nvim-treesitter<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Parsing sintático e destaque de linguagens (YAML, Lua, Go, Terraform, Helm etc.)</td></tr><tr><td><a href="https://github.com/towolf/vim-helm" class="external external-link">vim-helm<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> e <a href="https://github.com/hashivim/vim-terraform" class="external external-link">vim-terraform<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Suporte a templates Helm e arquivos Terraform/HCL</td></tr><tr><td><a href="https://github.com/jfryy/keytrail.nvim" class="external external-link">keytrail.nvim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Mostra os atalhos sendo digitados durante o aprendizado</td></tr><tr><td><a href="https://github.com/Bekaboo/deadcolumn.nvim" class="external external-link">deadcolumn.nvim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Mostra a linha de limite de coluna de forma dinâmica</td></tr><tr><td><a href="https://github.com/NMAC427/guess-indent.nvim" class="external external-link">guess-indent.nvim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Detecta automaticamente a indentação do arquivo</td></tr><tr><td><a href="https://github.com/nvim-zh/colorful-winsep.nvim" class="external external-link">colorful-winsep.nvim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Separador colorido entre splits</td></tr><tr><td><a href="https://github.com/ribru17/bamboo.nvim" class="external external-link">bamboo<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>, <a href="https://github.com/catppuccin/nvim" class="external external-link">catppuccin<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>, <a href="https://github.com/folke/tokyonight.nvim" class="external external-link">tokyonight<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a> e outros</td><td>Temas disponíveis para o Omarchy aplicar por hot-reload</td></tr><tr><td><a href="https://github.com/rodolfolabiapari/dotfiles/blob/master/nvim/.config/nvim/lua/plugins/theme.lua" class="external external-link">auto-theme/symlink Omarchy<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Tema ativo vem do symlink do Omarchy; fallback para Tokyo Night</td></tr></tbody></table></div></div>
+<div class="el-p"><p>O <code>remote_clipboard.lua</code> também integra o clipboard com <code>pbcopy</code>/<code>wl-copy</code>/<code>xclip</code> e OSC 52, então copiar e colar funcionam em sessões locais, tmux e SSH.</p></div>
+<div class="el-blockquote"><blockquote>
+<p>O <code>options.lua</code> liga <code>relativenumber</code>, <code>wrap</code>, <code>linebreak</code>, indentação de 2
+espaços, <code>textwidth</code> e <code>colorcolumn</code> em 120, <code>scrolloff</code> 10, <code>list</code> para
+caracteres invisíveis, spell pt+en em markdown/gitcommit e mantém
+<code>autoformat = false</code>. O <code>keymaps.lua</code> adiciona <code>&lt;leader>oi/ol/oh</code> para
+inserir data, link de daily e hora, <code>&lt;leader>jt/js/jj</code> para TreeSJ e
+<code>&lt;leader>cf</code> para formatar manualmente.</p>
+</blockquote></div>
+<div class="el-h3"><h3 data-heading="Para testar" id="para-testar"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Para testar<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#para-testar" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="el-table"><div class="table-container"><table><thead><tr><th>Plugin</th><th>Pra quê</th><th>Status</th></tr></thead><tbody><tr><td><a href="https://github.com/ThePrimeagen/harpoon" class="external external-link">harpoon<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Marca arquivos para acesso rápido</td><td>Pendente</td></tr><tr><td><a href="https://github.com/mbbill/undotree" class="external external-link">undotree<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Visualiza histórico de alterações (árvore de undo)</td><td>Pendente</td></tr><tr><td><a href="https://github.com/sindrets/diffview.nvim" class="external external-link">diffview.nvim<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Diff visual entre branches/commits</td><td>Pendente</td></tr><tr><td><a href="https://github.com/NeogitOrg/neogit" class="external external-link">neogit<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></td><td>Interface git tipo lazygit dentro do nvim</td><td>Pendente</td></tr></tbody></table></div></div>
+<div class="el-hr"><hr/></div>
+<div class="el-h2"><h2 data-heading="Próximos passos" id="próximos-passos"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Próximos passos<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#próximos-passos" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2></div>
+<div class="el-p"><p>Conforme for evoluindo, este guia pode crescer com:</p></div>
+<div class="el-ul"><ul class="has-list-bullet">
+<li><span class="list-bullet"></span>Mais plugins com exemplos de uso real</li>
+<li><span class="list-bullet"></span>Workflows específicos de SRE (kubectl dentro do nvim, edição de ConfigMaps remotos)</li>
+<li><span class="list-bullet"></span>Configurações customizadas no <code>options.lua</code></li>
+<li><span class="list-bullet"></span>Novos atalhos personalizados no which-key</li>
+<li><span class="list-bullet"></span>Ajustes na integração com o tmux e o Obsidian</li>
+</ul></div>
+<div class="el-p"><p>Volte sempre à <a href="../ferramentas/neovim" class="internal internal-link alias" data-slug="ferramentas/neovim">Referência Rápida</a> para consultar comandos avulsos.</p></div>
+<div class="el-h2"><h2 data-heading="Veja também" id="veja-também"><span class="heading-collapse-indicator collapse-indicator collapse-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Veja também<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#veja-também" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2></div>
+<div class="el-ul"><ul class="has-list-bullet">
+<li><span class="list-bullet"></span><a href="../ferramentas/neovim" class="internal internal-link alias" data-slug="ferramentas/neovim">Referência Rápida</a></li>
+<li><span class="list-bullet"></span><a href="../ferramentas/obsidian" class="internal internal-link" data-slug="ferramentas/obsidian">Obsidian</a></li>
+<li><span class="list-bullet"></span><a href="../ferramentas/vim-fugitive" class="internal internal-link" data-slug="ferramentas/vim-fugitive">vim-fugitive</a></li>
+<li><span class="list-bullet"></span><a href="../ferramentas/tmux" class="internal internal-link" data-slug="ferramentas/tmux">Tmux</a></li>
+<li><span class="list-bullet"></span><a href="../ferramentas/projeto-kickstart.nvim" class="internal internal-link alias" data-slug="ferramentas/projeto-kickstart.nvim">Kickstart.nvim</a></li>
+<li><span class="list-bullet"></span><a href="../ferramentas/gnu-stow---gerenciamento-de-dotfiles" class="internal internal-link alias" data-slug="ferramentas/gnu-stow---gerenciamento-de-dotfiles">Stow Dotfiles</a></li>
+</ul></div></div></article><hr/><div class="page-footer"><div class="recent-notes" data-quartz-plugin="recent-notes" data-quartz-component="RecentNotes"><h3>Recentes</h3><ul class="recent-ul"><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../busca" class="internal">Busca</a></h3></div><p class="meta"><time datetime="2026-12-18T00:00:00.000Z">18 de dez. de 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../mapa-do-jardim" class="internal">Mapa do jardim</a></h3></div><p class="meta"><time datetime="2026-12-18T00:00:00.000Z">18 de dez. de 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../now" class="internal">Agora</a></h3></div><p class="meta"><time datetime="2026-12-18T00:00:00.000Z">18 de dez. de 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../ferramentas/gitlab" class="internal">Gitlab</a></h3></div><p class="meta"><time datetime="2026-12-18T00:00:00.000Z">18 de dez. de 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../sobre/como-este-jardim-cresce" class="internal">Como Este Jardim Cresce</a></h3></div><p class="meta"><time datetime="2026-12-18T00:00:00.000Z">18 de dez. de 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../sobre/como-uso-ia-aqui" class="internal">Como Uso IA Aqui</a></h3></div><p class="meta"><time datetime="2026-12-18T00:00:00.000Z">18 de dez. de 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../sobre/mudanças-do-site" class="internal">Mudanças do Site</a></h3></div><p class="meta"><time datetime="2026-12-18T00:00:00.000Z">18 de dez. de 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../ensaios/hipoglicêmico" class="internal">Hipoglicêmico</a></h3></div><p class="meta"><time datetime="2026-12-17T00:00:00.000Z">17 de dez. de 2026</time></p></div></li></ul></div></div></main><aside class="right sidebar" data-sidebar-mode="fit"><div class="toc" data-quartz-plugin="table-of-contents" data-quartz-component="TableOfContents"><button type="button" class="toc-header" aria-controls="toc-list-0" aria-expanded="true"><h3>Sumário</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul class="toc-content overflow" id="toc-list-0"><li class="depth-0"><a href="#fase-0---fundação-conheça-seu-ambiente" data-for="fase-0---fundação-conheça-seu-ambiente">Fase 0 - fundação: conheça seu ambiente</a></li><li class="depth-1"><a href="#estrutura-do-projeto" data-for="estrutura-do-projeto">Estrutura do projeto</a></li><li class="depth-1"><a href="#which-key---seu-melhor-amigo" data-for="which-key---seu-melhor-amigo">Which-key - seu melhor amigo</a></li><li class="depth-1"><a href="#prática" data-for="prática">Prática</a></li><li class="depth-0"><a href="#fase-1---locomoção-e-edição-de-texto" data-for="fase-1---locomoção-e-edição-de-texto">Fase 1 - locomoção e edição de texto</a></li><li class="depth-1"><a href="#movimento-básico" data-for="movimento-básico">Movimento básico</a></li><li class="depth-1"><a href="#text-objects---crítico-para-yaml" data-for="text-objects---crítico-para-yaml">Text objects - crítico para YAML</a></li><li class="depth-1"><a href="#busca-e-replace" data-for="busca-e-replace">Busca e replace</a></li><li class="depth-1"><a href="#macros" data-for="macros">Macros</a></li><li class="depth-1"><a href="#ponto-" data-for="ponto-">Ponto (.)</a></li><li class="depth-1"><a href="#exercício-prático" data-for="exercício-prático">Exercício prático</a></li><li class="depth-0"><a href="#fase-2---git-dentro-do-neovim" data-for="fase-2---git-dentro-do-neovim">Fase 2 - Git dentro do Neovim</a></li><li class="depth-1"><a href="#gitsigns-sinais-na-gutter" data-for="gitsigns-sinais-na-gutter">Gitsigns (sinais na gutter)</a></li><li class="depth-1"><a href="#fugitive-git-completo" data-for="fugitive-git-completo">Fugitive (git completo)</a></li><li class="depth-1"><a href="#snacks-picker-e-lazygit" data-for="snacks-picker-e-lazygit">Snacks picker e Lazygit</a></li><li class="depth-1"><a href="#fluxo-completo-diff---stage---commit---rebase" data-for="fluxo-completo-diff---stage---commit---rebase">Fluxo completo: diff -> stage -> commit -> rebase</a></li><li class="depth-1"><a href="#exercício-prático-1" data-for="exercício-prático-1">Exercício prático</a></li><li class="depth-0"><a href="#fase-3---lsp-yaml-e-k8s" data-for="fase-3---lsp-yaml-e-k8s">Fase 3 - LSP, YAML e K8s</a></li><li class="depth-1"><a href="#lsp-básico" data-for="lsp-básico">LSP básico</a></li><li class="depth-1"><a href="#yaml--autocomplete-k8s" data-for="yaml--autocomplete-k8s">YAML + autocomplete K8s</a></li><li class="depth-1"><a href="#telescope-search" data-for="telescope-search">Telescope search</a></li><li class="depth-1"><a href="#exercício-prático-2" data-for="exercício-prático-2">Exercício prático</a></li><li class="depth-1"><a href="#formatação-auto-format-está-desligado" data-for="formatação-auto-format-está-desligado">Formatação (auto-format está desligado)</a></li><li class="depth-0"><a href="#fase-4---markdown--obsidian" data-for="fase-4---markdown--obsidian">Fase 4 - Markdown + Obsidian</a></li><li class="depth-1"><a href="#obsidiannvim" data-for="obsidiannvim">Obsidian.nvim</a></li><li class="depth-1"><a href="#markdown---entendendo-os-sinais-e-avisos" data-for="markdown---entendendo-os-sinais-e-avisos">Markdown - entendendo os sinais e avisos</a></li><li class="depth-1"><a href="#markdown" data-for="markdown">Markdown</a></li><li class="depth-1"><a href="#exercício-prático-3" data-for="exercício-prático-3">Exercício prático</a></li><li class="depth-0"><a href="#fase-5---macros-e-snippets" data-for="fase-5---macros-e-snippets">Fase 5 - Macros e snippets</a></li><li class="depth-1"><a href="#macros-na-prática" data-for="macros-na-prática">Macros na prática</a></li><li class="depth-1"><a href="#snippets-friendly-snippets--luasnip" data-for="snippets-friendly-snippets--luasnip">Snippets (friendly-snippets + LuaSnip)</a></li><li class="depth-0"><a href="#fase-6---plugins" data-for="fase-6---plugins">Fase 6 - Plugins</a></li><li class="depth-1"><a href="#instalados" data-for="instalados">Instalados</a></li><li class="depth-1"><a href="#para-testar" data-for="para-testar">Para testar</a></li><li class="depth-0"><a href="#próximos-passos" data-for="próximos-passos">Próximos passos</a></li><li class="depth-0"><a href="#veja-também" data-for="veja-também">Veja também</a></li><li class="overflow-end"></li></ul></div><div class="backlinks" data-quartz-plugin="backlinks" data-quartz-component="Backlinks"><h3>Backlinks</h3><ul id="backlinks-list-0" class="overflow"><li><a href="../mapa-do-jardim" class="internal">Mapa do jardim</a></li><li><a href="../ferramentas/contato-de-segurança-com-gpg" class="internal">Contato de Segurança com GPG</a></li><li><a href="../ferramentas/neovim" class="internal">Neovim</a></li><li><a href="../ferramentas/obsidian" class="internal">Obsidian</a></li><li><a href="../ferramentas/projeto-kickstart.nvim" class="internal">Projeto Kickstart.nvim</a></li><li><a href="../ferramentas/tmux" class="internal">Tmux</a></li><li><a href="../ferramentas/vim-fugitive" class="internal">vim-fugitive</a></li><li><a href="../todas-as-notas.base" class="internal">Todas as Notas</a></li><li><a href="../bases/jardim.base" class="internal">Jardim</a></li><li class="overflow-end"></li></ul></div></aside><footer class data-quartz-plugin="footer" data-quartz-component="Footer"><p>Criado com <a href="https://quartz.jzhao.xyz/">Quartz v5.5.0</a> © 2026</p><ul><li><a href="https://github.com/rodolfolabiapari">My Github Page</a></li><li><a href="https://www.last.fm/user/rodolfo_lab">LastFM</a></li><li><a href="https://www.linkedin.com/in/rodolfolabiapari/">LinkedIn</a></li><li><a href="https://www.instagram.com/rodolfo_lab/">Instagram</a></li><li><a href="https://twitter.com/rodolfo_lab">Finado Twitter</a></li><li><a href="http://lattes.cnpq.br/7459046239105308">Lattes</a></li><li><a href="https://open.spotify.com/user/rodolfolabiapari">Spotify Account</a></li><li><a href="https://rodolfolabiapari.github.io/index.xml">RSS</a></li><li><a href="https://github.com/jackyzha0/quartz">Quartz GitHub</a></li></ul></footer></div></div></body><script src="../static/resource-after-b1b2a1d2.js" type="application/javascript" data-persist="true"></script><script src="../static/resource-after-8b336f9a.js" type="application/javascript" data-persist="true"></script><script src="../static/resource-after-839fec2f.js" type="application/javascript" data-persist="true"></script><script src="../static/resource-after-c74fce4e.js" type="module" data-persist="true"></script><script src="../static/resource-after-4d17ca64.js" type="application/javascript" data-persist="true"></script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../postscript-c39ba57c.js" type="module" data-persist="true"></script></html>
