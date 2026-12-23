@@ -1,0 +1,1144 @@
+{
+  "generated_at": "352d297a4f9cc457d815f13f68b661db3efb0788",
+  "source": "graphify",
+  "notes_count": 54,
+  "communities": [
+    {
+      "id": 0,
+      "name": "Git, Vim e fluxo de trabalho",
+      "notes": [
+        {
+          "filePath": "ferramentas/git.md",
+          "title": "git"
+        },
+        {
+          "filePath": "ferramentas/Obsidian.md",
+          "title": "Obsidian"
+        },
+        {
+          "filePath": "ferramentas/Neovim.md",
+          "title": "Neovim"
+        },
+        {
+          "filePath": "ferramentas/Omarchy.md",
+          "title": "Omarchy"
+        },
+        {
+          "filePath": "ferramentas/Tmux.md",
+          "title": "Tmux"
+        },
+        {
+          "filePath": "ferramentas/vim-fugitive.md",
+          "title": "vim-fugitive"
+        },
+        {
+          "filePath": "ferramentas/ISO 8601 no Obsidian.md",
+          "title": "ISO 8601 no Obsidian"
+        },
+        {
+          "filePath": "ferramentas/RFC-2119 - Key words for use in RFCs to Indicate Requirement Levels.md",
+          "title": "RFC-2119 - Key words for use in RFCs to Indicate Requirement Levels"
+        },
+        {
+          "filePath": "ferramentas/Projeto Kickstart.nvim.md",
+          "title": "Projeto Kickstart.nvim"
+        }
+      ],
+      "concepts": [
+        ":G blame",
+        "Backup das notas via Git",
+        "conform.nvim",
+        "Filtro git para vimMode do Obsidian",
+        "Fronteira privado/público por pasta",
+        "git difftool"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Dotfiles, sistema e terminal",
+      "notes": [
+        {
+          "filePath": "ferramentas/Guia de Estudos sobre Neovim.md",
+          "title": "Guia de Estudos sobre Neovim"
+        },
+        {
+          "filePath": "ferramentas/FPGA.md",
+          "title": "FPGA"
+        },
+        {
+          "filePath": "ferramentas/Brew.md",
+          "title": "Brew"
+        },
+        {
+          "filePath": "ferramentas/Catppuccin.md",
+          "title": "Catppuccin"
+        },
+        {
+          "filePath": "ferramentas/Chezmoi.md",
+          "title": "Chezmoi"
+        },
+        {
+          "filePath": "ferramentas/Equipamentos e Dispositivos.md",
+          "title": "Equipamentos e Dispositivos"
+        },
+        {
+          "filePath": "ferramentas/Glob - Padrões de Arquivo para Ls Rm e Rg.md",
+          "title": "Glob - Padrões de Arquivo para Ls Rm e Rg"
+        },
+        {
+          "filePath": "ferramentas/GNU Stow - Gerenciamento de Dotfiles.md",
+          "title": "GNU Stow - Gerenciamento de Dotfiles"
+        }
+      ],
+      "concepts": [
+        "Concorrência em VHDL",
+        "for...generate em VHDL",
+        "LazyVim",
+        "obsidian.nvim",
+        "Sintaxe Glob"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Carreira, certificações e formação",
+      "notes": [
+        {
+          "filePath": "carreira/Certificações.md",
+          "title": "Certificações"
+        },
+        {
+          "filePath": "carreira/Experiências Profissionais.md",
+          "title": "Experiências Profissionais"
+        },
+        {
+          "filePath": "carreira/Pesquisas e Publicações Científicas.md",
+          "title": "Pesquisas e Publicações Científicas"
+        },
+        {
+          "filePath": "carreira/Formação Acadêmica em Ciência da Computação.md",
+          "title": "Formação Acadêmica em Ciência da Computação"
+        }
+      ],
+      "concepts": [
+        "AWS Certified Cloud Practitioner",
+        "Bacharelado em Ciência da Computação (IFMG)",
+        "Certificação em Linguagens de Descrição de Hardware (VHDL, IFMG)",
+        "Componente Analisador de Sinais",
+        "FPGA - Linguagem de Descrição de Hardware (VHDL)",
+        "FPGA Como Acelerador em RISC-V Massivamente Paralelo"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Senhas, GPG e segurança",
+      "notes": [
+        {
+          "filePath": "ferramentas/Gerando Senhas Fortes.md",
+          "title": "Gerando Senhas Fortes"
+        },
+        {
+          "filePath": "ferramentas/Comando Diceware.md",
+          "title": "Comando Diceware"
+        },
+        {
+          "filePath": "ferramentas/Contato de Segurança com GPG.md",
+          "title": "Contato de Segurança com GPG"
+        },
+        {
+          "filePath": "ferramentas/GPG.md",
+          "title": "GPG"
+        }
+      ],
+      "concepts": ["Método Diceware", "pass"]
+    },
+    {
+      "id": 6,
+      "name": "Contato, doações e perfis",
+      "notes": [
+        {
+          "filePath": "sobre/Encontre-me.md",
+          "title": "Encontre-me"
+        },
+        {
+          "filePath": "sobre/Música e Eu.md",
+          "title": "Música e Eu"
+        },
+        {
+          "filePath": "sobre/Doações.md",
+          "title": "Doações"
+        }
+      ],
+      "concepts": [
+        "Bitcoin (Doações)",
+        "Chave PGP/GPG",
+        "Contato de Segurança com GPG",
+        "Flauta Doce e Flauta Transversal",
+        "Médicos Sem Fronteiras",
+        "Perfis Acadêmicos (Lattes, ORCID, UFOP, iMobilis, IBICT)"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Idiomas, viagens e lembranças",
+      "notes": [
+        {
+          "filePath": "sobre/Algumas Conquistas Feitos e Lembranças Inesquecíveis.md",
+          "title": "Algumas Conquistas, Feitos e Lembranças Inesquecíveis"
+        },
+        {
+          "filePath": "sobre/Shows Que Já Fui.md",
+          "title": "Shows Que Já Fui"
+        },
+        {
+          "filePath": "ensaios/Aprendizado de Novos Idiomas.md",
+          "title": "Aprendizado de Novos Idiomas"
+        }
+      ],
+      "concepts": [
+        "Apresentação da Banda DakhaBrakha no Teatro Municipal de Ouro Preto",
+        "Chile: Valparaíso e Edifício Costanera",
+        "Curaçao",
+        "Espanhol",
+        "Falso Amigo extrañar",
+        "Foto com Todos os Integrantes do Sepultura (2015)"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Regex, ripgrep e terminal",
+      "notes": [
+        {
+          "filePath": "ferramentas/REGEX.md",
+          "title": "REGEX"
+        },
+        {
+          "filePath": "ferramentas/Ripgrep Rg.md",
+          "title": "Ripgrep Rg"
+        },
+        {
+          "filePath": "ferramentas/Uso de Cat com Rg e Xargs.md",
+          "title": "Uso de Cat com Rg e Xargs"
+        }
+      ],
+      "concepts": [
+        "Diferenças entre Vim regex e Rust regex",
+        "Engine de regex do Rust",
+        "Flag --vimgrep",
+        "Receita rg -l --null | xargs -0 cp",
+        "Workflow rg + :cfile / quickfix"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "GitLab e Forgejo",
+      "notes": [
+        {
+          "filePath": "ferramentas/Gitlab.md",
+          "title": "Gitlab"
+        },
+        {
+          "filePath": "ferramentas/Erro fatal git upload-pack not our ref no Forgejo.md",
+          "title": "Erro fatal git upload-pack not our ref no Forgejo"
+        }
+      ],
+      "concepts": ["GitLab Container Registry", "Referência master inválida no Forgejo"]
+    },
+    {
+      "id": 3,
+      "name": "IA, LLM e Machine Learning",
+      "notes": [
+        {
+          "filePath": "ensaios/Artificial Intelligence.md",
+          "title": "Artificial Intelligence"
+        },
+        {
+          "filePath": "ensaios/ASD-STE100 Manual de Aviação.md",
+          "title": "ASD-STE100 Manual de Aviação"
+        }
+      ],
+      "concepts": [
+        "AI Simbólica (Clássica)",
+        "ANI / AGI / ASI - Tipos de AI por Capacidade",
+        "Conventional Commits",
+        "Deep Learning",
+        "Foundation Model",
+        "Generative AI"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Jardim digital e publicação",
+      "notes": [
+        {
+          "filePath": "sobre/Como Este Jardim Cresce.md",
+          "title": "Como Este Jardim Cresce"
+        },
+        {
+          "filePath": "sobre/Mudanças do Site.md",
+          "title": "Mudanças do Site"
+        }
+      ],
+      "concepts": [
+        "Digital Garden",
+        "Ensaios são Retratos Compilados",
+        "Grafo do Jardim",
+        "Histórico de Mudanças por Nota",
+        "Markdown Cru, /index.md, /llms.txt, Busca e RSS",
+        "Notas em Movimento"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Leitura, livros e Obsidian",
+      "notes": [
+        {
+          "filePath": "projetos/Projeto de Leitura de Livros.md",
+          "title": "Projeto de Leitura de Livros"
+        },
+        {
+          "filePath": "sobre/This is Gaia.md",
+          "title": "This is Gaia"
+        }
+      ],
+      "concepts": [
+        "Calibre - ebook Manager",
+        "Gaia (Gata)",
+        "Obsidian Book Search Plugin",
+        "Obsidian Bookshelf Plugin",
+        "Paginômetro",
+        "Reading Journey (Histórico de Leitura)"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Projetos open source e ferramentas",
+      "notes": [
+        {
+          "filePath": "projetos/Meus Projetos Open Source.md",
+          "title": "Meus Projetos Open Source"
+        },
+        {
+          "filePath": "sobre/Como Uso IA Aqui.md",
+          "title": "Como Uso IA Aqui"
+        }
+      ],
+      "concepts": [
+        "3des (VHDL)",
+        "ansible-arch",
+        "biblioteca",
+        "CNN-Face_Detector",
+        "dissertacao-mestrado",
+        "dotfiles"
+      ]
+    }
+  ],
+  "related": {
+    "carreira/Certificações.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["Certificação em Linguagens de Descrição de Hardware (VHDL, IFMG)"],
+        "origin": "EXTRACTED",
+        "filePath": "carreira/Pesquisas e Publicações Científicas.md",
+        "title": "Pesquisas e Publicações Científicas"
+      },
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["LinuxPlace - Cloud Architect"],
+        "origin": "EXTRACTED",
+        "filePath": "carreira/Experiências Profissionais.md",
+        "title": "Experiências Profissionais"
+      },
+      {
+        "score": 2,
+        "count": 2,
+        "via": [
+          "Bacharelado em Ciência da Computação (IFMG)",
+          "Certificação em Linguagens de Descrição de Hardware (VHDL, IFMG)"
+        ],
+        "origin": "EXTRACTED",
+        "filePath": "carreira/Formação Acadêmica em Ciência da Computação.md",
+        "title": "Formação Acadêmica em Ciência da Computação"
+      }
+    ],
+    "projetos/Projeto Homelab.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["homelab (repositório Ansible)"],
+        "origin": "MISTA",
+        "filePath": "projetos/Meus Projetos Open Source.md",
+        "title": "Meus Projetos Open Source"
+      }
+    ],
+    "carreira/Pesquisas e Publicações Científicas.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["Certificação em Linguagens de Descrição de Hardware (VHDL, IFMG)"],
+        "origin": "EXTRACTED",
+        "filePath": "carreira/Certificações.md",
+        "title": "Certificações"
+      },
+      {
+        "score": 1.9,
+        "count": 2,
+        "via": [
+          "FPGA - Linguagem de Descrição de Hardware (VHDL)",
+          "Pesquisa em FPGA e Hardware Reconfigurável"
+        ],
+        "origin": "MISTA",
+        "filePath": "carreira/Formação Acadêmica em Ciência da Computação.md",
+        "title": "Formação Acadêmica em Ciência da Computação"
+      }
+    ],
+    "carreira/Experiências Profissionais.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["LinuxPlace - Cloud Architect"],
+        "origin": "EXTRACTED",
+        "filePath": "carreira/Certificações.md",
+        "title": "Certificações"
+      },
+      {
+        "score": 2,
+        "count": 2,
+        "via": [
+          "Flauta Doce e Flauta Transversal",
+          "Prefeitura Municipal de Cláudio - Arquivista e Professor de Flauta Transversal"
+        ],
+        "origin": "EXTRACTED",
+        "filePath": "sobre/Música e Eu.md",
+        "title": "Música e Eu"
+      }
+    ],
+    "carreira/Formação Acadêmica em Ciência da Computação.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": [
+          "Bacharelado em Ciência da Computação (IFMG)",
+          "Certificação em Linguagens de Descrição de Hardware (VHDL, IFMG)"
+        ],
+        "origin": "EXTRACTED",
+        "filePath": "carreira/Certificações.md",
+        "title": "Certificações"
+      },
+      {
+        "score": 1.9,
+        "count": 2,
+        "via": [
+          "FPGA - Linguagem de Descrição de Hardware (VHDL)",
+          "Pesquisa em FPGA e Hardware Reconfigurável"
+        ],
+        "origin": "MISTA",
+        "filePath": "carreira/Pesquisas e Publicações Científicas.md",
+        "title": "Pesquisas e Publicações Científicas"
+      }
+    ],
+    "ensaios/Aprendizado de Novos Idiomas.md": [
+      {
+        "score": 4,
+        "count": 4,
+        "via": [
+          "Espanhol",
+          "Chile: Valparaíso e Edifício Costanera",
+          "Guatemala: Vulcão Acatenango e Vulcão Fuego",
+          "Peru: Cusco e Puno"
+        ],
+        "origin": "EXTRACTED",
+        "filePath": "sobre/Algumas Conquistas Feitos e Lembranças Inesquecíveis.md",
+        "title": "Algumas Conquistas, Feitos e Lembranças Inesquecíveis"
+      }
+    ],
+    "sobre/Algumas Conquistas Feitos e Lembranças Inesquecíveis.md": [
+      {
+        "score": 4,
+        "count": 4,
+        "via": [
+          "Espanhol",
+          "Chile: Valparaíso e Edifício Costanera",
+          "Guatemala: Vulcão Acatenango e Vulcão Fuego",
+          "Peru: Cusco e Puno"
+        ],
+        "origin": "EXTRACTED",
+        "filePath": "ensaios/Aprendizado de Novos Idiomas.md",
+        "title": "Aprendizado de Novos Idiomas"
+      },
+      {
+        "score": 2.8,
+        "count": 3,
+        "via": [
+          "Shows do Sepultura",
+          "Foto com Todos os Integrantes do Sepultura (2015)",
+          "Show DakhaBrakha em Ouro Preto (2016)",
+          "Apresentação da Banda DakhaBrakha no Teatro Municipal de Ouro Preto"
+        ],
+        "origin": "MISTA",
+        "filePath": "sobre/Shows Que Já Fui.md",
+        "title": "Shows Que Já Fui"
+      }
+    ],
+    "ensaios/ASD-STE100 Manual de Aviação.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["Padrão ASD-STE100 (Simplified Technical English)", "LLM (Large Language Models)"],
+        "origin": "EXTRACTED",
+        "filePath": "ensaios/Artificial Intelligence.md",
+        "title": "Artificial Intelligence"
+      }
+    ],
+    "ensaios/Artificial Intelligence.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["Padrão ASD-STE100 (Simplified Technical English)", "LLM (Large Language Models)"],
+        "origin": "EXTRACTED",
+        "filePath": "ensaios/ASD-STE100 Manual de Aviação.md",
+        "title": "ASD-STE100 Manual de Aviação"
+      }
+    ],
+    "sobre/Música e Eu.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": [
+          "Flauta Doce e Flauta Transversal",
+          "Prefeitura Municipal de Cláudio - Arquivista e Professor de Flauta Transversal"
+        ],
+        "origin": "EXTRACTED",
+        "filePath": "carreira/Experiências Profissionais.md",
+        "title": "Experiências Profissionais"
+      }
+    ],
+    "projetos/Projeto de Leitura de Livros.md": [
+      {
+        "score": 1,
+        "count": 1,
+        "via": ["Obsidian"],
+        "origin": "EXTRACTED",
+        "filePath": "ensaios/Obsidian e a Ontologia.md",
+        "title": "Obsidian e a Ontologia"
+      },
+      {
+        "score": 0.6,
+        "count": 1,
+        "via": ["Sementes (Links para Notas Inexistentes)"],
+        "origin": "INFERRED",
+        "filePath": "sobre/Como Este Jardim Cresce.md",
+        "title": "Como Este Jardim Cresce"
+      }
+    ],
+    "ensaios/Hipoglicêmico.md": [
+      {
+        "score": 1.7,
+        "count": 2,
+        "via": ["Hipoglicemia", "Tricotilomania (Transtorno)"],
+        "origin": "MISTA",
+        "filePath": "sobre/Tricotilomania.md",
+        "title": "Tricotilomania"
+      }
+    ],
+    "sobre/Doações.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["Contato de Segurança com GPG"],
+        "origin": "EXTRACTED",
+        "filePath": "sobre/Encontre-me.md",
+        "title": "Encontre-me"
+      }
+    ],
+    "sobre/Tricotilomania.md": [
+      {
+        "score": 1.7,
+        "count": 2,
+        "via": ["Hipoglicemia", "Tricotilomania (Transtorno)"],
+        "origin": "MISTA",
+        "filePath": "ensaios/Hipoglicêmico.md",
+        "title": "Hipoglicêmico"
+      }
+    ],
+    "ensaios/Obsidian e a Ontologia.md": [
+      {
+        "score": 1,
+        "count": 1,
+        "via": ["Obsidian"],
+        "origin": "EXTRACTED",
+        "filePath": "projetos/Projeto de Leitura de Livros.md",
+        "title": "Projeto de Leitura de Livros"
+      }
+    ],
+    "ferramentas/Equipamentos e Dispositivos.md": [
+      {
+        "score": 1,
+        "count": 1,
+        "via": ["Concorrência em VHDL"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/FPGA.md",
+        "title": "FPGA"
+      }
+    ],
+    "ferramentas/Comando Diceware.md": [
+      {
+        "score": 0.9,
+        "count": 1,
+        "via": ["Método Diceware"],
+        "origin": "INFERRED",
+        "filePath": "ferramentas/Gerando Senhas Fortes.md",
+        "title": "Gerando Senhas Fortes"
+      }
+    ],
+    "ferramentas/GPG.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["pass", "Método Diceware"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Gerando Senhas Fortes.md",
+        "title": "Gerando Senhas Fortes"
+      }
+    ],
+    "ferramentas/FPGA.md": [
+      {
+        "score": 1,
+        "count": 1,
+        "via": ["Concorrência em VHDL"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Equipamentos e Dispositivos.md",
+        "title": "Equipamentos e Dispositivos"
+      }
+    ],
+    "ferramentas/Gerando Senhas Fortes.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["pass", "Método Diceware"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/GPG.md",
+        "title": "GPG"
+      },
+      {
+        "score": 0.9,
+        "count": 1,
+        "via": ["Método Diceware"],
+        "origin": "INFERRED",
+        "filePath": "ferramentas/Comando Diceware.md",
+        "title": "Comando Diceware"
+      }
+    ],
+    "ferramentas/Obsidian.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["Filtro git para vimMode do Obsidian", "Backup das notas via Git"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/git.md",
+        "title": "git"
+      },
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["obsidian.nvim", "Integração Obsidian-Neovim"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Neovim.md",
+        "title": "Neovim"
+      },
+      {
+        "score": 1,
+        "count": 1,
+        "via": ["Painéis flutuantes do Tmux"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Tmux.md",
+        "title": "Tmux"
+      }
+    ],
+    "ferramentas/git.md": [
+      {
+        "score": 3,
+        "count": 3,
+        "via": ["git difftool", "Resolução de conflitos (rebase e merge)"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Neovim.md",
+        "title": "Neovim"
+      },
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["Filtro git para vimMode do Obsidian", "Backup das notas via Git"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Obsidian.md",
+        "title": "Obsidian"
+      },
+      {
+        "score": 1,
+        "count": 1,
+        "via": ["Ricing do Omarchy"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Omarchy.md",
+        "title": "Omarchy"
+      },
+      {
+        "score": 0.7,
+        "count": 1,
+        "via": ["git stash", "tmux-resurrect / tmux-continuum"],
+        "origin": "INFERRED",
+        "filePath": "ferramentas/Tmux.md",
+        "title": "Tmux"
+      }
+    ],
+    "ferramentas/vim-fugitive.md": [
+      {
+        "score": 1.8,
+        "count": 2,
+        "via": ["Janela quickfix", "Janela :G status"],
+        "origin": "MISTA",
+        "filePath": "ferramentas/Neovim.md",
+        "title": "Neovim"
+      }
+    ],
+    "ferramentas/Neovim.md": [
+      {
+        "score": 3,
+        "count": 3,
+        "via": ["git difftool", "Resolução de conflitos (rebase e merge)"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/git.md",
+        "title": "git"
+      },
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["obsidian.nvim", "Integração Obsidian-Neovim"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Obsidian.md",
+        "title": "Obsidian"
+      },
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["vim-tmux-navigator"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Tmux.md",
+        "title": "Tmux"
+      },
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["Workflow rg + :cfile / quickfix", "Janela quickfix", "Flag --vimgrep"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Ripgrep Rg.md",
+        "title": "Ripgrep Rg"
+      },
+      {
+        "score": 1.8,
+        "count": 2,
+        "via": ["Janela quickfix", "Janela :G status"],
+        "origin": "MISTA",
+        "filePath": "ferramentas/vim-fugitive.md",
+        "title": "vim-fugitive"
+      }
+    ],
+    "ferramentas/Tmux.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["vim-tmux-navigator"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Neovim.md",
+        "title": "Neovim"
+      },
+      {
+        "score": 1.7,
+        "count": 2,
+        "via": ["Hyprland", "Sessão, janela e painel"],
+        "origin": "MISTA",
+        "filePath": "ferramentas/Omarchy.md",
+        "title": "Omarchy"
+      },
+      {
+        "score": 1,
+        "count": 1,
+        "via": ["Painéis flutuantes do Tmux"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Obsidian.md",
+        "title": "Obsidian"
+      },
+      {
+        "score": 0.7,
+        "count": 1,
+        "via": ["git stash", "tmux-resurrect / tmux-continuum"],
+        "origin": "INFERRED",
+        "filePath": "ferramentas/git.md",
+        "title": "git"
+      }
+    ],
+    "ferramentas/Omarchy.md": [
+      {
+        "score": 1.7,
+        "count": 2,
+        "via": ["Hyprland", "Sessão, janela e painel"],
+        "origin": "MISTA",
+        "filePath": "ferramentas/Tmux.md",
+        "title": "Tmux"
+      },
+      {
+        "score": 1,
+        "count": 1,
+        "via": ["Ricing do Omarchy"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/git.md",
+        "title": "git"
+      }
+    ],
+    "ferramentas/REGEX.md": [
+      {
+        "score": 1,
+        "count": 1,
+        "via": ["Receita rg -l --null | xargs -0 cp"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Uso de Cat com Rg e Xargs.md",
+        "title": "Uso de Cat com Rg e Xargs"
+      }
+    ],
+    "ferramentas/Ripgrep Rg.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["Workflow rg + :cfile / quickfix", "Janela quickfix", "Flag --vimgrep"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/Neovim.md",
+        "title": "Neovim"
+      },
+      {
+        "score": 1.8,
+        "count": 2,
+        "via": ["Receita rg -l --null | xargs -0 cp", "Workflow rg + :cfile / quickfix"],
+        "origin": "MISTA",
+        "filePath": "ferramentas/Uso de Cat com Rg e Xargs.md",
+        "title": "Uso de Cat com Rg e Xargs"
+      }
+    ],
+    "ferramentas/Uso de Cat com Rg e Xargs.md": [
+      {
+        "score": 1.8,
+        "count": 2,
+        "via": ["Receita rg -l --null | xargs -0 cp", "Workflow rg + :cfile / quickfix"],
+        "origin": "MISTA",
+        "filePath": "ferramentas/Ripgrep Rg.md",
+        "title": "Ripgrep Rg"
+      },
+      {
+        "score": 1,
+        "count": 1,
+        "via": ["Receita rg -l --null | xargs -0 cp"],
+        "origin": "EXTRACTED",
+        "filePath": "ferramentas/REGEX.md",
+        "title": "REGEX"
+      }
+    ],
+    "projetos/Meus Projetos Open Source.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["homelab (repositório Ansible)"],
+        "origin": "MISTA",
+        "filePath": "projetos/Projeto Homelab.md",
+        "title": "Projeto Homelab"
+      },
+      {
+        "score": 0.9,
+        "count": 1,
+        "via": ["rodolfolabiapari.github.io (Blog com Quartz)", "Quartz"],
+        "origin": "INFERRED",
+        "filePath": "sobre/Como Uso IA Aqui.md",
+        "title": "Como Uso IA Aqui"
+      }
+    ],
+    "sobre/Shows Que Já Fui.md": [
+      {
+        "score": 2.8,
+        "count": 3,
+        "via": [
+          "Shows do Sepultura",
+          "Foto com Todos os Integrantes do Sepultura (2015)",
+          "Show DakhaBrakha em Ouro Preto (2016)",
+          "Apresentação da Banda DakhaBrakha no Teatro Municipal de Ouro Preto"
+        ],
+        "origin": "MISTA",
+        "filePath": "sobre/Algumas Conquistas Feitos e Lembranças Inesquecíveis.md",
+        "title": "Algumas Conquistas, Feitos e Lembranças Inesquecíveis"
+      }
+    ],
+    "sobre/Como Este Jardim Cresce.md": [
+      {
+        "score": 1.9,
+        "count": 2,
+        "via": ["Grafo do Jardim"],
+        "origin": "MISTA",
+        "filePath": "sobre/Mudanças do Site.md",
+        "title": "Mudanças do Site"
+      },
+      {
+        "score": 0.6,
+        "count": 1,
+        "via": ["Sementes (Links para Notas Inexistentes)"],
+        "origin": "INFERRED",
+        "filePath": "projetos/Projeto de Leitura de Livros.md",
+        "title": "Projeto de Leitura de Livros"
+      }
+    ],
+    "sobre/Mudanças do Site.md": [
+      {
+        "score": 1.9,
+        "count": 2,
+        "via": ["Grafo do Jardim"],
+        "origin": "MISTA",
+        "filePath": "sobre/Como Este Jardim Cresce.md",
+        "title": "Como Este Jardim Cresce"
+      }
+    ],
+    "sobre/Como Uso IA Aqui.md": [
+      {
+        "score": 0.9,
+        "count": 1,
+        "via": ["rodolfolabiapari.github.io (Blog com Quartz)", "Quartz"],
+        "origin": "INFERRED",
+        "filePath": "projetos/Meus Projetos Open Source.md",
+        "title": "Meus Projetos Open Source"
+      }
+    ],
+    "sobre/Encontre-me.md": [
+      {
+        "score": 2,
+        "count": 2,
+        "via": ["Contato de Segurança com GPG"],
+        "origin": "EXTRACTED",
+        "filePath": "sobre/Doações.md",
+        "title": "Doações"
+      }
+    ],
+    "ferramentas/Glob - Padrões de Arquivo para Ls Rm e Rg.md": [
+      {
+        "score": 0.6,
+        "count": 1,
+        "via": ["Sintaxe Glob"],
+        "origin": "INFERRED",
+        "filePath": "ferramentas/Guia de Estudos sobre Neovim.md",
+        "title": "Guia de Estudos sobre Neovim"
+      }
+    ],
+    "ferramentas/Guia de Estudos sobre Neovim.md": [
+      {
+        "score": 0.6,
+        "count": 1,
+        "via": ["Sintaxe Glob"],
+        "origin": "INFERRED",
+        "filePath": "ferramentas/Glob - Padrões de Arquivo para Ls Rm e Rg.md",
+        "title": "Glob - Padrões de Arquivo para Ls Rm e Rg"
+      }
+    ],
+    "ferramentas/Erro fatal git upload-pack not our ref no Forgejo.md": [
+      {
+        "score": 0.6,
+        "count": 1,
+        "via": ["Referência master inválida no Forgejo"],
+        "origin": "INFERRED",
+        "filePath": "ferramentas/Gitlab.md",
+        "title": "Gitlab"
+      }
+    ],
+    "ferramentas/Gitlab.md": [
+      {
+        "score": 0.6,
+        "count": 1,
+        "via": ["Referência master inválida no Forgejo"],
+        "origin": "INFERRED",
+        "filePath": "ferramentas/Erro fatal git upload-pack not our ref no Forgejo.md",
+        "title": "Erro fatal git upload-pack not our ref no Forgejo"
+      }
+    ],
+    "ferramentas/Digital Garden.md": [
+      {
+        "score": 0.8,
+        "count": 1,
+        "via": ["Publicação no Blog via publish: true"],
+        "origin": "INFERRED",
+        "filePath": "ferramentas/Hugo - Static Site Generator.md",
+        "title": "Hugo - Static Site Generator"
+      }
+    ],
+    "ferramentas/Hugo - Static Site Generator.md": [
+      {
+        "score": 0.8,
+        "count": 1,
+        "via": ["Publicação no Blog via publish: true"],
+        "origin": "INFERRED",
+        "filePath": "ferramentas/Digital Garden.md",
+        "title": "Digital Garden"
+      }
+    ]
+  },
+  "surprising": [
+    {
+      "from": {
+        "filePath": "carreira/Experiências Profissionais.md",
+        "title": "Experiências Profissionais"
+      },
+      "to": {
+        "filePath": "sobre/Música e Eu.md",
+        "title": "Música e Eu"
+      },
+      "score": 2,
+      "count": 2,
+      "via": [
+        "Flauta Doce e Flauta Transversal",
+        "Prefeitura Municipal de Cláudio - Arquivista e Professor de Flauta Transversal"
+      ],
+      "origin": "EXTRACTED"
+    },
+    {
+      "from": {
+        "filePath": "ferramentas/Neovim.md",
+        "title": "Neovim"
+      },
+      "to": {
+        "filePath": "ferramentas/Ripgrep Rg.md",
+        "title": "Ripgrep Rg"
+      },
+      "score": 2,
+      "count": 2,
+      "via": ["Workflow rg + :cfile / quickfix", "Janela quickfix", "Flag --vimgrep"],
+      "origin": "EXTRACTED"
+    },
+    {
+      "from": {
+        "filePath": "projetos/Meus Projetos Open Source.md",
+        "title": "Meus Projetos Open Source"
+      },
+      "to": {
+        "filePath": "projetos/Projeto Homelab.md",
+        "title": "Projeto Homelab"
+      },
+      "score": 2,
+      "count": 2,
+      "via": ["homelab (repositório Ansible)"],
+      "origin": "MISTA"
+    },
+    {
+      "from": {
+        "filePath": "carreira/Certificações.md",
+        "title": "Certificações"
+      },
+      "to": {
+        "filePath": "projetos/Projeto Homelab.md",
+        "title": "Projeto Homelab"
+      },
+      "score": 1,
+      "count": 1,
+      "via": [],
+      "origin": "EXTRACTED"
+    },
+    {
+      "from": {
+        "filePath": "ensaios/Aprendizado de Novos Idiomas.md",
+        "title": "Aprendizado de Novos Idiomas"
+      },
+      "to": {
+        "filePath": "projetos/Projeto de Leitura de Livros.md",
+        "title": "Projeto de Leitura de Livros"
+      },
+      "score": 1,
+      "count": 1,
+      "via": [],
+      "origin": "EXTRACTED"
+    },
+    {
+      "from": {
+        "filePath": "ensaios/ASD-STE100 Manual de Aviação.md",
+        "title": "ASD-STE100 Manual de Aviação"
+      },
+      "to": {
+        "filePath": "ensaios/Aprendizado de Novos Idiomas.md",
+        "title": "Aprendizado de Novos Idiomas"
+      },
+      "score": 1,
+      "count": 1,
+      "via": [],
+      "origin": "EXTRACTED"
+    },
+    {
+      "from": {
+        "filePath": "ensaios/Hipoglicêmico.md",
+        "title": "Hipoglicêmico"
+      },
+      "to": {
+        "filePath": "sobre/Doações.md",
+        "title": "Doações"
+      },
+      "score": 1,
+      "count": 1,
+      "via": [],
+      "origin": "EXTRACTED"
+    },
+    {
+      "from": {
+        "filePath": "ensaios/Hipoglicêmico.md",
+        "title": "Hipoglicêmico"
+      },
+      "to": {
+        "filePath": "sobre/Música e Eu.md",
+        "title": "Música e Eu"
+      },
+      "score": 1,
+      "count": 1,
+      "via": [],
+      "origin": "EXTRACTED"
+    }
+  ],
+  "bridges": [
+    {
+      "label": "Certificação em Linguagens de Descrição de Hardware (VHDL, IFMG)",
+      "count": 2
+    },
+    {
+      "label": "Janela quickfix",
+      "count": 2
+    },
+    {
+      "label": "Método Diceware",
+      "count": 2
+    },
+    {
+      "label": "Receita rg -l --null | xargs -0 cp",
+      "count": 2
+    },
+    {
+      "label": "Workflow rg + :cfile / quickfix",
+      "count": 2
+    },
+    {
+      "label": "Apresentação da Banda DakhaBrakha no Teatro Municipal de Ouro Preto",
+      "count": 1
+    },
+    {
+      "label": "Bacharelado em Ciência da Computação (IFMG)",
+      "count": 1
+    },
+    {
+      "label": "Backup das notas via Git",
+      "count": 1
+    },
+    {
+      "label": "Chile: Valparaíso e Edifício Costanera",
+      "count": 1
+    },
+    {
+      "label": "Concorrência em VHDL",
+      "count": 1
+    }
+  ]
+}

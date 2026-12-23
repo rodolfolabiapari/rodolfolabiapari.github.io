@@ -1,0 +1,117 @@
+# Rodolfo's Lab Micro Blog
+
+> Caderno público de Rodolfo Labiapari sobre infraestrutura, ferramentas, leitura e vida.
+
+Site: https://rodolfolabiapari.github.io/
+
+Notas em português (pt-BR). Os links abaixo apontam para a página HTML e para o Markdown cru de cada nota, em /index.md.
+Última geração: 2026-12-23.
+
+## Ferramentas
+
+- [Ansible](https://rodolfolabiapari.github.io/ferramentas/ansible) - Ansible como infraestrutura como código do homelab, com playbooks, roles e segredos no Vault. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/ansible/index.md))
+- [Backblaze B2](https://rodolfolabiapari.github.io/ferramentas/backblaze-b2) - Backblaze B2 como destino offsite dos backups restic do homelab. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/backblaze-b2/index.md))
+- [Backup do Homelab](https://rodolfolabiapari.github.io/ferramentas/backup-do-homelab) - Arquitetura de backup do homelab em três camadas: restic local, Syncthing e Backblaze B2. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/backup-do-homelab/index.md))
+- [Brew](https://rodolfolabiapari.github.io/ferramentas/brew) - Uso do Homebrew como gerenciador de pacotes e aplicativos no macOS. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/brew/index.md))
+- [cAdvisor](https://rodolfolabiapari.github.io/ferramentas/cadvisor) - cAdvisor para coletar métricas de uso e desempenho dos containers do Orange Pi 3. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/cadvisor/index.md))
+- [Catppuccin](https://rodolfolabiapari.github.io/ferramentas/catppuccin) - O tema Catppuccin aplicado em Omarchy, Obsidian, Neovim e tmux. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/catppuccin/index.md))
+- [Chezmoi](https://rodolfolabiapari.github.io/ferramentas/chezmoi) - Chezmoi como organizador de dotfiles, com a migração a partir do Stow. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/chezmoi/index.md))
+- [Comando Diceware](https://rodolfolabiapari.github.io/ferramentas/comando-diceware) - Links e atalhos sobre o comando diceware para gerar senhas fortes. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/comando-diceware/index.md))
+- [Contato de Segurança com GPG](https://rodolfolabiapari.github.io/ferramentas/contato-de-seguran%C3%A7a-com-gpg) - Chave GPG pública e como enviar mensagens cifradas para contacto. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/contato-de-seguran%C3%A7a-com-gpg/index.md))
+- [Conventional Commits](https://rodolfolabiapari.github.io/ferramentas/conventional-commits) - Referência do padrão Conventional Commits para mensagens de commit. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/conventional-commits/index.md))
+- [Digital Garden](https://rodolfolabiapari.github.io/ferramentas/digital-garden) - Também conhecido como Digital Oasis, funciona como um publicador de notas para o público, e que para mim é baseado no Obsidian. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/digital-garden/index.md))
+- [Docker](https://rodolfolabiapari.github.io/ferramentas/docker) - Containers e Docker Compose como base de execução dos serviços do homelab. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/docker/index.md))
+- [DuckDNS](https://rodolfolabiapari.github.io/ferramentas/duckdns) - DuckDNS como provedor do domínio do homelab e do desafio DNS-01 para o Let's Encrypt. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/duckdns/index.md))
+- [Equipamentos e Dispositivos](https://rodolfolabiapari.github.io/ferramentas/equipamentos-e-dispositivos) - Inventário dos dispositivos e equipamentos que uso no dia a dia. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/equipamentos-e-dispositivos/index.md))
+- [Erro fatal git upload-pack not our ref no Forgejo](https://rodolfolabiapari.github.io/ferramentas/erro-fatal-git-upload-pack-not-our-ref-no-forgejo) - Quando fui fazer um git pull ou git fetch, tive o seguinte erro: ([Markdown](https://rodolfolabiapari.github.io/ferramentas/erro-fatal-git-upload-pack-not-our-ref-no-forgejo/index.md))
+- [Firefly III](https://rodolfolabiapari.github.io/ferramentas/firefly-iii) - Firefly III para controle financeiro pessoal, rodando no Orange Pi 3 com PostgreSQL. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/firefly-iii/index.md))
+- [Forgejo](https://rodolfolabiapari.github.io/ferramentas/forgejo) - Forgejo como servidor Git, issues, pull requests e Actions do homelab. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/forgejo/index.md))
+- [FPGA](https://rodolfolabiapari.github.io/ferramentas/fpga) - Ensaio sobre concorrência em VHDL e a implementação do for em hardware. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/fpga/index.md))
+- [Gerando Senhas Fortes](https://rodolfolabiapari.github.io/ferramentas/gerando-senhas-fortes) - Método diceware para gerar senhas fortes e armazenar no pass. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/gerando-senhas-fortes/index.md))
+- [git](https://rodolfolabiapari.github.io/ferramentas/git) - Referência de comandos e fluxos de git usados no dia a dia. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/git/index.md))
+- [Gitlab](https://rodolfolabiapari.github.io/ferramentas/gitlab) - Instalado via omnibus-ctl. É possível ver o status via gitlab-ctl status. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/gitlab/index.md))
+- [Glob - Padrões de Arquivo para Ls Rm e Rg](https://rodolfolabiapari.github.io/ferramentas/glob---padr%C3%B5es-de-arquivo-para-ls-rm-e-rg) - Sintaxe de glob para filtrar arquivos no shell, no rg e em outros comandos. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/glob---padr%C3%B5es-de-arquivo-para-ls-rm-e-rg/index.md))
+- [GNU Stow - Gerenciamento de Dotfiles](https://rodolfolabiapari.github.io/ferramentas/gnu-stow---gerenciamento-de-dotfiles) - GNU Stow para versionar meus dotfiles com symlinks e pacotes por sistema operacional. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/gnu-stow---gerenciamento-de-dotfiles/index.md))
+- [GPG](https://rodolfolabiapari.github.io/ferramentas/gpg) - Referência de gpg para cifrar, assinar e gerenciar chaves. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/gpg/index.md))
+- [Grafana](https://rodolfolabiapari.github.io/ferramentas/grafana) - Grafana no homelab com dashboards versionados no Forgejo, datasources e alertas provisionados. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/grafana/index.md))
+- [Guia de Estudos sobre Neovim](https://rodolfolabiapari.github.io/ferramentas/guia-de-estudos-sobre-neovim) - Plano progressivo para aprender Neovim e LazyVim do zero. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/guia-de-estudos-sobre-neovim/index.md))
+- [Home Assistant](https://rodolfolabiapari.github.io/ferramentas/home-assistant) - Home Assistant no Raspberry Pi 3B com Zigbee, configuração versionada no Forgejo e histórico no InfluxDB. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/home-assistant/index.md))
+- [Homer](https://rodolfolabiapari.github.io/ferramentas/homer) - Homer como painel de atalhos estático do homelab. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/homer/index.md))
+- [Hugo - Static Site Generator](https://rodolfolabiapari.github.io/ferramentas/hugo---static-site-generator) - Notas de uso do Hugo, o gerador estático avaliado para o blog. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/hugo---static-site-generator/index.md))
+- [InfluxDB](https://rodolfolabiapari.github.io/ferramentas/influxdb) - InfluxDB como banco de séries temporais dos sensores do Home Assistant. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/influxdb/index.md))
+- [ISO 8601 no Obsidian](https://rodolfolabiapari.github.io/ferramentas/iso-8601-no-obsidian) - Como uso o padrão ISO 8601 para datas no Obsidian e nas notas. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/iso-8601-no-obsidian/index.md))
+- [LaTeX](https://rodolfolabiapari.github.io/ferramentas/latex) - Por que gosto de LaTeX, o que uso no dia a dia e meus repositórios em LaTeX no GitHub. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/latex/index.md))
+- [macos](https://rodolfolabiapari.github.io/ferramentas/macos) - Rotina de configuração e uso do macOS, com aplicativos e ajustes. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/macos/index.md))
+- [Neovim](https://rodolfolabiapari.github.io/ferramentas/neovim) - Referência rápida de comandos do Vi, Vim e Neovim para o dia a dia. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/neovim/index.md))
+- [Node Exporter](https://rodolfolabiapari.github.io/ferramentas/node-exporter) - Node Exporter para expor métricas de sistema dos hosts ao VictoriaMetrics. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/node-exporter/index.md))
+- [Obsidian](https://rodolfolabiapari.github.io/ferramentas/obsidian) - Uso do Obsidian como segundo cérebro, com integração ao Neovim. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/obsidian/index.md))
+- [Omarchy](https://rodolfolabiapari.github.io/ferramentas/omarchy) - Omarchy, a distribuição Arch opinada que uso no desktop, com Hyprland. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/omarchy/index.md))
+- [opencode](https://rodolfolabiapari.github.io/ferramentas/opencode) - OpenCode como agente de código, tanto no desktop quanto em container no Orange Pi 3. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/opencode/index.md))
+- [Pi-Hole](https://rodolfolabiapari.github.io/ferramentas/pi-hole) - Pi-hole como DNS local, bloqueio de anúncios e resolução dos nomes do homelab. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/pi-hole/index.md))
+- [Ponto Bot](https://rodolfolabiapari.github.io/ferramentas/ponto-bot) - Ponto Bot no Telegram para agendar e registrar as batidas de ponto automaticamente. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/ponto-bot/index.md))
+- [Projeto Kickstart.nvim](https://rodolfolabiapari.github.io/ferramentas/projeto-kickstart.nvim) - Ponto de partida para começar com Neovim usando o Kickstart.nvim. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/projeto-kickstart.nvim/index.md))
+- [Quartz](https://rodolfolabiapari.github.io/ferramentas/quartz) - Por que o blog usa Quartz, com os requisitos e os passos de configuração. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/quartz/index.md))
+- [Radicale](https://rodolfolabiapari.github.io/ferramentas/radicale) - Radicale como servidor CalDAV do homelab para tarefas do Tasks.org e espelho no Forgejo. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/radicale/index.md))
+- [REGEX](https://rodolfolabiapari.github.io/ferramentas/regex) - Expressões regulares no rg e no Neovim, com a engine do Rust e as diferenças do PCRE. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/regex/index.md))
+- [restic](https://rodolfolabiapari.github.io/ferramentas/restic) - restic como ferramenta de backup criptografado e deduplicado usada nas camadas do homelab. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/restic/index.md))
+- [RFC-2119 - Key words for use in RFCs to Indicate Requirement Levels](https://rodolfolabiapari.github.io/ferramentas/rfc-2119---key-words-for-use-in-rfcs-to-indicate-requirement-levels) - Define que palavras chaves, em <span class="seed" title="Esta nota não está disponível por: 1) não existir ainda; ou 2) ser de classificação ([Markdown](https://rodolfolabiapari.github.io/ferramentas/rfc-2119---key-words-for-use-in-rfcs-to-indicate-requirement-levels/index.md))
+- [Ripgrep Rg](https://rodolfolabiapari.github.io/ferramentas/ripgrep-rg) - Integração do ripgrep com editores, usando --vimgrep e o cfile. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/ripgrep-rg/index.md))
+- [Syncthing](https://rodolfolabiapari.github.io/ferramentas/syncthing) - Syncthing como sincronização contínua dos backups entre Orange Pi 3 e Raspberry Pi 3B. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/syncthing/index.md))
+- [Tailscale VPN](https://rodolfolabiapari.github.io/ferramentas/tailscale-vpn) - Tailscale como VPN de acesso remoto ao homelab sem abrir portas na internet. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/tailscale-vpn/index.md))
+- [Tmux](https://rodolfolabiapari.github.io/ferramentas/tmux) - Referência do tmux, o multiplexador de terminal, com comandos e hábitos. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/tmux/index.md))
+- [Tracktor](https://rodolfolabiapari.github.io/ferramentas/tracktor) - Tracktor para acompanhar veículos, abastecimentos, manutenção e documentos. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/tracktor/index.md))
+- [Traefik](https://rodolfolabiapari.github.io/ferramentas/traefik) - Traefik como reverse proxy e entrada HTTPS dos serviços do homelab. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/traefik/index.md))
+- [UFW](https://rodolfolabiapari.github.io/ferramentas/ufw) - UFW como firewall dos hosts do homelab, com regras geradas pelo Ansible. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/ufw/index.md))
+- [Uso de Cat com Rg e Xargs](https://rodolfolabiapari.github.io/ferramentas/uso-de-cat-com-rg-e-xargs) - Receita de cat, rg e xargs para copiar e filtrar arquivos no terminal. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/uso-de-cat-com-rg-e-xargs/index.md))
+- [Vaultwarden](https://rodolfolabiapari.github.io/ferramentas/vaultwarden) - Vaultwarden como gerenciador de senhas self-hosted do homelab. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/vaultwarden/index.md))
+- [VictoriaMetrics](https://rodolfolabiapari.github.io/ferramentas/victoriametrics) - VictoriaMetrics como banco de séries temporais para métricas de hosts e containers. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/victoriametrics/index.md))
+- [vim-fugitive](https://rodolfolabiapari.github.io/ferramentas/vim-fugitive) - Comandos úteis do vim-fugitive para usar Git dentro do Vim e Neovim. ([Markdown](https://rodolfolabiapari.github.io/ferramentas/vim-fugitive/index.md))
+
+## Ensaios
+
+- [Aprendizado de Novos Idiomas](https://rodolfolabiapari.github.io/ensaios/aprendizado-de-novos-idiomas) - Idiomas que uso e como me desenvolvo em cada um, do inglês ao espanhol. ([Markdown](https://rodolfolabiapari.github.io/ensaios/aprendizado-de-novos-idiomas/index.md))
+- [Artificial Intelligence](https://rodolfolabiapari.github.io/ensaios/artificial-intelligence) - Conceito de inteligência artificial, com links para machine learning, LLM e temas relacionados. ([Markdown](https://rodolfolabiapari.github.io/ensaios/artificial-intelligence/index.md))
+- [ASD-STE100 Manual de Aviação](https://rodolfolabiapari.github.io/ensaios/asd-ste100-manual-de-avia%C3%A7%C3%A3o) - Esse é o padrão internacional de linguagem, desenvolvido na década de <span class="seed" title="Esta nota não está disponível por: 1) não existir ([Markdown](https://rodolfolabiapari.github.io/ensaios/asd-ste100-manual-de-avia%C3%A7%C3%A3o/index.md))
+- [Gif vs. Jif](https://rodolfolabiapari.github.io/ensaios/gif-vs.-jif) - Tal como a estranha pronúncia do Omarchy, o criador <span class="seed" title="Esta nota não está disponível por: 1) não existir ainda; ou 2) ser de ([Markdown](https://rodolfolabiapari.github.io/ensaios/gif-vs.-jif/index.md))
+- [Hipoglicêmico](https://rodolfolabiapari.github.io/ensaios/hipoglic%C3%AAmico) - Hipoglicemia é quando o nível de glicose (açúcar) no sangue fica abaixo do normal, geralmente abaixo de 70 mg/dL. A glicose é a principal fonte de ([Markdown](https://rodolfolabiapari.github.io/ensaios/hipoglic%C3%AAmico/index.md))
+- [Meu Sistema de Notas e Avaliações de 1..7](https://rodolfolabiapari.github.io/ensaios/meu-sistema-de-notas-e-avalia%C3%A7%C3%B5es-de-1..7) - Minhas notas dentro desse Obsidian usam o sistema de $1..7$. ([Markdown](https://rodolfolabiapari.github.io/ensaios/meu-sistema-de-notas-e-avalia%C3%A7%C3%B5es-de-1..7/index.md))
+- [Meu Zettelkasten e a Computação](https://rodolfolabiapari.github.io/ensaios/meu-zettelkasten-e-a-computa%C3%A7%C3%A3o) - A mágica do <span class="seed" title="Esta nota não está disponível por: 1) não existir ainda; ou 2) ser de classificação ([Markdown](https://rodolfolabiapari.github.io/ensaios/meu-zettelkasten-e-a-computa%C3%A7%C3%A3o/index.md))
+- [Obsidian e a Ontologia](https://rodolfolabiapari.github.io/ensaios/obsidian-e-a-ontologia) - Reflexão sobre excesso de estrutura, métodos de organização e a ontologia prematura no Obsidian. ([Markdown](https://rodolfolabiapari.github.io/ensaios/obsidian-e-a-ontologia/index.md))
+
+## Projetos
+
+- [Livros Lidos em 2025](https://rodolfolabiapari.github.io/projetos/livros-lidos-em-2025) - Retrospectiva de 2025: 16 livros concluídos, 8.521 páginas, um em andamento, dois abandonados e resenhas curtas. ([Markdown](https://rodolfolabiapari.github.io/projetos/livros-lidos-em-2025/index.md))
+- [Livros Lidos em 2026](https://rodolfolabiapari.github.io/projetos/livros-lidos-em-2026) - Retrospectiva de 2026: oito livros concluídos, 4.193 páginas lidas, dois em andamento e resenhas curtas. ([Markdown](https://rodolfolabiapari.github.io/projetos/livros-lidos-em-2026/index.md))
+- [Meus Projetos Open Source](https://rodolfolabiapari.github.io/projetos/meus-projetos-open-source) - Projetos de código aberto que mantenho no GitHub, com links e descrição. ([Markdown](https://rodolfolabiapari.github.io/projetos/meus-projetos-open-source/index.md))
+- [Projeto de Leitura de Livros](https://rodolfolabiapari.github.io/projetos/projeto-de-leitura-de-livros) - Catalogação dos livros lidos, com o paginômetro e a lista de leitura. ([Markdown](https://rodolfolabiapari.github.io/projetos/projeto-de-leitura-de-livros/index.md))
+- [Projeto Homelab](https://rodolfolabiapari.github.io/projetos/projeto-homelab) - O homelab de casa com Ansible, três placas ARM e os serviços que mantenho. ([Markdown](https://rodolfolabiapari.github.io/projetos/projeto-homelab/index.md))
+
+## Carreira
+
+- [Certificações](https://rodolfolabiapari.github.io/carreira/certifica%C3%A7%C3%B5es) - Certificações da carreira, com empresa, data de emissão e link de verificação da credencial. ([Markdown](https://rodolfolabiapari.github.io/carreira/certifica%C3%A7%C3%B5es/index.md))
+- [Experiências Profissionais](https://rodolfolabiapari.github.io/carreira/experi%C3%AAncias-profissionais) - Trajetória profissional como arquiteto de nuvem, com cargos, datas e atuação. ([Markdown](https://rodolfolabiapari.github.io/carreira/experi%C3%AAncias-profissionais/index.md))
+- [Formação Acadêmica em Ciência da Computação](https://rodolfolabiapari.github.io/carreira/forma%C3%A7%C3%A3o-acad%C3%AAmica-em-ci%C3%AAncia-da-computa%C3%A7%C3%A3o) - Formação em Ciência da Computação, da graduação ao mestrado na UFOP. ([Markdown](https://rodolfolabiapari.github.io/carreira/forma%C3%A7%C3%A3o-acad%C3%AAmica-em-ci%C3%AAncia-da-computa%C3%A7%C3%A3o/index.md))
+- [Pesquisas e Publicações Científicas](https://rodolfolabiapari.github.io/carreira/pesquisas-e-publica%C3%A7%C3%B5es-cient%C3%ADficas) - Artigos e publicações científicas produzidos durante a pesquisa e o mestrado. ([Markdown](https://rodolfolabiapari.github.io/carreira/pesquisas-e-publica%C3%A7%C3%B5es-cient%C3%ADficas/index.md))
+
+## Sobre
+
+- [Algumas Conquistas, Feitos e Lembranças Inesquecíveis](https://rodolfolabiapari.github.io/sobre/algumas-conquistas-feitos-e-lembran%C3%A7as-inesquec%C3%ADveis) - Conquistas, viagens e lembranças que guardo, como a subida ao vulcão Acatenango. ([Markdown](https://rodolfolabiapari.github.io/sobre/algumas-conquistas-feitos-e-lembran%C3%A7as-inesquec%C3%ADveis/index.md))
+- [Como Este Jardim Cresce](https://rodolfolabiapari.github.io/sobre/como-este-jardim-cresce) - Como as notas crescem, como os ensaios são compilados e o que são as sementes do jardim. ([Markdown](https://rodolfolabiapari.github.io/sobre/como-este-jardim-cresce/index.md))
+- [Como Uso IA Aqui](https://rodolfolabiapari.github.io/sobre/como-uso-ia-aqui) - Onde a IA entra no site e onde ela não entra. ([Markdown](https://rodolfolabiapari.github.io/sobre/como-uso-ia-aqui/index.md))
+- [Doações](https://rodolfolabiapari.github.io/sobre/doa%C3%A7%C3%B5es) - Como apoiar o blog e os projetos com doações e como entrar em contacto. ([Markdown](https://rodolfolabiapari.github.io/sobre/doa%C3%A7%C3%B5es/index.md))
+- [Encontre-me](https://rodolfolabiapari.github.io/sobre/encontre-me) - Onde me encontrar e como contactar, com perfis, currículo e chaves públicas. ([Markdown](https://rodolfolabiapari.github.io/sobre/encontre-me/index.md))
+- [Mudanças do Site](https://rodolfolabiapari.github.io/sobre/mudan%C3%A7as-do-site) - Registro automático das notas criadas e atualizadas no jardim. ([Markdown](https://rodolfolabiapari.github.io/sobre/mudan%C3%A7as-do-site/index.md))
+- [Música e Eu](https://rodolfolabiapari.github.io/sobre/m%C3%BAsica-e-eu) - A relação com música, da flauta e da partitura aos shows e playlists. ([Markdown](https://rodolfolabiapari.github.io/sobre/m%C3%BAsica-e-eu/index.md))
+- [Orange Pi 3](https://rodolfolabiapari.github.io/sobre/orange-pi-3) - Orange Pi 3 ARM64 que roda os serviços de infraestrutura e dados do homelab. ([Markdown](https://rodolfolabiapari.github.io/sobre/orange-pi-3/index.md))
+- [Raspberry Pi 1B+](https://rodolfolabiapari.github.io/sobre/raspberry-pi-1b+) - Raspberry Pi 1B+ ARMv6 usado para Pi-hole secundário, métricas e backup off-host. ([Markdown](https://rodolfolabiapari.github.io/sobre/raspberry-pi-1b+/index.md))
+- [Raspberry Pi 3B](https://rodolfolabiapari.github.io/sobre/raspberry-pi-3b) - Raspberry Pi 3B ARM64 que roda Home Assistant, Pi-hole e serviços da casa. ([Markdown](https://rodolfolabiapari.github.io/sobre/raspberry-pi-3b/index.md))
+- [Shows Que Já Fui](https://rodolfolabiapari.github.io/sobre/shows-que-j%C3%A1-fui) - Shows e concertos que assisti, com histórico no LastFm e no setlist.fm. ([Markdown](https://rodolfolabiapari.github.io/sobre/shows-que-j%C3%A1-fui/index.md))
+- [This is Gaia](https://rodolfolabiapari.github.io/sobre/this-is-gaia) - A Gaia, nossa gata, desde a chegada em 2024 até os dias de hoje. ([Markdown](https://rodolfolabiapari.github.io/sobre/this-is-gaia/index.md))
+- [Tricotilomania](https://rodolfolabiapari.github.io/sobre/tricotilomania) - O que é a tricotilomania e como lidar com o transtorno no dia a dia. ([Markdown](https://rodolfolabiapari.github.io/sobre/tricotilomania/index.md))
+
+## Outras páginas
+
+- [Agora](https://rodolfolabiapari.github.io/now) - O que está acontecendo no jardim neste momento. ([Markdown](https://rodolfolabiapari.github.io/now/index.md))
+- [Busca](https://rodolfolabiapari.github.io/busca) - Busca em todo o conteúdo do jardim. ([Markdown](https://rodolfolabiapari.github.io/busca/index.md))
+- [Início](https://rodolfolabiapari.github.io/) - Caderno público de Rodolfo Labiapari sobre infraestrutura, ferramentas, leitura e vida. ([Markdown](https://rodolfolabiapari.github.io/index.md))
+- [Mapa do jardim](https://rodolfolabiapari.github.io/mapa-do-jardim) - Visão geral das seções do blog e das notas em produção. ([Markdown](https://rodolfolabiapari.github.io/mapa-do-jardim/index.md))
